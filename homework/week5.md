@@ -20,9 +20,9 @@
 > 
 > 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$. 等价地 $\mathrm{II}=-\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,\mathrm{d}u^{1}\mathrm{d}u^{2}$.
 
-> **定义 2.6.1 (魏因加滕变换/形状算子)**
+> **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
-> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 由 $\partial_{\beta}\boldsymbol{n}$ 是切向量, 故 $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\mathrm{d}\boldsymbol{n}\left(\boldsymbol{v}\right)=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}\left(u_{0}\right)}S\to{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, 它是切空间到自身的线性映射, 称为曲面的魏因加滕变换 (形状算子); 在自然基 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\}$ 下其系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$.
+> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 由 $\partial_{\beta}\boldsymbol{n}$ 是切向量, 故 $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\mathrm{d}\boldsymbol{n}\left(\boldsymbol{v}\right)=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}\left(u_{0}\right)}S\to{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, 它是切空间到自身的线性映射, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\}$ 下其系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$.
 
 > **定义 3.1.3 (主曲率与主方向)**
 > 
@@ -36,13 +36,13 @@
 > 
 > 在任一固定点 $u_{0}\in{}D$, 存在该点处的线性参数变换, 使得新参数基恰为单位正交主方向: 即 $\boldsymbol{r}_{\alpha}\left(u_{0}\right)=\boldsymbol{e}_{\alpha}$, 从而在 $u_{0}$ 处 $g_{\alpha\beta}\left(u_{0}\right)=\delta_{\alpha\beta}$, $b_{\alpha\beta}\left(u_{0}\right)=k_{\alpha}\delta_{\alpha\beta}$ ($\alpha$ 不求和).
 
-> **命题 3.3.3 (欧拉公式)**
+> **命题 3.3.3 (Euler 公式)**
 > 
 > 设 $\boldsymbol{e}_{1},\boldsymbol{e}_{2}$ 是 $S$ 在 $\boldsymbol{r}\left(u_{0}\right)$ 的单位正交主方向, $k_{1},k_{2}$ 是对应主曲率. 对任意单位切向量 $\boldsymbol{v}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, 设 $\theta$ 为 $\boldsymbol{v}$ 与 $\boldsymbol{e}_{1}$ 的夹角, 则沿 $\boldsymbol{v}$ 的法曲率为 $k_{n}\left(\boldsymbol{v}\right)=k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta$.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
-> 设曲面 $S$ 在一点的主曲率为 $k_{1},k_{2}$. 称 $H:=\frac{k_{1}+k_{2}}{2}$ 为曲面在该点的平均曲率, 称 $K:=k_{1}k_{2}$ 为曲面在该点的总曲率 (高斯曲率).
+> 设曲面 $S$ 在一点的主曲率为 $k_{1},k_{2}$. 称 $H:=\frac{k_{1}+k_{2}}{2}$ 为曲面在该点的平均曲率, 称 $K:=k_{1}k_{2}$ 为曲面在该点的总曲率 (Gauss 曲率).
 
 > **命题 3.6.2 (特征方程与 $H,K$)**
 > 
@@ -60,9 +60,9 @@
 > 
 > (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{\left|\boldsymbol{c}'\right|}$, 直母线沿准线的切线方向, 曲面是切线面.
 
-## 1 (函数图的 $\mathrm{I},\mathrm{II}$ 与平均, 高斯曲率)
+## 1 (函数图的 $\mathrm{I},\mathrm{II}$ 与平均, Gauss 曲率)
 
-设 $f:D\subset\mathbb{R}^{2}\to\mathbb{R}$ 是光滑函数, 而且正则曲面 $S:=\left\{\left(x,y,f\left(x,y\right)\right)\mid\left(x,y\right)\in{}D\right\}$ 是 $f$ 的图. 试确定 $S$ 的 $I,II$, 平均曲率 $H$ 以及高斯曲率 $K$.
+设 $f:D\subset\mathbb{R}^{2}\to\mathbb{R}$ 是光滑函数, 而且正则曲面 $S:=\left\{\left(x,y,f\left(x,y\right)\right)\mid\left(x,y\right)\in{}D\right\}$ 是 $f$ 的图. 试确定 $S$ 的 $I,II$, 平均曲率 $H$ 以及 Gauss 曲率 $K$.
 
 ### 解答 1
 
@@ -168,13 +168,13 @@ $$
 k_{n}=\frac{\mathrm{II}}{\mathrm{I}}=2\psi'\left(0\right)=\frac{2}{f'\left(0\right)}
 $$
 
-与切方向无关; 也可直接由**命题 3.3.3 (欧拉公式)** 看出: $k_{n}=k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta=k\left(\cos^{2}\theta+\sin^{2}\theta\right)=k$, 故 $S$ 在 $\left(0,0,0\right)$ 的法曲率为常数 $\frac{2}{f'\left(0\right)}$.
+与切方向无关; 也可直接由**命题 3.3.3 (Euler 公式)** 看出: $k_{n}=k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta=k\left(\cos^{2}\theta+\sin^{2}\theta\right)=k$, 故 $S$ 在 $\left(0,0,0\right)$ 的法曲率为常数 $\frac{2}{f'\left(0\right)}$.
 
 $\blacksquare$
 
 ## 2.2 (隐函数型曲面的基本量与曲率)
 
-试确定隐函数型曲面 $S:=\left\{\left(x,y,z\right)\mid{}F\left(x,y,z\right)=0\right\}$ 的 $I,II$, 平均曲率 $H$ 以及高斯曲率 $K$.
+试确定隐函数型曲面 $S:=\left\{\left(x,y,z\right)\mid{}F\left(x,y,z\right)=0\right\}$ 的 $I,II$, 平均曲率 $H$ 以及 Gauss 曲率 $K$.
 
 ### 解答 2.2
 
@@ -221,7 +221,7 @@ K=\frac{z_{xx}z_{yy}-z_{xy}^{2}}{\left(1+z_{x}^{2}+z_{y}^{2}\right)^{2}},\quad
 H=\frac{\left(1+z_{y}^{2}\right)z_{xx}-2z_{x}z_{y}z_{xy}+\left(1+z_{x}^{2}\right)z_{yy}}{2\left(1+z_{x}^{2}+z_{y}^{2}\right)^{3/2}},
 $$
 
-而 解答 1 中 $H,K$ 的这两个表达式正是**定义 3.6.1 (平均曲率与总曲率)** 与**命题 3.6.2 (特征方程与 $H,K$)** 的直接推论 ($K=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}$, $2H=\operatorname{tr}\left(g^{-1}b\right)$). 把 $z_{x},z_{y},z_{xx},z_{xy},z_{yy}$ 的表达式代入并约去 $F_{z}$ 的幂, 即得隐函数型曲面的高斯曲率与平均曲率: 例如 $K$ 的分母 $\left(1+z_{x}^{2}+z_{y}^{2}\right)^{2}=\frac{\left(F_{x}^{2}+F_{y}^{2}+F_{z}^{2}\right)^{2}}{F_{z}^{4}}$, 而分子 $z_{xx}z_{yy}-z_{xy}^{2}$ 是 $F$ 的二阶偏导的二次型除以 $F_{z}^{6}$, 故 $K$ 是关于 $F_{x},F_{y},F_{z},F_{xx},F_{xy},\dots,F_{zz}$ 的有理式, 只在 $S$ 上取值.
+而 解答 1 中 $H,K$ 的这两个表达式正是**定义 3.6.1 (平均曲率与总曲率)** 与**命题 3.6.2 (特征方程与 $H,K$)** 的直接推论 ($K=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}$, $2H=\operatorname{tr}\left(g^{-1}b\right)$). 把 $z_{x},z_{y},z_{xx},z_{xy},z_{yy}$ 的表达式代入并约去 $F_{z}$ 的幂, 即得隐函数型曲面的 Gauss 曲率与平均曲率: 例如 $K$ 的分母 $\left(1+z_{x}^{2}+z_{y}^{2}\right)^{2}=\frac{\left(F_{x}^{2}+F_{y}^{2}+F_{z}^{2}\right)^{2}}{F_{z}^{4}}$, 而分子 $z_{xx}z_{yy}-z_{xy}^{2}$ 是 $F$ 的二阶偏导的二次型除以 $F_{z}^{6}$, 故 $K$ 是关于 $F_{x},F_{y},F_{z},F_{xx},F_{xy},\dots,F_{zz}$ 的有理式, 只在 $S$ 上取值.
 
 $\blacksquare$
 
@@ -231,13 +231,13 @@ $\blacksquare$
 
 (1) 证明 $S$ 与 $S_{\lambda}$ 在对应点的切平面平行;
 
-(2) 可以选取 $S_{\lambda}$ 的单位法向量 $\boldsymbol{n}_{\lambda}$, 使得 $S_{\lambda}$ 的高斯曲率与平均曲率分别为 $K_{\lambda}=\frac{K}{1-2\lambda{}H+\lambda^{2}K}$, $H_{\lambda}=\frac{H-\lambda{}K}{1-2\lambda{}H+\lambda^{2}K}$.
+(2) 可以选取 $S_{\lambda}$ 的单位法向量 $\boldsymbol{n}_{\lambda}$, 使得 $S_{\lambda}$ 的 Gauss 曲率与平均曲率分别为 $K_{\lambda}=\frac{K}{1-2\lambda{}H+\lambda^{2}K}$, $H_{\lambda}=\frac{H-\lambda{}K}{1-2\lambda{}H+\lambda^{2}K}$.
 
 ### 解答 3.27
 
 以 $k_{1},k_{2}$ 记 $S$ 的主曲率, 由**定义 3.6.1 (平均曲率与总曲率)**, $H=\frac{k_{1}+k_{2}}{2}$, $K=k_{1}k_{2}$.
 
-(1) 切平面平行. 由**定义 2.6.1 (魏因加滕变换/形状算子)**, $\boldsymbol{n}_{\alpha}=-\mathrm{d}\boldsymbol{n}\left(\boldsymbol{r}_{\alpha}\right)=W\left(\boldsymbol{r}_{\alpha}\right)\in{}T_{\boldsymbol{r}}S$ 是切向量, 故
+(1) 切平面平行. 由**定义 2.6.1 (Weingarten 变换/形状算子)**, $\boldsymbol{n}_{\alpha}=-\mathrm{d}\boldsymbol{n}\left(\boldsymbol{r}_{\alpha}\right)=W\left(\boldsymbol{r}_{\alpha}\right)\in{}T_{\boldsymbol{r}}S$ 是切向量, 故
 
 $$
 \partial_{\alpha}\boldsymbol{r}_{\lambda}=\boldsymbol{r}_{\alpha}+\lambda\boldsymbol{n}_{\alpha}\in{}T_{\boldsymbol{r}}S,\quad\alpha=1,2.
@@ -261,7 +261,7 @@ $$
 \boldsymbol{n}_{\lambda}=\boldsymbol{n}.
 $$
 
-(2) 高斯曲率与平均曲率.
+(2) Gauss 曲率与平均曲率.
 
 沿用 (1) 中同时对角化的参数 ($g_{\alpha\beta}=\delta_{\alpha\beta}$, $b_{\alpha\beta}=k_{\alpha}\delta_{\alpha\beta}$), 由 $\boldsymbol{r}_{\lambda,\alpha}=\left(1-\lambda{}k_{\alpha}\right)\boldsymbol{r}_{\alpha}$ 且 $\boldsymbol{r}_{\alpha}$ 两两正交,
 
@@ -286,7 +286,7 @@ $$
 \mathrm{II}_{\lambda}=k_{1}\left(1-\lambda{}k_{1}\right)\mathrm{d}u^{2}+k_{2}\left(1-\lambda{}k_{2}\right)\mathrm{d}v^{2}.
 $$
 
-$\mathrm{I}_{\lambda}$ 与 $\mathrm{II}_{\lambda}$ 同时对角且坐标方向是主方向 (仍由**定义 3.1.3 (主曲率与主方向)**: $\left\{1,2\right\}$ 方向上的魏因加滕变换对角), 故 $S_{\lambda}$ 的主曲率由**命题 3.6.2 (特征方程与 $H,K$)** 的特征方程给出, 在同时对角化参数下即比值
+$\mathrm{I}_{\lambda}$ 与 $\mathrm{II}_{\lambda}$ 同时对角且坐标方向是主方向 (仍由**定义 3.1.3 (主曲率与主方向)**: $\left\{1,2\right\}$ 方向上的 Weingarten 变换对角), 故 $S_{\lambda}$ 的主曲率由**命题 3.6.2 (特征方程与 $H,K$)** 的特征方程给出, 在同时对角化参数下即比值
 
 $$
 k_{\alpha}^{\lambda}=\frac{b_{\alpha\alpha,\lambda}}{g_{\alpha\alpha,\lambda}}=\frac{k_{\alpha}\left(1-\lambda{}k_{\alpha}\right)}{\left(1-\lambda{}k_{\alpha}\right)^{2}}=\frac{k_{\alpha}}{1-\lambda{}k_{\alpha}}\quad\left(\alpha=1,2\right).
@@ -305,9 +305,9 @@ $$
 
 $\blacksquare$
 
-## 4.35 (谢尔克曲面的唯一性)
+## 4.35 (Scherk 曲面的唯一性)
 
-若曲面 $z=f\left(x\right)+g\left(y\right)$ 是极小曲面, 证明除相差一个常数外它可以写成 $\frac{1}{a}\ln\frac{\cos{}ay}{\cos{}ax}$, 这个曲面称为谢尔克曲面.
+若曲面 $z=f\left(x\right)+g\left(y\right)$ 是极小曲面, 证明除相差一个常数外它可以写成 $\frac{1}{a}\ln\frac{\cos{}ay}{\cos{}ax}$, 这个曲面称为 Scherk 曲面.
 
 ### 解答 4.35
 
@@ -524,13 +524,13 @@ $$
 
 $\blacksquare$
 
-## 5 (曲面的面积与高斯曲率的面积比)
+## 5 (曲面的面积与 Gauss 曲率的面积比)
 
 设 $S$ 是参数曲面片 $\boldsymbol{r}:D\to\mathbb{R}^{3}$, $\left(u,v\right)\mapsto\boldsymbol{r}\left(u,v\right)$.
 
 (a) 定义参数曲面片 $S$ 的面积为 $\mathrm{Area}\left(S\right):=\int_{D}\left|\boldsymbol{r}_u\times\boldsymbol{r}_v\right|\mathrm{d}u\,\mathrm{d}v=\int_{D}\sqrt{g_{11}g_{22}-g_{12}^{2}}\,\mathrm{d}u\,\mathrm{d}v$. 试证明面积的定义与参数选取无关.
 
-(b) 设 $p_0=\boldsymbol{r}\left(u_0,v_0\right)$ 是参数曲面片上的一点, 且高斯曲率 $K\left(p_0\right)>0$. 考虑参数区域 $D$ 中 $\left(u_0,v_0\right)$ 的球形开邻域 $B_{\delta}\left(u_0,v_0\right):=\left\{\left(u,v\right)\mid\sqrt{\left(u-u_0\right)^{2}+\left(v-v_0\right)^{2}}<\delta\right\}$. 试证明当 $\delta$ 充分小时, $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}:B_{\delta}\left(u_0,v_0\right)\to\mathbb{R}^{3}$, $\left(u,v\right)\mapsto\boldsymbol{n}\left(u,v\right)$ 是参数曲面片, 即单位球面 $S^{2}\left(1\right)$ 在点 $\boldsymbol{n}\left(u_0,v_0\right)$ 附近的参数化, 其中 $g$ 和 $\boldsymbol{n}$ 分别是参数曲面片 $S$ 的高斯映射和单位法向量. 进一步证明
+(b) 设 $p_0=\boldsymbol{r}\left(u_0,v_0\right)$ 是参数曲面片上的一点, 且 Gauss 曲率 $K\left(p_0\right)>0$. 考虑参数区域 $D$ 中 $\left(u_0,v_0\right)$ 的球形开邻域 $B_{\delta}\left(u_0,v_0\right):=\left\{\left(u,v\right)\mid\sqrt{\left(u-u_0\right)^{2}+\left(v-v_0\right)^{2}}<\delta\right\}$. 试证明当 $\delta$ 充分小时, $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}:B_{\delta}\left(u_0,v_0\right)\to\mathbb{R}^{3}$, $\left(u,v\right)\mapsto\boldsymbol{n}\left(u,v\right)$ 是参数曲面片, 即单位球面 $S^{2}\left(1\right)$ 在点 $\boldsymbol{n}\left(u_0,v_0\right)$ 附近的参数化, 其中 $g$ 和 $\boldsymbol{n}$ 分别是参数曲面片 $S$ 的 Gauss 映射和单位法向量. 进一步证明
 
 $$
 K\left(p_0\right)=\lim_{\delta\to0}\frac{\mathrm{Area}\left(\widetilde{\boldsymbol{r}}\left(B_{\delta}\left(u_0,v_0\right)\right)\right)}{\mathrm{Area}\left(\boldsymbol{r}\left(B_{\delta}\left(u_0,v_0\right)\right)\right)}.
@@ -563,7 +563,7 @@ $$
 
 $\blacksquare$
 
-(b) $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}$ 是参数曲面片及极限公式. 先证正则性. 由**定义 2.6.1 (魏因加滕变换/形状算子)**, $\boldsymbol{n}_{\alpha}=\partial_{\alpha}\boldsymbol{n}=-\mathrm{d}\boldsymbol{n}\left(\boldsymbol{r}_{\alpha}\right)=-W\left(\boldsymbol{r}_{\alpha}\right)=-b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$, 故 $\boldsymbol{n}_{\alpha}$ 在基 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\}$ 下的系数矩阵为 $\left(-b^{\beta}{}_{\alpha}\right)$, 得
+(b) $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}$ 是参数曲面片及极限公式. 先证正则性. 由**定义 2.6.1 (Weingarten 变换/形状算子)**, $\boldsymbol{n}_{\alpha}=\partial_{\alpha}\boldsymbol{n}=-\mathrm{d}\boldsymbol{n}\left(\boldsymbol{r}_{\alpha}\right)=-W\left(\boldsymbol{r}_{\alpha}\right)=-b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$, 故 $\boldsymbol{n}_{\alpha}$ 在基 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\}$ 下的系数矩阵为 $\left(-b^{\beta}{}_{\alpha}\right)$, 得
 
 $$
 \boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=\left(b^{1}{}_{1}b^{2}{}_{2}-b^{2}{}_{1}b^{1}{}_{2}\right)\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}

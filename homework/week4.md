@@ -219,7 +219,7 @@ $\blacksquare$
 
 ### 解答 1.11
 
-不一定相同, 指向是否相同由参数变换的雅可比行列式的符号决定.
+不一定相同, 指向是否相同由参数变换的 Jacobi 行列式的符号决定.
 
 由 $\boldsymbol{r}\left(x,y\right)=\boldsymbol{r}\left(u\left(x,y\right),v\left(x,y\right)\right)$ 与链式法则,
 

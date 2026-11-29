@@ -12,15 +12,15 @@
 > 
 > 设曲线 $C=\boldsymbol{c}\left(s\right)\subset{}S$ 以弧长参数化; 若其测地曲率 $k_g\equiv0$, 则称 $C$ 是曲面 $S$ 上的一条测地线.
 
-> **推导 6.5.3 (正交网下由高斯方程直接算出 $K$)**
+> **推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)**
 > 
-> 在正交网 $g_{12}=0$ 下, 由高斯方程把总曲率写成只含 $g_{\alpha\beta}$ 及其偏导的形式: $K=-\frac{1}{\sqrt{g_{11}g_{22}}}\left(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\right)$, 其中 $\partial_\alpha=\partial/\partial{}u^\alpha$.
+> 在正交网 $g_{12}=0$ 下, 由 Gauss 方程把总曲率写成只含 $g_{\alpha\beta}$ 及其偏导的形式: $K=-\frac{1}{\sqrt{g_{11}g_{22}}}\left(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\right)$, 其中 $\partial_\alpha=\partial/\partial{}u^\alpha$.
 
 > **说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)**
 > 
 > 设 $D$ 是单连通区域, 沿 $\partial{}D$ 正向前进时 $D$ 在左侧; 若 $\partial{}D=C_1\cup\cdots\cup{}C_n$ 分段光滑, 从 $C_i$ 到 $C_{i+1}$ 的外角 (即沿正向走过该顶点时切向转过的有向角) 为 $\alpha_i$, 则 $\int_{\partial{}D}\mathrm{d}\alpha+\sum_{i=1}^n\alpha_i=2\pi$.
 
-> **定理 6.5.5 (高斯-博内定理)**
+> **定理 6.5.5 (Gauss-Bonnet 定理)**
 > 
 > 设 $S$ 是参数化曲面, $D\subset{}S$ 是单连通区域, $\partial{}D$ 是分段光滑闭曲线 (沿正向前进时 $D$ 在左侧), $\alpha_i$ 是 $\partial{}D$ 在顶点处的外角, 则 $\int_DK\,\mathrm{d}A+\int_{\partial{}D}k_g\,\mathrm{d}s+\sum_{i=1}^n\alpha_i=2\pi$.
 
@@ -46,13 +46,13 @@ $$
 G\left(u,v\right)=1-u^2K\left(0,v\right)+o\left(u^2\right)\quad\left(u\to0\right),
 $$
 
-其中 $K$ 是曲面的高斯曲率.
+其中 $K$ 是曲面的 Gauss 曲率.
 
 ### 解答 1.16
 
 记 $\varphi\left(u,v\right):=\sqrt{G\left(u,v\right)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=\left|\boldsymbol{r}_2\right|^2>0$, 故 $\varphi$ 光滑且处处为正.
 
-题设的 $\mathrm{I}$ 是正交网 ($g_{12}=0$), 由**推导 6.5.3 (正交网下由高斯方程直接算出 $K$)**
+题设的 $\mathrm{I}$ 是正交网 ($g_{12}=0$), 由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)**
 
 $$
 K=-\frac{1}{\sqrt{g_{11}g_{22}}}\left(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\right).
@@ -72,7 +72,7 @@ $$
 \varphi\left(0,v\right)=\sqrt{G\left(0,v\right)}=1,\quad\varphi_u\left(0,v\right)=\frac{G_u\left(0,v\right)}{2\sqrt{G\left(0,v\right)}}=0.
 $$
 
-固定 $v$, 对 $\varphi$ 关于 $u$ 用带积分余项的泰勒公式 (把 $\varphi_{uu}$ 积两次),
+固定 $v$, 对 $\varphi$ 关于 $u$ 用带积分余项的 Taylor 公式 (把 $\varphi_{uu}$ 积两次),
 
 $$
 \varphi\left(u,v\right)=\varphi\left(0,v\right)+u\,\varphi_u\left(0,v\right)+\int_0^u\left(u-t\right)\varphi_{uu}\left(t,v\right)\mathrm{d}t=1-\int_0^u\left(u-t\right)K\left(t,v\right)\varphi\left(t,v\right)\mathrm{d}t.
@@ -106,7 +106,7 @@ $\blacksquare$
 
 ## 1.21 (负曲率曲面上测地线不再相交)
 
-设 $\boldsymbol{r}:D\to{}E^3$ 是一张曲面, $D$ 是单连通区域, $\boldsymbol{r}$ 的高斯曲率 $K<0$. 证明: 从 $D$ 内一点出发的两条测地线不会相交于 $D$ 内另一点.
+设 $\boldsymbol{r}:D\to{}E^3$ 是一张曲面, $D$ 是单连通区域, $\boldsymbol{r}$ 的 Gauss 曲率 $K<0$. 证明: 从 $D$ 内一点出发的两条测地线不会相交于 $D$ 内另一点.
 
 ### 解答 1.21
 
@@ -134,7 +134,7 @@ $$
 \int_{\partial{}A}k_g\,\mathrm{d}s=\sum_{i=1}^n\int_{\Gamma_i}k_g\,\mathrm{d}s=0.
 $$
 
-对 $A$ 用**定理 6.5.5 (高斯-博内定理)**. 由**说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)** 对外角的约定, 顶点处的外角是 $\pi-\beta_i$, 故
+对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)**. 由**说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)** 对外角的约定, 顶点处的外角是 $\pi-\beta_i$, 故
 
 $$
 \int_AK\,\mathrm{d}A+\sum_{i=1}^n\left(\pi-\beta_i\right)=2\pi,
@@ -150,7 +150,7 @@ $$
 
 $\blacksquare$
 
-## 1.22 (四边形的局部高斯-博内公式)
+## 1.22 (四边形的局部 Gauss-Bonnet 公式)
 
 设 $A$ 是曲面 $S$ 上的一个四边形, $P_i$ 是顶点, $\alpha_i$ 是相应的内角 $\left(i=1,2,3,4\right)$. 证明:
 
@@ -162,7 +162,7 @@ $$
 
 四边形 $A$ 由四段光滑弧围成, 同胚于圆盘, 是单连通区域. 沿 $\partial{}A$ 正向 (使 $A$ 在左侧) 前进, 在顶点 $P_i$ 处切向转过的外角与内角互补 (外角是沿正向走过该点时切向转过的有向角, 见**说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)**), 即外角 $\alpha_i^{\mathrm{ext}}=\pi-\alpha_i$.
 
-对 $A$ 用**定理 6.5.5 (高斯-博内定理)** ($n=4$, 边界四段光滑弧),
+对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)** ($n=4$, 边界四段光滑弧),
 
 $$
 \int_AK\,\mathrm{d}\sigma+\int_{\partial{}A}k_g\,\mathrm{d}s+\sum_{i=1}^4\left(\pi-\alpha_i\right)=2\pi.

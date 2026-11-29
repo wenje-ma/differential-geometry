@@ -10,15 +10,15 @@
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
-> 设曲面 $S$ 在一点的主曲率为 $k_1,k_2$. 称 $H:=\frac{k_1+k_2}{2}$ 为该点的平均曲率, 称 $K:=k_1k_2$ 为该点的总曲率 (高斯曲率).
+> 设曲面 $S$ 在一点的主曲率为 $k_1,k_2$. 称 $H:=\frac{k_1+k_2}{2}$ 为该点的平均曲率, 称 $K:=k_1k_2$ 为该点的总曲率 (Gauss 曲率).
 
-> **推导 4.2.1 (高斯方程的低指标形式)**
+> **推导 4.2.1 (Gauss 方程的低指标形式)**
 > 
 > 记 $R_{\alpha\beta\gamma\delta}:=g_{\alpha\varepsilon}\left(\partial_\delta\Gamma^\varepsilon{}_{\beta\gamma}-\partial_\gamma\Gamma^\varepsilon{}_{\beta\delta}+\Gamma^\tau{}_{\beta\gamma}\Gamma^\varepsilon{}_{\tau\delta}-\Gamma^\tau{}_{\beta\delta}\Gamma^\varepsilon{}_{\tau\gamma}\right)$, 则 $R_{\alpha\beta\gamma\delta}=b_{\beta\gamma}b_{\delta\alpha}-b_{\beta\delta}b_{\gamma\alpha}$, 特别地 $R_{1212}=b_{12}b_{21}-b_{22}b_{11}=-\det\left(b_{\alpha\beta}\right)$. 又 $\Gamma$ 只由 $g_{\alpha\beta}$ 及其一阶偏导确定, 故 $R_{\alpha\beta\gamma\delta}$ 完全由第一基本形式决定.
 
-> **定理 4.2.2 (高斯绝妙定理)**
+> **定理 4.2.2 (Gauss 绝妙定理)**
 > 
-> 曲面的总曲率 (高斯曲率) $K=k_1k_2=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=-\frac{R_{1212}}{\det\left(g_{\alpha\beta}\right)}$ 只依赖第一基本形式 $\mathrm{I}$ 的系数 $\left(g_{\alpha\beta}\right)$, 与第二基本形式无关; 换言之, 总曲率是曲面的内蕴量.
+> 曲面的总曲率 (Gauss 曲率) $K=k_1k_2=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=-\frac{R_{1212}}{\det\left(g_{\alpha\beta}\right)}$ 只依赖第一基本形式 $\mathrm{I}$ 的系数 $\left(g_{\alpha\beta}\right)$, 与第二基本形式无关; 换言之, 总曲率是曲面的内蕴量.
 
 > **例 5.2.1 (旋转面及其主曲率)**
 > 
@@ -36,9 +36,9 @@
 > 
 > $\sigma:S\to\widetilde{S}$ 是等距变换, 当且仅当 $\sigma^*\widetilde{\mathrm{I}}=\mathrm{I}$; 用矩阵写出即 $\begin{bmatrix}E&F\\F&G\end{bmatrix}=J_\sigma\begin{bmatrix}\widetilde{E}&\widetilde{F}\\\widetilde{F}&\widetilde{G}\end{bmatrix}J_\sigma^{T}$.
 
-> **定义 8.3.1 (克里斯托费尔符号)**
+> **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}\left(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta}\right)$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$) 的克里斯托费尔符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}\left(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta}\right)$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -112,9 +112,9 @@ $$
 
 $\blacksquare$
 
-## 2.1 (由第一基本形式求高斯曲率)
+## 2.1 (由第一基本形式求 Gauss 曲率)
 
-已知曲面的第一基本形式, 求高斯曲率:
+已知曲面的第一基本形式, 求 Gauss 曲率:
 
 (1) $\mathrm{I}=\mathrm{d}u\mathrm{d}u+u^{2}\mathrm{d}v\mathrm{d}v$;
 
@@ -126,9 +126,9 @@ $\blacksquare$
 
 ### 解答 2.1
 
-先看归约: 由**定理 4.2.2 (高斯绝妙定理)**, $K=-\frac{R_{1212}}{\det\left(g_{\alpha\beta}\right)}$; 由**推导 4.2.1 (高斯方程的低指标形式)**, $R_{1212}$ 用 $\Gamma^\varepsilon{}_{\alpha\beta}$ 及其一阶偏导表出; 由**定义 8.3.1 (克里斯托费尔符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 用 $g_{\alpha\beta}$ 及其一阶偏导表出. 故 $K$ 完全由所给的第一基本形式算出, 下面逐小题代入这三个公式.
+先看归约: 由**定理 4.2.2 (Gauss 绝妙定理)**, $K=-\frac{R_{1212}}{\det\left(g_{\alpha\beta}\right)}$; 由**推导 4.2.1 (Gauss 方程的低指标形式)**, $R_{1212}$ 用 $\Gamma^\varepsilon{}_{\alpha\beta}$ 及其一阶偏导表出; 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 用 $g_{\alpha\beta}$ 及其一阶偏导表出. 故 $K$ 完全由所给的第一基本形式算出, 下面逐小题代入这三个公式.
 
-再看正交参数下的化简: 设 $g_{12}=0$. 由**定义 8.3.1 (克里斯托费尔符号)**,
+再看正交参数下的化简: 设 $g_{12}=0$. 由**定义 8.3.1 (Christoffel 符号)**,
 
 $$
 \Gamma^1{}_{11}=\frac{\partial_1g_{11}}{2g_{11}},\quad\Gamma^1{}_{12}=\frac{\partial_2g_{11}}{2g_{11}},\quad\Gamma^1{}_{22}=-\frac{\partial_1g_{22}}{2g_{11}},
@@ -138,13 +138,13 @@ $$
 \Gamma^2{}_{11}=-\frac{\partial_2g_{11}}{2g_{22}},\quad\Gamma^2{}_{12}=\frac{\partial_1g_{22}}{2g_{22}},\quad\Gamma^2{}_{22}=\frac{\partial_2g_{22}}{2g_{22}},
 $$
 
-其余 $\Gamma^\varepsilon{}_{\alpha\beta}$ 中凡含 $g_{12}$ 或其偏导数的项均为零. 把这组 $\Gamma$ 代入**推导 4.2.1 (高斯方程的低指标形式)** 中 $R_{1212}$ 的定义 (此时因 $g_{12}=0$, 只有 $\varepsilon=1$ 的一项不为零), 逐项化简得
+其余 $\Gamma^\varepsilon{}_{\alpha\beta}$ 中凡含 $g_{12}$ 或其偏导数的项均为零. 把这组 $\Gamma$ 代入**推导 4.2.1 (Gauss 方程的低指标形式)** 中 $R_{1212}$ 的定义 (此时因 $g_{12}=0$, 只有 $\varepsilon=1$ 的一项不为零), 逐项化简得
 
 $$
 R_{1212}=\sqrt{g_{11}g_{22}}\left[\partial_2\left(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}\right)+\partial_1\left(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\right)\right],
 $$
 
-再由**定理 4.2.2 (高斯绝妙定理)** 与 $\det\left(g_{\alpha\beta}\right)=g_{11}g_{22}$,
+再由**定理 4.2.2 (Gauss 绝妙定理)** 与 $\det\left(g_{\alpha\beta}\right)=g_{11}g_{22}$,
 
 $$
 K=-\frac{1}{\sqrt{g_{11}g_{22}}}\left[\partial_2\left(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}\right)+\partial_1\left(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}}\right)\right].\tag{A}
@@ -214,7 +214,7 @@ $$
 \mathrm{d}u^{2}+2\cos\theta\,\mathrm{d}u\left(\mathrm{d}w-\cos\theta\,\mathrm{d}u\right)+\left(\mathrm{d}w-\cos\theta\,\mathrm{d}u\right)^{2}=\left(1-2\cos^{2}\theta+\cos^{2}\theta\right)\mathrm{d}u^{2}+\mathrm{d}w^{2}.
 $$
 
-由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=\mathrm{d}\widetilde{u}^{2}+\mathrm{d}w^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的高斯曲率为零; 由**定理 4.2.2 (高斯绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $\left(\widetilde{u},w\right)$ 下算出的 $K$ 与平面的 $K$ 相等, 故
+由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=\mathrm{d}\widetilde{u}^{2}+\mathrm{d}w^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的 Gauss 曲率为零; 由**定理 4.2.2 (Gauss 绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $\left(\widetilde{u},w\right)$ 下算出的 $K$ 与平面的 $K$ 相等, 故
 
 $$
 K=0.
@@ -230,7 +230,7 @@ re$
 
 ### 解答 2.2
 
-先在对应参数下 $\mathrm{I}=\lambda\widetilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\widetilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\widetilde{S}$ 在同一组参数下的系数记为 $\widetilde{g}_{\alpha\beta}$. 再看克里斯托费尔符号不变: 由**定义 8.3.1 (克里斯托费尔符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的克里斯托费尔符号为
+先在对应参数下 $\mathrm{I}=\lambda\widetilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\widetilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\widetilde{S}$ 在同一组参数下的系数记为 $\widetilde{g}_{\alpha\beta}$. 再看 Christoffel 符号不变: 由**定义 8.3.1 (Christoffel 符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的 Christoffel 符号为
 
 $$
 \Gamma^\varepsilon{}_{\alpha\beta}=\frac{1}{2}\left(\lambda\widetilde{g}\right)^{\varepsilon\tau}\left(\lambda\partial_\alpha\widetilde{g}_{\beta\tau}+\lambda\partial_\beta\widetilde{g}_{\alpha\tau}-\lambda\partial_\tau\widetilde{g}_{\alpha\beta}\right),
@@ -242,9 +242,9 @@ $$
 \Gamma^\varepsilon{}_{\alpha\beta}\left(\lambda\widetilde{g}\right)=\frac{1}{2}\widetilde{g}^{\varepsilon\tau}\left(\partial_\alpha\widetilde{g}_{\beta\tau}+\partial_\beta\widetilde{g}_{\alpha\tau}-\partial_\tau\widetilde{g}_{\alpha\beta}\right)=\Gamma^\varepsilon{}_{\alpha\beta}\left(\widetilde{g}\right).
 $$
 
-即 $S$ 与 $\widetilde{S}$ 在对应参数下有相同的克里斯托费尔符号.
+即 $S$ 与 $\widetilde{S}$ 在对应参数下有相同的 Christoffel 符号.
 
-最后看黎曼记号按 $\lambda$ 一次放大: 由**推导 4.2.1 (高斯方程的低指标形式)**,
+最后看 Riemann 记号按 $\lambda$ 一次放大: 由**推导 4.2.1 (Gauss 方程的低指标形式)**,
 
 $$
 R_{1212}=g_{1\varepsilon}\left(\partial_2\Gamma^\varepsilon{}_{21}-\partial_1\Gamma^\varepsilon{}_{22}+\Gamma^\tau{}_{21}\Gamma^\varepsilon{}_{\tau2}-\Gamma^\tau{}_{22}\Gamma^\varepsilon{}_{\tau1}\right).
@@ -256,7 +256,7 @@ $$
 R_{1212}\left(\lambda\widetilde{g}\right)=\lambda{}R_{1212}\left(\widetilde{g}\right).
 $$
 
-又 $\det\left(\lambda\widetilde{g}\right)=\lambda^{2}\det\left(\widetilde{g}\right)$. 最后由**定理 4.2.2 (高斯绝妙定理)**,
+又 $\det\left(\lambda\widetilde{g}\right)=\lambda^{2}\det\left(\widetilde{g}\right)$. 最后由**定理 4.2.2 (Gauss 绝妙定理)**,
 
 $$
 K=-\frac{R_{1212}\left(\lambda\widetilde{g}\right)}{\det\left(\lambda\widetilde{g}\right)}=-\frac{\lambda{}R_{1212}\left(\widetilde{g}\right)}{\lambda^{2}\det\left(\widetilde{g}\right)}=\frac{1}{\lambda}\left(-\frac{R_{1212}\left(\widetilde{g}\right)}{\det\left(\widetilde{g}\right)}\right)=\frac{1}{\lambda}\widetilde{K}.
@@ -264,11 +264,11 @@ $$
 
 $\blacksquare$
 
-## 2.3 (两张抛物面的高斯曲率与等距)
+## 2.3 (两张抛物面的 Gauss 曲率与等距)
 
 设曲面 $S:\boldsymbol{r}\left(u,v\right)=\left(au,bv,\frac{au^{2}+bv^{2}}{2}\right)$ 与 $\widetilde{S}:\widetilde{\boldsymbol{r}}\left(\widetilde{u},\widetilde{v}\right)=\left(\widetilde{a}\widetilde{u},\widetilde{b}\widetilde{v},\frac{\widetilde{a}\widetilde{u}^{2}+\widetilde{b}\widetilde{v}^{2}}{2}\right)$.
 
-(1) 证明: 当 $ab=\widetilde{a}\widetilde{b}$ 时, 在对应 $\left(u,v\right)=\left(\widetilde{u},\widetilde{v}\right)$ 下, $S$ 与 $\widetilde{S}$ 的高斯曲率相等;
+(1) 证明: 当 $ab=\widetilde{a}\widetilde{b}$ 时, 在对应 $\left(u,v\right)=\left(\widetilde{u},\widetilde{v}\right)$ 下, $S$ 与 $\widetilde{S}$ 的 Gauss 曲率相等;
 
 (2) $\left(a,b\right)$ 与 $\left(\widetilde{a},\widetilde{b}\right)$ 满足什么关系时, $S$ 与 $\widetilde{S}$ 有等距变换?
 
@@ -306,7 +306,7 @@ $$
 \det\left(g_{\alpha\beta}\right)=a^{2}b^{2}\left(1+u^{2}\right)\left(1+v^{2}\right)-a^{2}b^{2}u^{2}v^{2}=a^{2}b^{2}\left(1+u^{2}+v^{2}\right)=a^{2}b^{2}W^{2},
 $$
 
-由 (C) 得 $\det\left(b_{\alpha\beta}\right)=\frac{ab}{W^{2}}$. 代入**定理 4.2.2 (高斯绝妙定理)**,
+由 (C) 得 $\det\left(b_{\alpha\beta}\right)=\frac{ab}{W^{2}}$. 代入**定理 4.2.2 (Gauss 绝妙定理)**,
 
 $$
 K=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=\frac{ab/W^{2}}{a^{2}b^{2}W^{2}}=\frac{1}{ab\left(1+u^{2}+v^{2}\right)^{2}}.\tag{D}
@@ -344,7 +344,7 @@ $$
 
 $\blacksquare$
 
-接着看必要性, 曲率的最大值: 设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (高斯绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 由 (D), $K=\frac{1}{abW^{4}}\le\frac{1}{ab}$, 等号只在顶点 $\left(u,v\right)=\left(0,0\right)$ 成立 ($W\ge1$ 且只在顶点取等号); $\widetilde{K}$ 同法以 $\frac{1}{\widetilde{a}\widetilde{b}}$ 为最大值. 等距是一一对应且保持 $K$, 故 $K$ 与 $\widetilde{K}$ 的值域相同, 于是
+接着看必要性, 曲率的最大值: 设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 由 (D), $K=\frac{1}{abW^{4}}\le\frac{1}{ab}$, 等号只在顶点 $\left(u,v\right)=\left(0,0\right)$ 成立 ($W\ge1$ 且只在顶点取等号); $\widetilde{K}$ 同法以 $\frac{1}{\widetilde{a}\widetilde{b}}$ 为最大值. 等距是一一对应且保持 $K$, 故 $K$ 与 $\widetilde{K}$ 的值域相同, 于是
 
 $$
 ab=\widetilde{a}\widetilde{b}.\tag{F}
@@ -487,7 +487,7 @@ $$
 -\frac{1}{2}\left(u^{\alpha}\right)'\partial_\alpha{}g_{11}+g_{11}\left(u^{\alpha}\right)'\Gamma^{1}{}_{1\alpha}=0.\tag{D}
 $$
 
-然后算出 $g_{11}\Gamma^{1}{}_{1\alpha}$: 记 $\Gamma_{1\alpha1}:=g_{1\varepsilon}\Gamma^{\varepsilon}{}_{1\alpha}$. 由**定义 8.3.1 (克里斯托费尔符号)**,
+然后算出 $g_{11}\Gamma^{1}{}_{1\alpha}$: 记 $\Gamma_{1\alpha1}:=g_{1\varepsilon}\Gamma^{\varepsilon}{}_{1\alpha}$. 由**定义 8.3.1 (Christoffel 符号)**,
 
 $$
 \Gamma_{1\alpha1}=\frac{1}{2}g_{1\varepsilon}g^{\varepsilon\lambda}\left(\partial_1g_{\alpha\lambda}+\partial_\alpha{}g_{1\lambda}-\partial_\lambda{}g_{1\alpha}\right),
@@ -529,15 +529,15 @@ $$
 
 $\blacksquare$
 
-## 3.1 (由高斯绝妙定理判定不等距)
+## 3.1 (由 Gauss 绝妙定理判定不等距)
 
-利用高斯绝妙定理证明下列正则曲面或其一部分都不等距:
+利用 Gauss 绝妙定理证明下列正则曲面或其一部分都不等距:
 
 (1) $S^{2}\left(1\right)$; (2) 圆柱面 $C$; (3) $z=x^{2}-y^{2}$.
 
 ### 解答 3.1
 
-设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下两组系数满足 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (高斯绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 等距变换限制在参数区域的任意一块上仍是等距变换, 故只需比较三张曲面的 $K$ 的取值范围.
+设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下两组系数满足 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 等距变换限制在参数区域的任意一块上仍是等距变换, 故只需比较三张曲面的 $K$ 的取值范围.
 
 (1) 把单位球面写成旋转面, 取**例 5.2.1 (旋转面及其主曲率)** 的母线 $x^2=\sin{}t$, $x^3=\cos{}t$ $\left(0<{}t<\pi\right)$, 则 $\left(x^2\right)'=\cos{}t$, $\left(x^3\right)'=-\sin{}t$, $\left(x^2\right)''=-\sin{}t$, $\left(x^3\right)''=-\cos{}t$, $A=\cos^{2}t+\sin^{2}t=1$. 由**例 5.2.1 (旋转面及其主曲率)**
 
@@ -575,7 +575,7 @@ $$
 b_{11}=\frac{2}{W},\quad{}b_{12}=0,\quad{}b_{22}=-\frac{2}{W},
 $$
 
-故 $\det\left(b_{\alpha\beta}\right)=-\frac{4}{W^{2}}$. 由**定理 4.2.2 (高斯绝妙定理)**
+故 $\det\left(b_{\alpha\beta}\right)=-\frac{4}{W^{2}}$. 由**定理 4.2.2 (Gauss 绝妙定理)**
 
 $$
 K=\frac{-4/W^{2}}{W^{2}}=-\frac{4}{\left(1+4u^{2}+4v^{2}\right)^{2}}<0.
@@ -583,13 +583,13 @@ $$
 
 $\blacksquare$
 
-三张曲面的高斯曲率分别处处等于 $1$, $0$ 与负数, 任意两张都不可能在对应点处相等, 由上面的论证它们两两不等距, 其一部分也不等距.
+三张曲面的 Gauss 曲率分别处处等于 $1$, $0$ 与负数, 任意两张都不可能在对应点处相等, 由上面的论证它们两两不等距, 其一部分也不等距.
 
 $\blacksquare$
 
-## 3.2 (高斯曲率相同而互不等距的一对曲面)
+## 3.2 (Gauss 曲率相同而互不等距的一对曲面)
 
-给定参数曲面片 $S_1:\boldsymbol{r}_1\left(u,v\right)=\left(u\cos{}v,u\sin{}v,\log{}u\right)$ 与 $S_2:\boldsymbol{r}_2\left(u,v\right)=\left(u\cos{}v,u\sin{}v,v\right)$. 证明: $S_1$ 在点 $\boldsymbol{r}_1\left(u,v\right)$ 和 $S_2$ 在相应点 $\boldsymbol{r}_2\left(u,v\right)$ 处的高斯曲率相同, 但是 $S_1$ 和 $S_2$ 不等距.
+给定参数曲面片 $S_1:\boldsymbol{r}_1\left(u,v\right)=\left(u\cos{}v,u\sin{}v,\log{}u\right)$ 与 $S_2:\boldsymbol{r}_2\left(u,v\right)=\left(u\cos{}v,u\sin{}v,v\right)$. 证明: $S_1$ 在点 $\boldsymbol{r}_1\left(u,v\right)$ 和 $S_2$ 在相应点 $\boldsymbol{r}_2\left(u,v\right)$ 处的 Gauss 曲率相同, 但是 $S_1$ 和 $S_2$ 不等距.
 
 ### 解答 3.2
 
@@ -619,7 +619,7 @@ $$
 b_{11}=0,\quad{}b_{12}=\left\langle\boldsymbol{r}_{uv},\boldsymbol{n}\right\rangle=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W},\quad{}b_{22}=\left\langle\boldsymbol{r}_{vv},\boldsymbol{n}\right\rangle=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0.
 $$
 
-由**定理 4.2.2 (高斯绝妙定理)**
+由**定理 4.2.2 (Gauss 绝妙定理)**
 
 $$
 K_2=\frac{0-\left(-\frac{1}{W}\right)^{2}}{1\cdot\left(1+u^{2}\right)}=-\frac{1}{\left(1+u^{2}\right)^{2}}.
@@ -627,11 +627,11 @@ $$
 
 $\blacksquare$
 
-然后比较上两段的结论, $K_1=K_2$ 是同一个函数, 即两曲面在相应点处的高斯曲率相同.
+然后比较上两段的结论, $K_1=K_2$ 是同一个函数, 即两曲面在相应点处的 Gauss 曲率相同.
 
 $\blacksquare$
 
-然后看不等距: 反设存在等距变换 $\sigma:S_1\to{}S_2$. 由**命题 7.1.5 (等距变换的判别)** 与**定理 4.2.2 (高斯绝妙定理)**, 对应点处 $K_1=K_2$; 且等距保持曲线长度, 从而把 $K$ 的等值线送到 $K$ 的等值线并保持其长度.
+然后看不等距: 反设存在等距变换 $\sigma:S_1\to{}S_2$. 由**命题 7.1.5 (等距变换的判别)** 与**定理 4.2.2 (Gauss 绝妙定理)**, 对应点处 $K_1=K_2$; 且等距保持曲线长度, 从而把 $K$ 的等值线送到 $K$ 的等值线并保持其长度.
 
 然后看 $K$ 的等值线: 由上面的结果, $K_1$ 只依赖 $u$, 在 $u>0$ 上 $u^{2}+1$ 严格单调增, 故 $K_1=c$ $\left(-1<{}c<0\right)$ 的等值线是纬圆 $u=u_0$, 其中
 

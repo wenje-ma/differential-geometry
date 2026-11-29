@@ -40,9 +40,9 @@
 > 
 > 称由切向量场 $\left(\boldsymbol{W},\boldsymbol{V}\right)$ 给出切向量场 $D_{\boldsymbol{W}}\boldsymbol{V}$ 的运算 $D$ 为曲面 $S$ 上的协变微分, 若对任意光滑函数 $\lambda,\mu$ 与任意切向量场 $\boldsymbol{W},\boldsymbol{W}_1,\boldsymbol{W}_2,\boldsymbol{V},\boldsymbol{V}_1,\boldsymbol{V}_2$ 满足 $D_{\lambda\boldsymbol{W}_1+\mu\boldsymbol{W}_2}\boldsymbol{V}=\lambda{}D_{\boldsymbol{W}_1}\boldsymbol{V}+\mu{}D_{\boldsymbol{W}_2}\boldsymbol{V}$, $D_{\boldsymbol{W}}\left(\lambda\boldsymbol{V}_1+\mu\boldsymbol{V}_2\right)=\boldsymbol{W}\left(\lambda\right)\boldsymbol{V}_1+\lambda{}D_{\boldsymbol{W}}\boldsymbol{V}_1+\boldsymbol{W}\left(\mu\right)\boldsymbol{V}_2+\mu{}D_{\boldsymbol{W}}\boldsymbol{V}_2$, $\boldsymbol{W}\left\langle\boldsymbol{V}_1,\boldsymbol{V}_2\right\rangle=\left\langle{}D_{\boldsymbol{W}}\boldsymbol{V}_1,\boldsymbol{V}_2\right\rangle+\left\langle\boldsymbol{V}_1,{D}_{\boldsymbol{W}}\boldsymbol{V}_2\right\rangle$, $D_{\boldsymbol{r}_\alpha}\boldsymbol{r}_\beta=D_{\boldsymbol{r}_\beta}\boldsymbol{r}_\alpha$.
 
-> **定义 8.3.1 (克里斯托费尔符号)**
+> **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}\left(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta}\right)$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$) 的克里斯托费尔符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导完全确定, 且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}\left(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta}\right)$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导完全确定, 且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -264,7 +264,7 @@ $$
 \left\langle\boldsymbol{n}\times\boldsymbol{a},\boldsymbol{n}\times\boldsymbol{b}\right\rangle=\left\langle\boldsymbol{n},\boldsymbol{n}\right\rangle\left\langle\boldsymbol{a},\boldsymbol{b}\right\rangle-\left\langle\boldsymbol{n},\boldsymbol{b}\right\rangle\left\langle\boldsymbol{a},\boldsymbol{n}\right\rangle=\left\langle\boldsymbol{a},\boldsymbol{b}\right\rangle.
 $$
 
-由**定义 8.2.1 (协变微分)** 的莱布尼茨法则, 对上面 $\boldsymbol{w}$ 的展开式求导,
+由**定义 8.2.1 (协变微分)** 的 Leibniz 法则, 对上面 $\boldsymbol{w}$ 的展开式求导,
 
 $$
 \frac{D\boldsymbol{w}}{\mathrm{d}t}=\theta'\left(-\sin\theta\,\boldsymbol{v}+\cos\theta\,\boldsymbol{e}_2\right)+\cos\theta\frac{D\boldsymbol{v}}{\mathrm{d}t}+\sin\theta\frac{D\boldsymbol{e}_2}{\mathrm{d}t}.
@@ -452,7 +452,7 @@ $$
 
 即 $\mathrm{I}=\mathrm{d}\theta^2+\mathrm{d}u^2$, 全部系数为常数.
 
-由**定义 8.3.1 (克里斯托费尔符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 只由 $g_{\alpha\beta}$ 及其一阶偏导算出, 而上面的 $g_{\alpha\beta}$ 全为常数, 故
+由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 只由 $g_{\alpha\beta}$ 及其一阶偏导算出, 而上面的 $g_{\alpha\beta}$ 全为常数, 故
 
 $$
 \Gamma^\varepsilon{}_{\alpha\beta}\equiv0,\quad\alpha,\beta,\varepsilon\in\left\{1,2\right\}.

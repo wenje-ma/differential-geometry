@@ -8,11 +8,11 @@
 > 
 > 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
-> **定义 2.6.1 (魏因加滕变换/形状算子)**
+> **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
-> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 因 $\partial_{\beta}\boldsymbol{n}$ 是切向量, $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_0\right)}S$, $\mathrm{d}\boldsymbol{n}\left(\boldsymbol{v}\right)=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}\left(u_0\right)}S\to{}T_{\boldsymbol{r}\left(u_0\right)}S$, 它是切空间到自身的线性映射, 称为曲面的魏因加滕变换 (形状算子); 在自然基 $\left\{\boldsymbol{r}_1,\boldsymbol{r}_2\right\}$ 下其系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$.
+> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 因 $\partial_{\beta}\boldsymbol{n}$ 是切向量, $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_0\right)}S$, $\mathrm{d}\boldsymbol{n}\left(\boldsymbol{v}\right)=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}\left(u_0\right)}S\to{}T_{\boldsymbol{r}\left(u_0\right)}S$, 它是切空间到自身的线性映射, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\left\{\boldsymbol{r}_1,\boldsymbol{r}_2\right\}$ 下其系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$.
 
-> **推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)**
+> **推导 2.7.1 (Christoffel 符号由第一基本形式确定)**
 > 
 > 记 $\Gamma_{\alpha\beta\tau}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\right\rangle$, 则 $\Gamma_{\alpha\beta\tau}=g_{\gamma\tau}\Gamma^{\gamma}{}_{\alpha\beta}$, 且 $\Gamma_{\alpha\beta\varepsilon}=\frac{1}{2}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, 故 $\Gamma^{\gamma}{}_{\alpha\beta}$ 完全由第一基本形式确定, 且 $\Gamma^{\gamma}{}_{\alpha\beta}=\Gamma^{\gamma}{}_{\beta\alpha}$.
 
@@ -34,21 +34,21 @@
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
-> 设曲面 $S$ 在一点的主曲率为 $k_{1},k_{2}$. 称 $H:=\frac{k_{1}+k_{2}}{2}$ 为该点的平均曲率, 称 $K:=k_{1}k_{2}$ 为该点的总曲率 (高斯曲率).
+> 设曲面 $S$ 在一点的主曲率为 $k_{1},k_{2}$. 称 $H:=\frac{k_{1}+k_{2}}{2}$ 为该点的平均曲率, 称 $K:=k_{1}k_{2}$ 为该点的总曲率 (Gauss 曲率).
 
 > **命题 3.6.2 (特征方程与 $H,K$)**
 > 
 > 主曲率 $k_{1},k_{2}$ 是方程 $\det\left(b_{\alpha\beta}-kg_{\alpha\beta}\right)=0$ 的根, 该方程等价于 $k^{2}-2Hk+K=0$. 于是 $\operatorname{tr}\left(g^{-1}b\right)=k_{1}+k_{2}=2H$, $\det\left(g^{-1}b\right)=k_{1}k_{2}=K$.
 
-> **推导 4.1.2 (高斯方程与科达齐方程)**
+> **推导 4.1.2 (Gauss 方程与 Codazzi 方程)**
 > 
-> 把运动方程代入 $\partial_{\gamma}\partial_{\beta}\boldsymbol{r}_{\alpha}=\partial_{\beta}\partial_{\gamma}\boldsymbol{r}_{\alpha}$ 并比较系数, 切向部分给出高斯方程 $\partial_{\gamma}\Gamma^{\delta}{}_{\alpha\beta}-\partial_{\beta}\Gamma^{\delta}{}_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}\Gamma^{\delta}{}_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}\Gamma^{\delta}{}_{\varepsilon\beta}-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 法向部分给出科达齐方程 $\partial_{\gamma}b_{\alpha\beta}-\partial_{\beta}b_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}b_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}b_{\varepsilon\beta}=0$.
+> 把运动方程代入 $\partial_{\gamma}\partial_{\beta}\boldsymbol{r}_{\alpha}=\partial_{\beta}\partial_{\gamma}\boldsymbol{r}_{\alpha}$ 并比较系数, 切向部分给出 Gauss 方程 $\partial_{\gamma}\Gamma^{\delta}{}_{\alpha\beta}-\partial_{\beta}\Gamma^{\delta}{}_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}\Gamma^{\delta}{}_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}\Gamma^{\delta}{}_{\varepsilon\beta}-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 法向部分给出 Codazzi 方程 $\partial_{\gamma}b_{\alpha\beta}-\partial_{\beta}b_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}b_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}b_{\varepsilon\beta}=0$.
 
 > **定理 4.1.3 (曲面的基本定理)**
 > 
-> 设 $\varphi=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$, $\psi=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 是参数域 $D$ 上的两个二次微分式, $\left(g_{\alpha\beta}\right)$ 对称正定, $\left(b_{\alpha\beta}\right)$ 对称. 则存在曲面 $\boldsymbol{r}:D\to{}E^{3}$ 以 $\varphi,\psi$ 为第一, 第二基本形式, 当且仅当 $\left(g_{\alpha\beta}\right),\left(b_{\alpha\beta}\right)$ 满足高斯-科达齐方程组; 且这样的曲面在 $E^{3}$ 的刚体运动意义下唯一.
+> 设 $\varphi=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$, $\psi=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 是参数域 $D$ 上的两个二次微分式, $\left(g_{\alpha\beta}\right)$ 对称正定, $\left(b_{\alpha\beta}\right)$ 对称. 则存在曲面 $\boldsymbol{r}:D\to{}E^{3}$ 以 $\varphi,\psi$ 为第一, 第二基本形式, 当且仅当 $\left(g_{\alpha\beta}\right),\left(b_{\alpha\beta}\right)$ 满足 Gauss-Codazzi 方程组; 且这样的曲面在 $E^{3}$ 的刚体运动意义下唯一.
 
-> **定理 4.2.2 (高斯绝妙定理)**
+> **定理 4.2.2 (Gauss 绝妙定理)**
 > 
 > 曲面的总曲率 $K\left(u\right)=k_{1}k_{2}=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=-\frac{R_{1212}}{\det\left(g_{\alpha\beta}\right)}$, 只依赖第一基本形式的系数 $\left(g_{\alpha\beta}\right)$, 与第二基本形式无关; 即总曲率是内蕴量.
 
@@ -72,9 +72,9 @@
 > 
 > (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{\left|\boldsymbol{c}'\right|}$, 直母线沿准线的切线方向, 曲面是切线面.
 
-## 1.6 (正交曲率线网下科达齐方程的化简)
+## 1.6 (正交曲率线网下 Codazzi 方程的化简)
 
-证明: 当 $\left(u,v\right)$ 是曲面的正交曲率线网时, 科达齐方程可简化为
+证明: 当 $\left(u,v\right)$ 是曲面的正交曲率线网时, Codazzi 方程可简化为
 
 $$
 L_{v}=HE_{v},\quad{}N_{u}=HG_{u},
@@ -92,7 +92,7 @@ $$
 
 由 $\left(g_{\alpha\beta}\right)$ 对角, 其逆矩阵也对角: $g^{11}=\frac{1}{g_{11}}$, $g^{22}=\frac{1}{g_{22}}$, $g^{12}=0$.
 
-再算出用到的克里斯托费尔符号. 由**推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)** 的公式, 并注意 $\partial_{1}g_{12}=\partial_{2}g_{12}=0$ 与 $\partial_{1}g_{11}$, $\partial_{2}g_{11}$ 只需保留真正出现者:
+再算出用到的 Christoffel 符号. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式, 并注意 $\partial_{1}g_{12}=\partial_{2}g_{12}=0$ 与 $\partial_{1}g_{11}$, $\partial_{2}g_{11}$ 只需保留真正出现者:
 
 $$
 \Gamma^{1}{}_{12}=\Gamma^{1}{}_{21}=\frac{1}{2}g^{11}\left(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12}\right)=\frac{\partial_{2}g_{11}}{2g_{11}},\tag{B}
@@ -110,7 +110,7 @@ $$
 \Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}=\frac{1}{2}g^{22}\left(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12}\right)=\frac{\partial_{1}g_{22}}{2g_{22}}.\tag{E}
 $$
 
-接着看科达齐方程的 $\left(1,1,2\right$ 分量). 在**推导 4.1.2 (高斯方程与科达齐方程)** 的科达齐方程中取 $\alpha=1$, $\beta=1$, $\gamma=2$:
+接着看 Codazzi 方程的 $\left(1,1,2\right$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=1$, $\beta=1$, $\gamma=2$:
 
 $$
 \partial_{2}b_{11}-\partial_{1}b_{12}+\Gamma^{\varepsilon}{}_{11}b_{\varepsilon2}-\Gamma^{\varepsilon}{}_{12}b_{\varepsilon1}=0.
@@ -145,7 +145,7 @@ $$
 
 $\blacksquare$
 
-最后看科达齐方程的 $\left(2,2,1\right$ 分量). 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$:
+最后看 Codazzi 方程的 $\left(2,2,1\right$ 分量). 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$:
 
 $$
 \partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0,
@@ -198,7 +198,7 @@ $$
 
 其中 $k_{1}+k_{2}=2H$ 用了**定义 3.6.1 (平均曲率与总曲率)** (或**命题 3.6.2 (特征方程与 $H,K$)**). 不妨设 $\varepsilon>0$ (若 $\varepsilon<0$, 交换 $u,v$ 两坐标, $\varepsilon$ 变号而 $H$ 与结论的形式不变).
 
-再看科达齐方程给出 $\left(\varepsilon{}g_{11}\right_{v}=0$ 等). 由**解答 1.6** 的第三个式子 (科达齐方程的 $\left(1,1,2\right)$ 分量), 在 (A) 之下有
+再看 Codazzi 方程给出 $\left(\varepsilon{}g_{11}\right_{v}=0$ 等). 由**解答 1.6** 的第三个式子 (Codazzi 方程的 $\left(1,1,2\right)$ 分量), 在 (A) 之下有
 
 $$
 \partial_{2}b_{11}=H\partial_{2}g_{11}.
@@ -269,25 +269,25 @@ $\blacksquare$
 
 ### 解答 1.8
 
-即 $g_{\alpha\beta}$ 与 $b_{\alpha\beta}$ 都是常数矩阵的情形. 先看 $\Gamma=0$ 的情形. 由**推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)**, $\Gamma^{\gamma}{}_{\alpha\beta}$ 是 $g_{\alpha\beta}$ 及其一阶偏导的表达式; $g_{\alpha\beta}$ 为常数使这些偏导全为零, 于是
+即 $g_{\alpha\beta}$ 与 $b_{\alpha\beta}$ 都是常数矩阵的情形. 先看 $\Gamma=0$ 的情形. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)**, $\Gamma^{\gamma}{}_{\alpha\beta}$ 是 $g_{\alpha\beta}$ 及其一阶偏导的表达式; $g_{\alpha\beta}$ 为常数使这些偏导全为零, 于是
 
 $$
 \Gamma^{\gamma}{}_{\alpha\beta}=0\quad\left(\forall\alpha,\beta,\gamma\right).\tag{A}
 $$
 
-再看高斯方程化为 $b$ 的秩条件. 把 (A) 代入**推导 4.1.2 (高斯方程与科达齐方程)** 中的高斯方程, 含 $\Gamma$ 的四项全为零, 得
+再看 Gauss 方程化为 $b$ 的秩条件. 把 (A) 代入**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 中的 Gauss 方程, 含 $\Gamma$ 的四项全为零, 得
 
 $$
 -b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0,\quad\text{即}\quad{}b_{\alpha\beta}b^{\delta}{}_{\gamma}=b_{\alpha\gamma}b^{\delta}{}_{\beta}.\tag{B}
 $$
 
-(B) 两端乘 $g_{\delta\varepsilon}$ 并对 $\delta$ 求和, 用 $b^{\delta}{}_{\gamma}=b_{\gamma\tau}g^{\tau\delta}$ (见**定义 2.6.1 (魏因加滕变换/形状算子)**) 与 $g^{\tau\delta}g_{\delta\varepsilon}=\delta^{\tau}{}_{\varepsilon}$:
+(B) 两端乘 $g_{\delta\varepsilon}$ 并对 $\delta$ 求和, 用 $b^{\delta}{}_{\gamma}=b_{\gamma\tau}g^{\tau\delta}$ (见**定义 2.6.1 (Weingarten 变换/形状算子)**) 与 $g^{\tau\delta}g_{\delta\varepsilon}=\delta^{\tau}{}_{\varepsilon}$:
 
 $$
 b_{\alpha\beta}b_{\gamma\varepsilon}=b_{\alpha\gamma}b_{\beta\varepsilon}.\tag{C}
 $$
 
-接着看总曲率为零. 在 (C) 中取 $\left(\alpha,\beta,\gamma,\varepsilon\right)=\left(1,1,2,2\right)$, 得 $b_{11}b_{22}=b_{12}^{2}$, 即 $\det\left(b_{\alpha\beta}\right)=0$. 由**定理 4.2.2 (高斯绝妙定理)**,
+接着看总曲率为零. 在 (C) 中取 $\left(\alpha,\beta,\gamma,\varepsilon\right)=\left(1,1,2,2\right)$, 得 $b_{11}b_{22}=b_{12}^{2}$, 即 $\det\left(b_{\alpha\beta}\right)=0$. 由**定理 4.2.2 (Gauss 绝妙定理)**,
 
 $$
 K=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=0.\tag{D}
@@ -379,9 +379,9 @@ $\blacksquare$
 
 ### 解答 1.9
 
-两问的 $\varphi,\psi$ 都没有 $\mathrm{d}u\mathrm{d}v$ 项, 即 $g_{12}=b_{12}=0$. 若存在这样的曲面, 则由**定理 4.1.3 (曲面的基本定理)**, $\left(g_{\alpha\beta}\right)$ 与 $\left(b_{\alpha\beta}\right)$ 必须满足高斯-科达齐方程组; 下面用其中两个分量导出矛盾.
+两问的 $\varphi,\psi$ 都没有 $\mathrm{d}u\mathrm{d}v$ 项, 即 $g_{12}=b_{12}=0$. 若存在这样的曲面, 则由**定理 4.1.3 (曲面的基本定理)**, $\left(g_{\alpha\beta}\right)$ 与 $\left(b_{\alpha\beta}\right)$ 必须满足 Gauss-Codazzi 方程组; 下面用其中两个分量导出矛盾.
 
-(1) 此时 $g_{11}=g_{22}=1$, $b_{11}=1$, $b_{22}=-1$. $g_{\alpha\beta}$ 为常数, 由**推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)** 的公式 $\Gamma^{\gamma}{}_{\alpha\beta}=0$; 代入**推导 4.1.2 (高斯方程与科达齐方程)** 的高斯方程得 $-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 两端乘 $g_{\delta\varepsilon}$ 求和得 $b_{\alpha\beta}b_{\gamma\varepsilon}=b_{\alpha\gamma}b_{\beta\varepsilon}$. 取 $\left(\alpha,\beta,\gamma,\varepsilon\right)=\left(1,1,2,2\right)$:
+(1) 此时 $g_{11}=g_{22}=1$, $b_{11}=1$, $b_{22}=-1$. $g_{\alpha\beta}$ 为常数, 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式 $\Gamma^{\gamma}{}_{\alpha\beta}=0$; 代入**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Gauss 方程得 $-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 两端乘 $g_{\delta\varepsilon}$ 求和得 $b_{\alpha\beta}b_{\gamma\varepsilon}=b_{\alpha\gamma}b_{\beta\varepsilon}$. 取 $\left(\alpha,\beta,\gamma,\varepsilon\right)=\left(1,1,2,2\right)$:
 
 $$
 b_{11}b_{22}=b_{12}^{2}\,\Longrightarrow\,1\cdot\left(-1\right)=0,
@@ -393,7 +393,7 @@ $\blacksquare$
 
 (2) 此时 $g_{11}=1$, $g_{22}=\cos^{2}u$, $g_{12}=0$, $b_{11}=\cos^{2}u$, $b_{22}=1$, $b_{12}=0$. 记 $\partial_{1}=\frac{\partial}{\partial{}u}$, $\partial_{2}=\frac{\partial}{\partial{}v}$; 由 $g_{12}=0$ 得 $g^{11}=1$, $g^{22}=\frac{1}{\cos^{2}u}$.
 
-先算出用到的 $\Gamma$. 由**推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)** 的公式, 并注意各量与 $v$ 无关:
+先算出用到的 $\Gamma$. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式, 并注意各量与 $v$ 无关:
 
 $$
 \Gamma^{1}{}_{22}=\frac{1}{2}g^{11}\left(2\partial_{2}g_{12}-\partial_{1}g_{22}\right)=-\frac{1}{2}\partial_{1}\left(\cos^{2}u\right)=\cos{}u\sin{}u,
@@ -403,7 +403,7 @@ $$
 \Gamma^{2}{}_{21}=\Gamma^{2}{}_{12}=\frac{1}{2}g^{22}\left(\partial_{1}g_{22}\right)=\frac{1}{2\cos^{2}u}\cdot\left(-2\cos{}u\sin{}u\right)=-\tan{}u.
 $$
 
-再看科达齐方程的 $\left(2,2,1\right$ 分量). 在**推导 4.1.2 (高斯方程与科达齐方程)** 的科达齐方程中取 $\alpha=2$, $\beta=2$, $\gamma=1$, 并用 $b_{12}=0$:
+再看 Codazzi 方程的 $\left(2,2,1\right$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=2$, $\beta=2$, $\gamma=1$, 并用 $b_{12}=0$:
 
 $$
 \partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0
@@ -417,13 +417,13 @@ $$
 =\sin{}u\left(\cos^{3}u+\frac{1}{\cos{}u}\right)=\frac{\sin{}u\left(\cos^{4}u+1\right)}{\cos{}u}.
 $$
 
-最后看导出矛盾. 上式在 $\sin{}u\ne0$ 的点不等于零, 与科达齐方程矛盾. 参数域 $D$ 是开集, 其上 $u$ 不能恒等于常数 (否则 $\boldsymbol{r}$ 关于 $u$ 退化), 故 $D$ 内必有一点使 $\sin{}u\ne0$, 在该点矛盾. 故不存在这样的曲面.
+最后看导出矛盾. 上式在 $\sin{}u\ne0$ 的点不等于零, 与 Codazzi 方程矛盾. 参数域 $D$ 是开集, 其上 $u$ 不能恒等于常数 (否则 $\boldsymbol{r}$ 关于 $u$ 退化), 故 $D$ 内必有一点使 $\sin{}u\ne0$, 在该点矛盾. 故不存在这样的曲面.
 
 $\blacksquare$
 
-## 1.10 (隐式曲面 $F\left(x,y,z\right)=0$ 的高斯曲率)
+## 1.10 (隐式曲面 $F\left(x,y,z\right)=0$ 的 Gauss 曲率)
 
-求曲面 $F\left(x,y,z\right)=0$ 的高斯曲率.
+求曲面 $F\left(x,y,z\right)=0$ 的 Gauss 曲率.
 
 ### 解答 1.10
 
@@ -469,7 +469,7 @@ $$
 s=-\frac{F_{xy}F_{z}^{2}-F_{xz}F_{y}F_{z}-F_{yz}F_{x}F_{z}+F_{zz}F_{x}F_{y}}{F_{z}^{3}}.\tag{D}
 $$
 
-最后看总曲率. 由**定理 4.2.2 (高斯绝妙定理)** 与 (A)(B),
+最后看总曲率. 由**定理 4.2.2 (Gauss 绝妙定理)** 与 (A)(B),
 
 $$
 K=\frac{b_{11}b_{22}-b_{12}^{2}}{g_{11}g_{22}-g_{12}^{2}}=\frac{rt-s^{2}}{W^{4}}.\tag{E}
@@ -577,9 +577,9 @@ $$
 g_{11}=E,\quad{}g_{12}=0,\quad{}g_{22}=G;\quad{}b_{11}=\lambda{}E,\quad{}b_{12}=0,\quad{}b_{22}=\lambda{}G.\tag{A}
 $$
 
-先看判定准则. 由**定理 4.1.3 (曲面的基本定理)**, $\varphi,\psi$ 可作为第一, 第二基本形式当且仅当 (A) 中的 $\left(g_{\alpha\beta}\right)$ 与 $\left(b_{\alpha\beta}\right)$ 满足高斯-科达齐方程组. 下面把这组方程在 (A) 之下算成 $E,G,\lambda$ 的条件.
+先看判定准则. 由**定理 4.1.3 (曲面的基本定理)**, $\varphi,\psi$ 可作为第一, 第二基本形式当且仅当 (A) 中的 $\left(g_{\alpha\beta}\right)$ 与 $\left(b_{\alpha\beta}\right)$ 满足 Gauss-Codazzi 方程组. 下面把这组方程在 (A) 之下算成 $E,G,\lambda$ 的条件.
 
-再看科达齐方程给出 $\lambda$ 为常数. 由 (A), $g_{12}=b_{12}=0$, 极像解答 1.6 的情形, 只是此处 $b_{\alpha\beta}=\lambda{}g_{\alpha\beta}$ 的比例函数 $\lambda$ 不必是主曲率. 由**推导 2.7.1 (克里斯托费尔符号由第一基本形式确定)** 算得
+再看 Codazzi 方程给出 $\lambda$ 为常数. 由 (A), $g_{12}=b_{12}=0$, 极像解答 1.6 的情形, 只是此处 $b_{\alpha\beta}=\lambda{}g_{\alpha\beta}$ 的比例函数 $\lambda$ 不必是主曲率. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 算得
 
 $$
 \Gamma^{1}{}_{12}=\frac{\partial_{2}g_{11}}{2g_{11}},\quad
@@ -588,7 +588,7 @@ $$
 \Gamma^{2}{}_{21}=\frac{\partial_{1}g_{22}}{2g_{22}}.\tag{B}
 $$
 
-取科达齐方程 (**推导 4.1.2 (高斯方程与科达齐方程)**) 的 $\left(1,1,2\right)$ 分量 $\alpha=\beta=1$, $\gamma=2$:
+取 Codazzi 方程 (**推导 4.1.2 (Gauss 方程与 Codazzi 方程)**) 的 $\left(1,1,2\right)$ 分量 $\alpha=\beta=1$, $\gamma=2$:
 
 $$
 \partial_{2}b_{11}-\partial_{1}b_{12}+\Gamma^{\varepsilon}{}_{11}b_{\varepsilon2}-\Gamma^{\varepsilon}{}_{12}b_{\varepsilon1}=0
@@ -610,18 +610,18 @@ $$
 
 $\blacksquare$
 
-接着看高斯方程给出 $K=\lambda^{2}$. 二维情形的高斯方程只有一个独立分量, 即 $R_{1212}=-\det\left(b_{\alpha\beta}\right)$ (见**定理 4.2.2 (高斯绝妙定理)** 的证明); 由**定理 4.2.2 (高斯绝妙定理)** 与上一段的 (A),
+接着看 Gauss 方程给出 $K=\lambda^{2}$. 二维情形的 Gauss 方程只有一个独立分量, 即 $R_{1212}=-\det\left(b_{\alpha\beta}\right)$ (见**定理 4.2.2 (Gauss 绝妙定理)** 的证明); 由**定理 4.2.2 (Gauss 绝妙定理)** 与上一段的 (A),
 
 $$
 K=\frac{\det\left(b_{\alpha\beta}\right)}{\det\left(g_{\alpha\beta}\right)}=\frac{\lambda^{2}EG}{EG}=\lambda^{2}.\tag{D}
 $$
 
-而 $K$ 只依赖 $\left(g_{\alpha\beta}\right)=\mathrm{diag}\left(E,G\right)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故高斯方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值高斯曲率 $\lambda^{2}$.
+而 $K$ 只依赖 $\left(g_{\alpha\beta}\right)=\mathrm{diag}\left(E,G\right)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
 
 最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $\Leftrightarrow$
 
 $$
-\lambda\equiv\text{常数},\quad\text{且度量}\;E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}\;\text{的高斯曲率}\;K\equiv\lambda^{2}.\tag{E}
+\lambda\equiv\text{常数},\quad\text{且度量}\;E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}\;\text{的~Gauss~曲率}\;K\equiv\lambda^{2}.\tag{E}
 $$
 
 特别地 $\lambda=0$ 时要求该度量平坦 ($K\equiv0$), 此时曲面是可展的 (由**定理 5.1.2 (全脐曲面必为平面或球面)** 与 $K=0$ 只是必要条件的一部分, 具体形状由 $E,G$ 定出).
@@ -632,7 +632,7 @@ $\blacksquare$
 
 先看 $\lambda$ 为常数. 由 (1) 中已证的 $\lambda\equiv$ 常数.
 
-再看化为刘维尔方程. 此时 $\varphi$ 是共形度量: $\mathrm{I}=f\left(\mathrm{d}u^{2}+\mathrm{d}v^{2}\right)$, 取 $\rho:=\sqrt{f}$, 则 $\mathrm{I}=\rho^{2}\left(\mathrm{d}u^{2}+\mathrm{d}v^{2}\right)$. 记 $\Psi:=\ln\rho=\frac{1}{2}\ln{}f$, 则由平面上的共形度量公式 (可直接由 $\Gamma$ 与**定理 4.2.2 (高斯绝妙定理)** 验算) 有
+再看化为 Liouville 方程. 此时 $\varphi$ 是共形度量: $\mathrm{I}=f\left(\mathrm{d}u^{2}+\mathrm{d}v^{2}\right)$, 取 $\rho:=\sqrt{f}$, 则 $\mathrm{I}=\rho^{2}\left(\mathrm{d}u^{2}+\mathrm{d}v^{2}\right)$. 记 $\Psi:=\ln\rho=\frac{1}{2}\ln{}f$, 则由平面上的共形度量公式 (可直接由 $\Gamma$ 与**定理 4.2.2 (Gauss 绝妙定理)** 验算) 有
 
 $$
 K=-\frac{1}{\rho^{2}}\left(\partial_{1}^{2}\Psi+\partial_{2}^{2}\Psi\right)=-\frac{\Delta\Psi}{f},\quad\Delta:=\partial_{1}^{2}+\partial_{2}^{2}.\tag{F}
@@ -644,7 +644,7 @@ $$
 \Delta\Psi=-\lambda^{2}f=-\lambda^{2}e^{2\Psi}.\tag{G}
 $$
 
-(G) 即刘维尔方程; 于是 $f=e^{2\Psi}$, 其中 $\Psi$ 是 (G) 的任一解.
+(G) 即 Liouville 方程; 于是 $f=e^{2\Psi}$, 其中 $\Psi$ 是 (G) 的任一解.
 
 最后看写出一族解. 取 $z=u+\mathrm{i}v$ 与任一解析函数 $w=w\left(z\right)$, 令
 

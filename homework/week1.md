@@ -12,17 +12,17 @@
 > 
 > 设 $\boldsymbol{r}=\boldsymbol{r}\left(t\right)$ 是正则 $C^{k}$ 曲线, 则 $t$ 是弧长参数当且仅当 $\left|\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}\right|\equiv1$.
 
-> **定义 1.3.1 (弗雷内标架)**
+> **定义 1.3.1 (Frenet 标架)**
 > 
-> 设 $\boldsymbol{r}:\left[0,L\right]\to{}E^{2}$ 是以弧长为参数的平面正则曲线. 切向量 $\boldsymbol{t}\left(s\right):=\dot{\boldsymbol{r}}\left(s\right)=\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}$ 是单位向量. 在 $E^{2}$ 中垂直于 $\boldsymbol{t}$ 的方向有两个, 取其中使 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}$ 与 $\left\{\boldsymbol{e}_{1},\boldsymbol{e}_{2}\right\}$ 定向相同的那个单位向量为 $\boldsymbol{n}\left(s\right)$, 即把 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$. 于是 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}\left(s\right)$ 是 $E^{2}$ 的一组标准正交右手基, 称为曲线在 $\boldsymbol{r}\left(s\right)$ 处的弗雷内标架.
+> 设 $\boldsymbol{r}:\left[0,L\right]\to{}E^{2}$ 是以弧长为参数的平面正则曲线. 切向量 $\boldsymbol{t}\left(s\right):=\dot{\boldsymbol{r}}\left(s\right)=\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}$ 是单位向量. 在 $E^{2}$ 中垂直于 $\boldsymbol{t}$ 的方向有两个, 取其中使 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}$ 与 $\left\{\boldsymbol{e}_{1},\boldsymbol{e}_{2}\right\}$ 定向相同的那个单位向量为 $\boldsymbol{n}\left(s\right)$, 即把 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$. 于是 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}\left(s\right)$ 是 $E^{2}$ 的一组标准正交右手基, 称为曲线在 $\boldsymbol{r}\left(s\right)$ 处的 Frenet 标架.
 
-> **定义 1.3.2 (二维弗雷内方程)**
+> **定义 1.3.2 (二维 Frenet 方程)**
 > 
-> 弗雷内标架随弧长 $s$ 的变化满足 $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}=\begin{bmatrix}0&\kappa\\-\kappa&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}$, $\dot{\boldsymbol{r}}=\boldsymbol{t}$, 称为二维情形的弗雷内方程.
+> Frenet 标架随弧长 $s$ 的变化满足 $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}=\begin{bmatrix}0&\kappa\\-\kappa&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}$, $\dot{\boldsymbol{r}}=\boldsymbol{t}$, 称为二维情形的 Frenet 方程.
 
 > **定义 1.3.4 (曲率)**
 > 
-> 弗雷内方程中的标量函数 $\kappa\left(s\right)=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 称为平面曲线 $\boldsymbol{r}$ 的曲率. 由 $\boldsymbol{n}$ 的取法, $\kappa>0$ 表示曲线向 $\boldsymbol{n}$ 一侧弯曲, $\kappa<0$ 表示向另一侧弯曲.
+> Frenet 方程中的标量函数 $\kappa\left(s\right)=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 称为平面曲线 $\boldsymbol{r}$ 的曲率. 由 $\boldsymbol{n}$ 的取法, $\kappa>0$ 表示曲线向 $\boldsymbol{n}$ 一侧弯曲, $\kappa<0$ 表示向另一侧弯曲.
 
 > **定理 1.4.2 (平面曲线基本定理)**
 > 
@@ -36,7 +36,7 @@
 > 
 > 若 $\dot{\boldsymbol{t}}$ 在一段上处处非零, 定义主法向量与曲率 $\boldsymbol{n}\left(s\right):=\frac{\dot{\boldsymbol{t}}\left(s\right)}{\left|\dot{\boldsymbol{t}}\left(s\right)\right|}$, $\kappa\left(s\right):=\left|\dot{\boldsymbol{t}}\left(s\right)\right|$, 则 $\dot{\boldsymbol{t}}\left(s\right)=\kappa\left(s\right)\boldsymbol{n}\left(s\right)$.
 
-> **定义 1.5.6 (空间弗雷内方程)**
+> **定义 1.5.6 (空间 Frenet 方程)**
 > 
 > $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}=\begin{bmatrix}0&\kappa&0\\-\kappa&0&\tau\\0&-\tau&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}$, 即 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$.
 
@@ -143,7 +143,7 @@ $$
 L\left(\boldsymbol\alpha,\left[a,b\right]\right)\ge\sum_i\left|\boldsymbol\alpha'\left(t_{i-1}\right)\right|\left(t_i-t_{i-1}\right)-\varepsilon\left(b-a\right).
 $$
 
-令上述一列划分的步长趋于 $0$: $\left|\boldsymbol\alpha'\right|$ 连续, 左端黎曼和趋于 $J$, 于是 $L\left(\boldsymbol\alpha,\left[a,b\right]\right)\ge{}J-\varepsilon\left(b-a\right)$. 由 $\varepsilon$ 任意得 $L\ge{}J$. 与上界合并即 $L\left(\boldsymbol\alpha,\left[a,b\right]\right)=\int_a^b\left|\boldsymbol\alpha'\right|\,\mathrm{d}t$, 这正是**定义 1.2.1 (弧长)** 中的弧长表达式. $\blacksquare$
+令上述一列划分的步长趋于 $0$: $\left|\boldsymbol\alpha'\right|$ 连续, 左端 Riemann 和趋于 $J$, 于是 $L\left(\boldsymbol\alpha,\left[a,b\right]\right)\ge{}J-\varepsilon\left(b-a\right)$. 由 $\varepsilon$ 任意得 $L\ge{}J$. 与上界合并即 $L\left(\boldsymbol\alpha,\left[a,b\right]\right)=\int_a^b\left|\boldsymbol\alpha'\right|\,\mathrm{d}t$, 这正是**定义 1.2.1 (弧长)** 中的弧长表达式. $\blacksquare$
 
 (2) 设 $\boldsymbol\alpha:\left[a,b\right]\to{}E^{3}$ 是连接 $P=\boldsymbol\alpha\left(a\right)$, $Q=\boldsymbol\alpha\left(b\right)$ 的任意光滑曲线, $\boldsymbol{r}\left(t\right)=P+\frac{t-a}{b-a}\left(Q-P\right)$ 为直线段的参数化. 由 $\boldsymbol{r}'=\frac{Q-P}{b-a}$ 与 (1),
 
@@ -169,7 +169,7 @@ $\blacksquare$
 
 ### 解答 3
 
-(1) 设 $\boldsymbol{r}:\left[0,L\right]\to{}E^{2}$ 是平面正则曲线, 以弧长 $s$ 为参数 (**定义 1.2.5 (弧长参数化)**), 则 $\left|\dot{\boldsymbol{r}}\right|\equiv1$ (**命题 1.2.7 (弧长参数的判别)**). 取 $\boldsymbol{t}:=\dot{\boldsymbol{r}}$, 并取 $\boldsymbol{n}$ 为 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$ 所得的单位向量, 则 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}$ 是沿曲线的弗雷内标架 (**定义 1.3.1 (弗雷内标架)**). 以下导出弗雷内方程. 由 $\left|\boldsymbol{t}\right|^{2}\equiv1$ 求导得 $\left\langle\boldsymbol{t},\dot{\boldsymbol{t}}\right\rangle=0$, 故 $\dot{\boldsymbol{t}}$ 沿 $\pm\boldsymbol{n}$ 方向, 记 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$; 由 $\left|\boldsymbol{n}\right|^{2}\equiv1$ 求导得 $\dot{\boldsymbol{n}}\perp\boldsymbol{n}$, 故 $\dot{\boldsymbol{n}}=\lambda\boldsymbol{t}$; 再由 $\left\langle\boldsymbol{t},\boldsymbol{n}\right\rangle\equiv0$ 求导得 $\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle+\left\langle\boldsymbol{t},\dot{\boldsymbol{n}}\right\rangle=\kappa+\lambda=0$, 即 $\lambda=-\kappa$. 于是
+(1) 设 $\boldsymbol{r}:\left[0,L\right]\to{}E^{2}$ 是平面正则曲线, 以弧长 $s$ 为参数 (**定义 1.2.5 (弧长参数化)**), 则 $\left|\dot{\boldsymbol{r}}\right|\equiv1$ (**命题 1.2.7 (弧长参数的判别)**). 取 $\boldsymbol{t}:=\dot{\boldsymbol{r}}$, 并取 $\boldsymbol{n}$ 为 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$ 所得的单位向量, 则 $\left\{\boldsymbol{t},\boldsymbol{n}\right\}$ 是沿曲线的 Frenet 标架 (**定义 1.3.1 (Frenet 标架)**). 以下导出 Frenet 方程. 由 $\left|\boldsymbol{t}\right|^{2}\equiv1$ 求导得 $\left\langle\boldsymbol{t},\dot{\boldsymbol{t}}\right\rangle=0$, 故 $\dot{\boldsymbol{t}}$ 沿 $\pm\boldsymbol{n}$ 方向, 记 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$; 由 $\left|\boldsymbol{n}\right|^{2}\equiv1$ 求导得 $\dot{\boldsymbol{n}}\perp\boldsymbol{n}$, 故 $\dot{\boldsymbol{n}}=\lambda\boldsymbol{t}$; 再由 $\left\langle\boldsymbol{t},\boldsymbol{n}\right\rangle\equiv0$ 求导得 $\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle+\left\langle\boldsymbol{t},\dot{\boldsymbol{n}}\right\rangle=\kappa+\lambda=0$, 即 $\lambda=-\kappa$. 于是
 
 $$
 \frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}
@@ -177,7 +177,7 @@ $$
 \quad\dot{\boldsymbol{r}}=\boldsymbol{t},
 $$
 
-即二维弗雷内方程 (**定义 1.3.2 (二维弗雷内方程)**). 其中 $\kappa=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 是曲线的曲率 (**定义 1.3.4 (曲率)**), 是有符号的标量: $\kappa>0$ 表示曲线向 $\boldsymbol{n}$ 一侧弯曲.
+即二维 Frenet 方程 (**定义 1.3.2 (二维 Frenet 方程)**). 其中 $\kappa=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 是曲线的曲率 (**定义 1.3.4 (曲率)**), 是有符号的标量: $\kappa>0$ 表示曲线向 $\boldsymbol{n}$ 一侧弯曲.
 
 再取 $\boldsymbol{t}=\left(\cos\theta,\sin\theta\right)$, 其中 $\theta\left(s\right)$ 是 $\boldsymbol{t}$ 与 $\boldsymbol{e}_{1}$ 的夹角, 则 $\boldsymbol{n}=\left(-\sin\theta,\cos\theta\right)$ 且 $\dot{\boldsymbol{t}}=\dot{\theta}\boldsymbol{n}$, 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ 比较得 $\kappa=\dot{\theta}$: 平面曲线的曲率就是单位切向量的转角关于弧长的变化率. 平面曲线基本定理 (**定理 1.4.2 (平面曲线基本定理)**): (1) $\boldsymbol{r}_{2}=\boldsymbol{A}\boldsymbol{r}_{1}+\boldsymbol{b}_{0}$ 且 $\boldsymbol{A}^{\top}\boldsymbol{A}=I_{2}$, $\det\boldsymbol{A}=1$ 时 $\kappa_{1}=\kappa_{2}$; (2) 给定 $\overline{\kappa}\in{}C^{1}\left(\left[0,L\right]\right)$, 存在以 $\overline{\kappa}$ 为曲率的正则曲线, 且在保向等距变换的意义下唯一. 存在性归结为以 $\left(x^{1},x^{2},\dot{x}^{1},\dot{x}^{2}\right)$ 为未知函数的一阶常微分方程组, 由初值问题的存在唯一性给出.
 
@@ -185,7 +185,7 @@ $\blacksquare$
 
 (2) 与空间曲线相比, 平面情形有四层特别之处.
 
-(a) 曲率是带符号的标量, 而非非负函数. 平面上 $\dot{\boldsymbol{t}}\perp\boldsymbol{t}$ 只有 $\pm\boldsymbol{n}$ 一个正交方向, 故 $\kappa=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 可正可负, 其绝对值才是通常意义的弯曲程度 (**定义 1.3.4 (曲率)**); 空间中曲率定义为 $\kappa=\left|\dot{\boldsymbol{t}}\right|\ge0$, 主法向量 $\boldsymbol{n}=\dot{\boldsymbol{t}}/\left|\dot{\boldsymbol{t}}\right|$ 由 $\dot{\boldsymbol{t}}$ 的方向直接确定, 无符号可言 (**定义 1.5.3 (曲率与主法向量)**). (b) 决定曲线只需一个函数. 由**定理 1.4.2 (平面曲线基本定理)**, 平面曲线在保向等距意义下由 $\kappa\left(s\right)$ 唯一确定, 弗雷内方程是 $2\times2$ 的反对称系统, 只含一个标量函数; 空间曲线要由 $\kappa$ 与 $\tau$ 两个函数共同决定 (**定理 1.5.9 (空间曲线基本定理)**), 弗雷内方程是 $3\times3$ 的反对称系统 (**定义 1.5.6 (空间弗雷内方程)**). (c) 平面曲线自动满足 $\tau\equiv0$. 空间中挠率刻画曲线偏离密切平面的程度, $\tau\equiv0$ 当且仅当曲线落在某张平面内 (**命题 1.6.3 (挠率衡量曲线是否为平面曲线)**); 平面曲线本身落在 $E^{2}$ 内, 其副法向量 $\boldsymbol{b}$ 恒为 $E^{3}$ 的定常法向, 挠率这一几何量退化为零, 不提供信息.
+(a) 曲率是带符号的标量, 而非非负函数. 平面上 $\dot{\boldsymbol{t}}\perp\boldsymbol{t}$ 只有 $\pm\boldsymbol{n}$ 一个正交方向, 故 $\kappa=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\right\rangle$ 可正可负, 其绝对值才是通常意义的弯曲程度 (**定义 1.3.4 (曲率)**); 空间中曲率定义为 $\kappa=\left|\dot{\boldsymbol{t}}\right|\ge0$, 主法向量 $\boldsymbol{n}=\dot{\boldsymbol{t}}/\left|\dot{\boldsymbol{t}}\right|$ 由 $\dot{\boldsymbol{t}}$ 的方向直接确定, 无符号可言 (**定义 1.5.3 (曲率与主法向量)**). (b) 决定曲线只需一个函数. 由**定理 1.4.2 (平面曲线基本定理)**, 平面曲线在保向等距意义下由 $\kappa\left(s\right)$ 唯一确定, Frenet 方程是 $2\times2$ 的反对称系统, 只含一个标量函数; 空间曲线要由 $\kappa$ 与 $\tau$ 两个函数共同决定 (**定理 1.5.9 (空间曲线基本定理)**), Frenet 方程是 $3\times3$ 的反对称系统 (**定义 1.5.6 (空间 Frenet 方程)**). (c) 平面曲线自动满足 $\tau\equiv0$. 空间中挠率刻画曲线偏离密切平面的程度, $\tau\equiv0$ 当且仅当曲线落在某张平面内 (**命题 1.6.3 (挠率衡量曲线是否为平面曲线)**); 平面曲线本身落在 $E^{2}$ 内, 其副法向量 $\boldsymbol{b}$ 恒为 $E^{3}$ 的定常法向, 挠率这一几何量退化为零, 不提供信息.
 
 (d) 等距变换下的变换规律不同. 设 $\boldsymbol{r}_{2}=\boldsymbol{A}\boldsymbol{r}_{1}+\boldsymbol{b}_{0}$, $\boldsymbol{A}^{\top}\boldsymbol{A}=I_{2}$, 由 $\left|\dot{\boldsymbol{r}}_{2}\right|=\left|\dot{\boldsymbol{r}}_{1}\right|=1$ 知 $s$ 仍是 $\boldsymbol{r}_{2}$ 的弧长参数 (**命题 1.2.7 (弧长参数的判别)**); 为使 $\left\{\boldsymbol{t}_{2},\boldsymbol{n}_{2}\right\}$ 保持右手系须取 $\boldsymbol{n}_{2}=\det\left(\boldsymbol{A}\right)\boldsymbol{A}\boldsymbol{n}_{1}$, 于是
 
@@ -291,7 +291,7 @@ $$
 0=\left\langle\dot{\boldsymbol{r}},\boldsymbol{t}\right\rangle+\left\langle\boldsymbol{r},\dot{\boldsymbol{t}}\right\rangle=1+\kappa\left\langle\boldsymbol{r},\boldsymbol{n}\right\rangle,
 $$
 
-故 $\left\langle\boldsymbol{r},\boldsymbol{n}\right\rangle=-\frac{1}{\kappa}$. 由柯西–施瓦茨不等式与 $\left|\boldsymbol{n}\right|=1$, $\left|\boldsymbol{r}\right|=R$,
+故 $\left\langle\boldsymbol{r},\boldsymbol{n}\right\rangle=-\frac{1}{\kappa}$. 由 Cauchy–Schwarz 不等式与 $\left|\boldsymbol{n}\right|=1$, $\left|\boldsymbol{r}\right|=R$,
 
 $$
 \frac{1}{\kappa}=\left|\left\langle\boldsymbol{r},\boldsymbol{n}\right\rangle\right|\le\left|\boldsymbol{r}\right|\left|\boldsymbol{n}\right|=R,
@@ -355,7 +355,7 @@ $\blacksquare$
 
 设 $\boldsymbol{r}=\boldsymbol{r}\left(s\right)$ 以弧长为参数, 平移坐标使定点为原点.
 
-(1) 每点的切线都过原点, 即 $\boldsymbol{r}\left(s\right)$ 落在直线 $\mathrm{span}\left\{\boldsymbol{t}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{t}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ (**定义 1.5.3 (曲率与主法向量)** 与**定义 1.5.6 (空间弗雷内方程)**),
+(1) 每点的切线都过原点, 即 $\boldsymbol{r}\left(s\right)$ 落在直线 $\mathrm{span}\left\{\boldsymbol{t}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{t}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ (**定义 1.5.3 (曲率与主法向量)** 与**定义 1.5.6 (空间 Frenet 方程)**),
 
 $$
 \boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{t}+\lambda\dot{\boldsymbol{t}}=\lambda'\boldsymbol{t}+\lambda\kappa\boldsymbol{n}.
@@ -365,7 +365,7 @@ $$
 
 $\blacksquare$
 
-(2) 设 $\kappa>0$ 处处成立, 否则主法向量无定义. 每点的主法线都过原点, 即 $\boldsymbol{r}$ 落在直线 $\mathrm{span}\left\{\boldsymbol{n}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{n}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$ (**定义 1.5.6 (空间弗雷内方程)**),
+(2) 设 $\kappa>0$ 处处成立, 否则主法向量无定义. 每点的主法线都过原点, 即 $\boldsymbol{r}$ 落在直线 $\mathrm{span}\left\{\boldsymbol{n}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{n}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$ (**定义 1.5.6 (空间 Frenet 方程)**),
 
 $$
 \boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{n}+\lambda\dot{\boldsymbol{n}}=-\lambda\kappa\boldsymbol{t}+\lambda'\boldsymbol{n}+\lambda\tau\boldsymbol{b}.
