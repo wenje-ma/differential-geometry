@@ -102,121 +102,25 @@ $$
 
 ### 解答 4
 
-两小题都用一般参数下的公式 (**命题 1.5.10 (一般参数下的曲率与挠率公式)**): 记 $v=\left|\boldsymbol{r}'\right|$, $w=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$, 则 $\kappa=\frac{w}{v^{3}}$, $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$, 其中 $\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right)=\left\lang\boldsymbol{a}\wedge\boldsymbol{b},\boldsymbol{c}\right\rang$.
+依据**命题 1.5.10 (一般参数下的曲率与挠率公式)**: 记 $v=\left|\boldsymbol{r}'\right|$, $w=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$, 则 $\kappa=\frac{w}{v^{3}}$, $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$, 其中 $\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right)=\left\lang\boldsymbol{a}\wedge\boldsymbol{b},\boldsymbol{c}\right\rang$.
 
-(1) $\boldsymbol{r}\left(t\right)=\left(a\cosh{}t,a\sinh{}t,bt\right)$.
+(1) $\boldsymbol{r}\left(t\right)=\left(a\cosh{}t,a\sinh{}t,bt\right)$. $\boldsymbol{r}'=\left(a\sinh{}t,a\cosh{}t,b\right)$, $\boldsymbol{r}''=\left(a\cosh{}t,a\sinh{}t,0\right)$, $\boldsymbol{r}'''=\left(a\sinh{}t,a\cosh{}t,0\right)$, $v^{2}=a^{2}\sinh^{2}t+a^{2}\cosh^{2}t+b^{2}=a^{2}\cosh2t+b^{2}$, $\boldsymbol{r}'\wedge\boldsymbol{r}''=\left(-ab\sinh{}t,ab\cosh{}t,-a^{2}\right)$, $w^{2}=a^{2}b^{2}\cosh2t+a^{4}=a^{2}\left(a^{2}+b^{2}\cosh2t\right)$, $\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)=\left\lang\boldsymbol{r}'\wedge\boldsymbol{r}'',\boldsymbol{r}'''\right\rang=a^{2}b\left(\cosh^{2}t-\sinh^{2}t\right)=a^{2}b$. 于是 $\kappa=\frac{a\sqrt{a^{2}+b^{2}\cosh2t}}{\left(a^{2}\cosh2t+b^{2}\right)^{3/2}}$, $\tau=\frac{b}{a^{2}+b^{2}\cosh2t}$. $\blacksquare$
 
-$$
-\boldsymbol{r}'=\left(a\sinh{}t,a\cosh{}t,b\right),\quad
-\boldsymbol{r}''=\left(a\cosh{}t,a\sinh{}t,0\right),\quad
-\boldsymbol{r}'''=\left(a\sinh{}t,a\cosh{}t,0\right),
-$$
-
-$$
-v^{2}=a^{2}\sinh^{2}t+a^{2}\cosh^{2}t+b^{2}=a^{2}\cosh2t+b^{2},
-$$
-
-$$
-\boldsymbol{r}'\wedge\boldsymbol{r}''=\left(-ab\sinh{}t,ab\cosh{}t,-a^{2}\right),\quad
-w^{2}=a^{2}b^{2}\cosh2t+a^{4}=a^{2}\left(a^{2}+b^{2}\cosh2t\right),
-$$
-
-$$
-\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)
-=\left\lang\boldsymbol{r}'\wedge\boldsymbol{r}'',\boldsymbol{r}'''\right\rang
-=a^{2}b\left(\cosh^{2}t-\sinh^{2}t\right)=a^{2}b.
-$$
-
-于是
-
-$$
-\kappa=\frac{a\sqrt{a^{2}+b^{2}\cosh2t}}{\left(a^{2}\cosh2t+b^{2}\right)^{3/2}},\quad
-\tau=\frac{b}{a^{2}+b^{2}\cosh2t}.
-$$
-
-$\blacksquare$
-
-(3) $\boldsymbol{r}\left(t\right)=\left(a\left(1-\sin{}t\right),a\left(1-\cos{}t\right),bt\right)$.
-
-$$
-\boldsymbol{r}'=\left(-a\cos{}t,a\sin{}t,b\right),\quad
-\boldsymbol{r}''=\left(a\sin{}t,a\cos{}t,0\right),\quad
-\boldsymbol{r}'''=\left(a\cos{}t,-a\sin{}t,0\right),
-$$
-
-$$
-v^{2}=a^{2}\cos^{2}t+a^{2}\sin^{2}t+b^{2}=a^{2}+b^{2},
-$$
-
-$$
-\boldsymbol{r}'\wedge\boldsymbol{r}''=\left(-ab\cos{}t,ab\sin{}t,-a^{2}\right),\quad
-w^{2}=a^{2}b^{2}\cos^{2}t+a^{2}b^{2}\sin^{2}t+a^{4}=a^{2}\left(a^{2}+b^{2}\right),
-$$
-
-$$
-\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)
-=\left\lang\boldsymbol{r}'\wedge\boldsymbol{r}'',\boldsymbol{r}'''\right\rang
-=-a^{2}b\left(\cos^{2}t+\sin^{2}t\right)=-a^{2}b.
-$$
-
-于是
-
-$$
-\kappa=\frac{a\sqrt{a^{2}+b^{2}}}{\left(a^{2}+b^{2}\right)^{3/2}}=\frac{a}{a^{2}+b^{2}},\quad
-\tau=\frac{-a^{2}b}{a^{2}\left(a^{2}+b^{2}\right)}=-\frac{b}{a^{2}+b^{2}}.
-$$
-
-$\blacksquare$
+(3) $\boldsymbol{r}\left(t\right)=\left(a\left(1-\sin{}t\right),a\left(1-\cos{}t\right),bt\right)$. $\boldsymbol{r}'=\left(-a\cos{}t,a\sin{}t,b\right)$, $\boldsymbol{r}''=\left(a\sin{}t,a\cos{}t,0\right)$, $\boldsymbol{r}'''=\left(a\cos{}t,-a\sin{}t,0\right)$, $v^{2}=a^{2}\cos^{2}t+a^{2}\sin^{2}t+b^{2}=a^{2}+b^{2}$, $\boldsymbol{r}'\wedge\boldsymbol{r}''=\left(-ab\cos{}t,ab\sin{}t,-a^{2}\right)$, $w^{2}=a^{2}b^{2}\cos^{2}t+a^{2}b^{2}\sin^{2}t+a^{4}=a^{2}\left(a^{2}+b^{2}\right)$, $\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)=\left\lang\boldsymbol{r}'\wedge\boldsymbol{r}'',\boldsymbol{r}'''\right\rang=-a^{2}b\left(\cos^{2}t+\sin^{2}t\right)=-a^{2}b$. 于是 $\kappa=\frac{a\sqrt{a^{2}+b^{2}}}{\left(a^{2}+b^{2}\right)^{3/2}}=\frac{a}{a^{2}+b^{2}}$, $\tau=\frac{-a^{2}b}{a^{2}\left(a^{2}+b^{2}\right)}=-\frac{b}{a^{2}+b^{2}}$. $\blacksquare$
 
 ## 5 (球面曲线的刻画与曲率下界)
 
 球面曲线为像集落在 $E^{3}$ 中某个球面上的曲线.
 
-(1) 球面曲线的曲率一定大于等于 $\frac{1}{r}$, 其中 $r$ 为曲线所在球面的半径.
+(1) 球面曲线的曲率一定大于等于 $\frac{1}{R}$, 其中 $R$ 为曲线所在球面的半径.
 
 (2) 球面曲线的刻画. 证明: 满足条件 $\left(\frac{1}{\kappa}\right)^{2}+\left[\frac{1}{\tau}\frac{\mathrm{d}}{\mathrm{d}s}\left(\frac{1}{\kappa}\right)\right]^{2}=$ 常数的曲线, 或者是球面曲线, 或者 $\kappa$ 是常数.
 
 ### 解答 5
 
-以下设 $\boldsymbol{r}=\boldsymbol{r}\left(s\right)$ 以弧长为参数, 且 $\kappa$, $\tau$ 处处非零, 使 $\frac{1}{\kappa}$, $\frac{1}{\tau}$ 有意义.
+(1) 设 $\boldsymbol{r}=\boldsymbol{r}\left(s\right)$ 以弧长为参数. 平移坐标使球心为原点, 则 $\left|\boldsymbol{r}\right|^{2}\equiv{}R^{2}$. 关于 $s$ 求导, 由 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\left|\boldsymbol{t}\right|=1$ 得 $\left\lang\boldsymbol{r},\boldsymbol{t}\right\rang\equiv0$. 再求导, 依据**定义 1.5.3 (曲率与主法向量)** 中的 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $0=\left\lang\dot{\boldsymbol{r}},\boldsymbol{t}\right\rang+\left\lang\boldsymbol{r},\dot{\boldsymbol{t}}\right\rang=1+\kappa\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang$, 故 $\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang=-\frac{1}{\kappa}$. 由 Cauchy–Schwarz 不等式与 $\left|\boldsymbol{n}\right|=1$, $\left|\boldsymbol{r}\right|=R$, $\frac{1}{\kappa}=\left|\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang\right|\le\left|\boldsymbol{r}\right|\left|\boldsymbol{n}\right|=R$, 故 $\kappa\ge\frac{1}{R}$, 即曲率不小于所在球面半径的倒数. $\blacksquare$
 
-(1) 平移坐标使球心为原点, 则 $\left|\boldsymbol{r}\right|^{2}\equiv{}R^{2}$. 关于 $s$ 求导, 由 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\left|\boldsymbol{t}\right|=1$ 得 $\left\lang\boldsymbol{r},\boldsymbol{t}\right\rang\equiv0$. 再求导, 用 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ (**定义 1.5.3 (曲率与主法向量)**),
-
-$$
-0=\left\lang\dot{\boldsymbol{r}},\boldsymbol{t}\right\rang+\left\lang\boldsymbol{r},\dot{\boldsymbol{t}}\right\rang=1+\kappa\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang,
-$$
-
-故 $\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang=-\frac{1}{\kappa}$. 由 Cauchy–Schwarz 不等式与 $\left|\boldsymbol{n}\right|=1$, $\left|\boldsymbol{r}\right|=R$,
-
-$$
-\frac{1}{\kappa}=\left|\left\lang\boldsymbol{r},\boldsymbol{n}\right\rang\right|\le\left|\boldsymbol{r}\right|\left|\boldsymbol{n}\right|=R,
-$$
-
-故 $\kappa\ge\frac{1}{R}$, 即曲率不小于所在球面半径的倒数.
-
-$\blacksquare$
-
-(2) 记 $C:=\left(\frac{1}{\kappa}\right)^{2}+\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)^{2}$. 题设 $C$ 为常数.
-
-若 $\left(\frac{1}{\kappa}\right)'\equiv0$, 则 $\frac{1}{\kappa}$ 为常数, 即 $\kappa$ 为常数, 结论成立.
-
-若 $\left(\frac{1}{\kappa}\right)'$ 不恒为零, 取其上不为零的开区间, 断言其上曲线落在球面上. 由**命题 1.10.1 (球面曲线判定)**, 条件 $\left(\frac{1}{\kappa}\right)^{2}+\left(\frac{1}{\tau}\frac{\mathrm{d}}{\mathrm{d}s}\frac{1}{\kappa}\right)^{2}$ 恒等于正常数即保证 $\boldsymbol{r}$ 是球面曲线; 其机制是辅助向量
-
-$$
-\widetilde{\boldsymbol{r}}:=\boldsymbol{r}+\frac{1}{\kappa}\boldsymbol{n}+\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\boldsymbol{b}
-$$
-
-的导数只剩 $\boldsymbol{b}$ 方向分量 $\frac{\tau}{\kappa}+\frac{\mathrm{d}}{\mathrm{d}s}\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)$, 而 $C$ 为常数求导后将其消为零, 故 $\widetilde{\boldsymbol{r}}$ 为常向量, 且
-
-$$
-\left|\boldsymbol{r}-\widetilde{\boldsymbol{r}}\right|^{2}=\left(\frac{1}{\kappa}\right)^{2}+\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)^{2}=C,
-$$
-
-即 $\boldsymbol{r}$ 落在以 $\widetilde{\boldsymbol{r}}$ 为心, 半径 $\sqrt{C}$ 的球面上. 孤立零点处由连续性延拓.
-
-故满足该条件的曲线, 或者 $\kappa$ 为常数, 或者落在球面上.
-
-$\blacksquare$
+(2) 记 $C:=\left(\frac{1}{\kappa}\right)^{2}+\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)^{2}$. 题设 $C$ 为常数. 若 $\left(\frac{1}{\kappa}\right)'\equiv0$, 则 $\frac{1}{\kappa}$ 为常数, 即 $\kappa$ 为常数, 结论成立. $\blacksquare$ 若 $\left(\frac{1}{\kappa}\right)'$ 不恒为零, 由**命题 1.10.1 (球面曲线判定)**, 构造辅助向量 $\widetilde{\boldsymbol{r}}:=\boldsymbol{r}+\frac{1}{\kappa}\boldsymbol{n}+\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\boldsymbol{b}$. 其导数只剩 $\boldsymbol{b}$ 方向分量 $\frac{\tau}{\kappa}+\frac{\mathrm{d}}{\mathrm{d}s}\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)$, 而 $C$ 为常数求导后将其消为零, 故 $\widetilde{\boldsymbol{r}}$ 为常向量, 且 $\left|\boldsymbol{r}-\widetilde{\boldsymbol{r}}\right|^{2}=\left(\frac{1}{\kappa}\right)^{2}+\left(\frac{1}{\tau}\left(\frac{1}{\kappa}\right)'\right)^{2}=C$, 即 $\boldsymbol{r}$ 落在以 $\widetilde{\boldsymbol{r}}$ 为心, 半径 $\sqrt{C}$ 的球面上. $\blacksquare$
 
 ## 6.8 (曲线到定点最近点的切向垂直性)
 
@@ -224,21 +128,7 @@ $\blacksquare$
 
 ### 解答 6.8
 
-考虑 $f\left(t\right):=\left|\boldsymbol{r}\left(t\right)-P_0\right|^{2}=\left\lang\boldsymbol{r}\left(t\right)-P_0,\boldsymbol{r}\left(t\right)-P_0\right\rang$. 由内积求导法则,
-
-$$
-f'\left(t\right)=2\left\lang\boldsymbol{r}\left(t\right)-P_0,\boldsymbol{r}'\left(t\right)\right\rang.
-$$
-
-因 $C$ 不过 $P_0$, $\boldsymbol{r}\left(t_0\right)\ne{}P_{0}$; 又 $\boldsymbol{r}\left(t_0\right)$ 是与 $P_0$ 距离最近的点, $f$ 在 $t_0$ 处取极小, 而 $t_0$ 是内点, 故 $f'\left(t_0\right)=0$. 于是
-
-$$
-\left\lang\boldsymbol{r}\left(t_0\right)-P_0,\boldsymbol{r}'\left(t_0\right)\right\rang=0,
-$$
-
-即 $\boldsymbol{r}\left(t_0\right)-P_0$ 与 $\boldsymbol{r}'\left(t_0\right)$ 垂直.
-
-$\blacksquare$
+考虑 $f\left(t\right):=\left|\boldsymbol{r}\left(t\right)-P_0\right|^{2}=\left\lang\boldsymbol{r}\left(t\right)-P_0,\boldsymbol{r}\left(t\right)-P_0\right\rang$. 由内积求导法则, $f'\left(t\right)=2\left\lang\boldsymbol{r}\left(t\right)-P_0,\boldsymbol{r}'\left(t\right)\right\rang$. 因 $C$ 不过 $P_0$, $\boldsymbol{r}\left(t_0\right)\ne{}P_{0}$; 又 $\boldsymbol{r}\left(t_0\right)$ 是与 $P_0$ 距离最近的点, $f$ 在 $t_0$ 处取极小, 而 $t_0$ 是内点, 故 $f'\left(t_0\right)=0$. 于是 $\left\lang\boldsymbol{r}\left(t_0\right)-P_0,\boldsymbol{r}'\left(t_0\right)\right\rang=0$, 即 $\boldsymbol{r}\left(t_0\right)-P_0$ 与 $\boldsymbol{r}'\left(t_0\right)$ 垂直. $\blacksquare$
 
 ## 6.9 (切线或主法线过定点的曲线)
 
@@ -250,25 +140,9 @@ $\blacksquare$
 
 设 $\boldsymbol{r}=\boldsymbol{r}\left(s\right)$ 以弧长为参数, 平移坐标使定点为原点.
 
-(1) 每点的切线都过原点, 即 $\boldsymbol{r}\left(s\right)$ 落在直线 $\mathrm{span}\left\{\boldsymbol{t}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{t}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ (**定义 1.5.3 (曲率与主法向量)** 与**定义 1.5.6 (空间 Frenet 方程)**),
+(1) 对于 $\boldsymbol{r}(s)$, 过点 $\boldsymbol{r}(s)$, 方向 $\boldsymbol{t}(s)$ 的切线方程为 $\boldsymbol{X}(\lambda)=\boldsymbol{r}(s)-\lambda\boldsymbol{t}(s)$. 每点的切线都过原点, 即 $\boldsymbol{r}(s)=\lambda\boldsymbol{t}(s)$. 关于 $s$ 求导, 依据**定义 1.5.6 (空间 Frenet 方程)**, $\boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{t}+\lambda\dot{\boldsymbol{t}}=\lambda'\boldsymbol{t}+\lambda\kappa\boldsymbol{n}$. 比较系数得 $\lambda'=1$ 与 $\lambda\kappa=0$, 故 $\kappa\equiv0$ (否则 $\kappa\ne0$ 得 $\lambda=0$, 与 $\lambda'=1$ 矛盾), 即 $\dot{\boldsymbol{t}}\equiv\boldsymbol0$. $\blacksquare$
 
-$$
-\boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{t}+\lambda\dot{\boldsymbol{t}}=\lambda'\boldsymbol{t}+\lambda\kappa\boldsymbol{n}.
-$$
-
-若某开区间上 $\kappa\ne0$, 则 $\boldsymbol{t}$, $\boldsymbol{n}$ 线性无关, 比较系数得 $\lambda'=1$ 与 $\lambda\kappa=0$; 由 $\kappa\ne0$ 得 $\lambda=0$, 与 $\lambda'=1$ 矛盾. 故 $\kappa\equiv0$, 即 $\dot{\boldsymbol{t}}\equiv\boldsymbol0$, 由**命题 1.5.1 (直线段刻画)**, 曲线在该区间上是直线段; 区间内部处处如此, 故 $C$ 是直线.
-
-$\blacksquare$
-
-(2) 设 $\kappa>0$ 处处成立, 否则主法向量无定义. 每点的主法线都过原点, 即 $\boldsymbol{r}$ 落在直线 $\mathrm{span}\left\{\boldsymbol{n}\left(s\right)\right\}$ 上, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{n}$. 关于 $s$ 求导, 用 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$ (**定义 1.5.6 (空间 Frenet 方程)**),
-
-$$
-\boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{n}+\lambda\dot{\boldsymbol{n}}=-\lambda\kappa\boldsymbol{t}+\lambda'\boldsymbol{n}+\lambda\tau\boldsymbol{b}.
-$$
-
-$\left\{\boldsymbol{t},\boldsymbol{n},\boldsymbol{b}\right\}$ 是标准正交基, 比较系数得 $\lambda'=0$, $1=-\lambda\kappa$, $\lambda\tau=0$. 由 $\lambda'=0$ 知 $\lambda$ 为常数, 由 $1=-\lambda\kappa$ 知 $\lambda\ne0$, 再由 $\lambda\tau=0$ 得 $\tau\equiv0$. 由**命题 1.6.3 (挠率衡量曲线是否为平面曲线)**, $\boldsymbol{r}$ 是平面曲线; 又 $\left|\boldsymbol{r}\right|=\left|\lambda\right|$ 为常数, 曲线落在以原点为心的圆上, 其曲率 $\kappa=\left|\dot{\boldsymbol{t}}\right|=\frac{1}{\left|\lambda\right|}$ 为正常数. 由**命题 1.7.3 (曲率与挠率均为常数的曲线分类)** (2), $\boldsymbol{r}$ 是半径 $\frac{1}{\kappa}$ 的圆.
-
-$\blacksquare$
+(2) 与 (1) 类似, 每点的主法线都过原点, 故存在数量函数 $\lambda\left(s\right)$ 使 $\boldsymbol{r}=\lambda\boldsymbol{n}$. 关于 $s$ 求导, 依据**定义 1.5.6 (空间 Frenet 方程)**, $\boldsymbol{t}=\dot{\boldsymbol{r}}=\lambda'\boldsymbol{n}+\lambda\dot{\boldsymbol{n}}=-\lambda\kappa\boldsymbol{t}+\lambda'\boldsymbol{n}+\lambda\tau\boldsymbol{b}$. 比较系数得 $\lambda'=0$, $1=-\lambda\kappa$, $\lambda\tau=0$. 由 $\lambda'=0$ 知 $\lambda$ 为常数, 由 $1=-\lambda\kappa$ 知 $\lambda\ne0$ 且 $\kappa=-\frac1\lambda$, 再由 $\lambda\tau=0$ 得 $\tau\equiv0$. 由**命题 1.6.3 (挠率衡量曲线是否为平面曲线)**, $\boldsymbol{r}$ 是平面曲线; 由**命题 1.7.3 (曲率与挠率均为常数的曲线分类)** (2), 其曲率 $\kappa=\left|\dot{\boldsymbol{t}}\right|=\frac{1}{\left|\lambda\right|}$ 为正常数, 故 $\boldsymbol{r}$ 是半径 $\frac{1}{\kappa}$ 的圆. $\blacksquare$
 
 ## 6.10 (反向等距变换下曲线几何量的变化)
 
@@ -276,35 +150,4 @@ $\blacksquare$
 
 ### 解答 6.10
 
-由题设 $\widetilde{\boldsymbol{r}}\left(t\right)=\boldsymbol{T}\boldsymbol{r}\left(t\right)+P$.
-
-弧长参数. 由 $\boldsymbol{T}$ 保内积与长度,
-
-$$
-\left|\widetilde{\boldsymbol{r}}'\right|=\left|\boldsymbol{T}\boldsymbol{r}'\right|=\left|\boldsymbol{r}'\right|,
-$$
-
-故 $\widetilde{s}\left(t\right)=\int\left|\widetilde{\boldsymbol{r}}'\right|\mathrm{d}t$ 与 $s\left(t\right)=\int\left|\boldsymbol{r}'\right|\mathrm{d}t$ 只差常数, 于是 $\left|\frac{\mathrm{d}\widetilde{\boldsymbol{r}}}{\mathrm{d}s}\right|=\left|\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}\right|\equiv1$, 即 $s$ 仍是 $\widetilde{\boldsymbol{r}}$ 的弧长参数 (**命题 1.2.7 (弧长参数的判别)**), 两曲线用同一弧长参数. 曲率. 记 $\widetilde{\boldsymbol{t}}:=\frac{\mathrm{d}\widetilde{\boldsymbol{r}}}{\mathrm{d}s}=\boldsymbol{T}\boldsymbol{t}$. 由 $\boldsymbol{T}$ 保长度与 $\kappa=\left|\dot{\boldsymbol{t}}\right|$ (**定义 1.5.3 (曲率与主法向量)**),
-
-$$
-\widetilde{\kappa}=\left|\frac{\mathrm{d}\widetilde{\boldsymbol{t}}}{\mathrm{d}s}\right|=\left|\boldsymbol{T}\dot{\boldsymbol{t}}\right|=\left|\dot{\boldsymbol{t}}\right|=\kappa.
-$$
-
-挠率. 由**命题 1.5.10 (一般参数下的曲率与挠率公式)** 中 $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$ 与 $w=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$: 由 $\widetilde{\boldsymbol{r}}'=\boldsymbol{T}\boldsymbol{r}',\widetilde{\boldsymbol{r}}''=\boldsymbol{T}\boldsymbol{r}'',\widetilde{\boldsymbol{r}}'''=\boldsymbol{T}\boldsymbol{r}'''$ 及 $\boldsymbol{T}$ 保长度得 $\widetilde{w}=w$; 而混合积由行列式对每列的线性性,
-
-$$
-\left(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\right)
-=\det\left(\boldsymbol{T}\boldsymbol{r}',\boldsymbol{T}\boldsymbol{r}'',\boldsymbol{T}\boldsymbol{r}'''\right)
-=\det\boldsymbol{T}\cdot\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)
-=-\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right).
-$$
-
-故 $\widetilde{\tau}=-\tau$. 综上
-
-$$
-\widetilde{s}=s,\quad\widetilde{\kappa}=\kappa,\quad\widetilde{\tau}=-\tau,
-$$
-
-即反向等距变换保持弧长参数与曲率, 翻转挠率的符号.
-
-$\blacksquare$
+由题设 $\widetilde{\boldsymbol{r}}\left(t\right)=\boldsymbol{T}\boldsymbol{r}\left(t\right)+P$. $\blacksquare$ 弧长参数. 由 $\boldsymbol{T}$ 保内积与长度, $\left|\widetilde{\boldsymbol{r}}'\right|=\left|\boldsymbol{T}\boldsymbol{r}'\right|=\left|\boldsymbol{r}'\right|$, 故 $\left|\frac{\mathrm{d}\widetilde{\boldsymbol{r}}}{\mathrm{d}s}\right|=\left|\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}\right|\equiv1$. 由**命题 1.2.7 (弧长参数的判别)**, $s$ 仍是 $\widetilde{\boldsymbol{r}}$ 的弧长参数, 两曲线用同一弧长参数. $\blacksquare$ 曲率. 记 $\widetilde{\boldsymbol{t}}:=\frac{\mathrm{d}\widetilde{\boldsymbol{r}}}{\mathrm{d}s}=\boldsymbol{T}\boldsymbol{t}$. 由 $\boldsymbol{T}$ 保长度与**定义 1.5.3 (曲率与主法向量)** 中的 $\kappa=\left|\dot{\boldsymbol{t}}\right|$, $\widetilde{\kappa}=\left|\frac{\mathrm{d}\widetilde{\boldsymbol{t}}}{\mathrm{d}s}\right|=\left|\boldsymbol{T}\dot{\boldsymbol{t}}\right|=\left|\dot{\boldsymbol{t}}\right|=\kappa$. $\blacksquare$ 挠率. 由**命题 1.5.10 (一般参数下的曲率与挠率公式)** 中 $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$ 与 $w=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$: 由 $\widetilde{\boldsymbol{r}}'=\boldsymbol{T}\boldsymbol{r}',\widetilde{\boldsymbol{r}}''=\boldsymbol{T}\boldsymbol{r}'',\widetilde{\boldsymbol{r}}'''=\boldsymbol{T}\boldsymbol{r}'''$ 及 $\boldsymbol{T}$ 保长度得 $\widetilde{w}=w$; 而混合积由行列式对每列的线性性, $\left(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\right)=\det\left(\boldsymbol{T}\boldsymbol{r}',\boldsymbol{T}\boldsymbol{r}'',\boldsymbol{T}\boldsymbol{r}'''\right)=\det\boldsymbol{T}\cdot\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)=-\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)$. 故 $\widetilde{\tau}=-\tau$. $\blacksquare$
