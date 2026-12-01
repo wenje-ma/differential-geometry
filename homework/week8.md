@@ -2,11 +2,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -42,7 +42,7 @@
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
-> 对切向量场 $\boldsymbol{V}$ 与切向量场 $\boldsymbol{W}$, 有 $D_{\boldsymbol{W}}\boldsymbol{V}=\boldsymbol{W}\left(\boldsymbol{V}\right)-\left\langle\boldsymbol{W}\left(\boldsymbol{V}\right),\boldsymbol{n}\right\rangle\boldsymbol{n}$, 其中 $\boldsymbol{W}\left(\boldsymbol{V}\right)$ 表示把 $\boldsymbol{V}$ 的分量沿 $\boldsymbol{W}$ 作普通方向导数所得的 $E^3$ 向量, 即 $\boldsymbol{W}\left(\boldsymbol{V}\right)=W^\alpha\partial_\alpha\left(V^\beta\boldsymbol{r}_\beta\right)$.
+> 对切向量场 $\boldsymbol{V}$ 与切向量场 $\boldsymbol{W}$, 有 $D_{\boldsymbol{W}}\boldsymbol{V}=\boldsymbol{W}\left(\boldsymbol{V}\right)-\left\lang\boldsymbol{W}\left(\boldsymbol{V}\right),\boldsymbol{n}\right\rang\boldsymbol{n}$, 其中 $\boldsymbol{W}\left(\boldsymbol{V}\right)$ 表示把 $\boldsymbol{V}$ 的分量沿 $\boldsymbol{W}$ 作普通方向导数所得的 $E^3$ 向量, 即 $\boldsymbol{W}\left(\boldsymbol{V}\right)=W^\alpha\partial_\alpha\left(V^\beta\boldsymbol{r}_\beta\right)$.
 
 > **定义 8.5.1 (平行)**
 > 
@@ -54,15 +54,15 @@
 
 > **命题 8.6.1 (内积沿平行场为常数)**
 > 
-> 设 $\boldsymbol{V}_1\left(t\right),\boldsymbol{V}_2\left(t\right)$ 是沿 $S$ 上曲线 $\boldsymbol{c}\left(t\right)$ 的两个平行切向量场, 则 $\left\langle\boldsymbol{V}_1\left(t\right),\boldsymbol{V}_2\left(t\right)\right\rangle$ 与 $t$ 无关.
+> 设 $\boldsymbol{V}_1\left(t\right),\boldsymbol{V}_2\left(t\right)$ 是沿 $S$ 上曲线 $\boldsymbol{c}\left(t\right)$ 的两个平行切向量场, 则 $\left\lang\boldsymbol{V}_1\left(t\right),\boldsymbol{V}_2\left(t\right)\right\rang$ 与 $t$ 无关.
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\left\langle\boldsymbol{V},\boldsymbol{V}\right\rangle}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\left\lang\boldsymbol{V},\boldsymbol{V}\right\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **定义 9.1.1 (测地线)**
 > 
-> 设 $\boldsymbol{c}\left(s\right)$ 是 $S$ 上以弧长参数化的曲线, 其测地曲率 $k_g:=\left\langle{}D_{\boldsymbol{c}'}\boldsymbol{c}',\boldsymbol{t}_\perp\right\rangle$, 其中 $\boldsymbol{c}'$ 是单位切向量, $\boldsymbol{t}_\perp$ 是切平面内与 $\boldsymbol{c}'$ 正交的单位向量且 $\left\{\boldsymbol{c}',\boldsymbol{t}_\perp\right\}$ 与曲面的定向一致. 若 $k_g\equiv0$, 则称 $\boldsymbol{c}$ 是 $S$ 的测地线.
+> 设 $\boldsymbol{c}\left(s\right)$ 是 $S$ 上以弧长参数化的曲线, 其测地曲率 $k_g:=\left\lang{}D_{\boldsymbol{c}'}\boldsymbol{c}',\boldsymbol{t}_\perp\right\rang$, 其中 $\boldsymbol{c}'$ 是单位切向量, $\boldsymbol{t}_\perp$ 是切平面内与 $\boldsymbol{c}'$ 正交的单位向量且 $\left\{\boldsymbol{c}',\boldsymbol{t}_\perp\right\}$ 与曲面的定向一致. 若 $k_g\equiv0$, 则称 $\boldsymbol{c}$ 是 $S$ 的测地线.
 
 > **命题 9.1.2 (测地线即切向量平行的曲线)**
 > 
@@ -297,7 +297,7 @@ $$
 接着由 (B) 与**定义 2.5.2 (第二基本形式)**,
 
 $$
-b_{11}=\left\langle\boldsymbol{r}_{uu},\boldsymbol{n}\right\rangle=\frac{a}{W},\quad{}b_{12}=\left\langle\boldsymbol{r}_{uv},\boldsymbol{n}\right\rangle=0,\quad{}b_{22}=\left\langle\boldsymbol{r}_{vv},\boldsymbol{n}\right\rangle=\frac{b}{W}.\tag{C}
+b_{11}=\left\lang\boldsymbol{r}_{uu},\boldsymbol{n}\right\rang=\frac{a}{W},\quad{}b_{12}=\left\lang\boldsymbol{r}_{uv},\boldsymbol{n}\right\rang=0,\quad{}b_{22}=\left\lang\boldsymbol{r}_{vv},\boldsymbol{n}\right\rang=\frac{b}{W}.\tag{C}
 $$
 
 然后由 (A),
@@ -419,7 +419,7 @@ $\blacksquare$
 接着设 $\boldsymbol{v}\left(s\right)$ 是沿赤道平行的切向量场. 因 $\boldsymbol{t}$ 也沿赤道平行, 由**命题 8.6.1 (内积沿平行场为常数)**
 
 $$
-\left\langle\boldsymbol{v}\left(s\right),\boldsymbol{t}\left(s\right)\right\rangle\equiv{}c
+\left\lang\boldsymbol{v}\left(s\right),\boldsymbol{t}\left(s\right)\right\rang\equiv{}c
 $$
 
 是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\left|\boldsymbol{v}\left(s\right)\right|\equiv{}r$ 是常数.
@@ -438,7 +438,7 @@ $$
 \boldsymbol{v}\left(s\right)=c\,\boldsymbol{t}\left(s\right)+d\,\boldsymbol{e}_2\left(s\right)=c\,\boldsymbol{t}\left(s\right)+\left(0,0,d\right),
 $$
 
-其中 $c=\left\langle\boldsymbol{v},\boldsymbol{t}\right\rangle$ 由上面的计算为常数, $d=\left\langle\boldsymbol{v},\boldsymbol{e}_2\right\rangle$ 由**命题 8.6.1 (内积沿平行场为常数)** (两个平行场的内积) 也是常数. 反过来, 常数 $c,d$ 给出的上式右端由 $\boldsymbol{t},\boldsymbol{e}_2$ 的平行性与**定义 8.5.1 (平行)** 是沿赤道的平行场.
+其中 $c=\left\lang\boldsymbol{v},\boldsymbol{t}\right\rang$ 由上面的计算为常数, $d=\left\lang\boldsymbol{v},\boldsymbol{e}_2\right\rang$ 由**命题 8.6.1 (内积沿平行场为常数)** (两个平行场的内积) 也是常数. 反过来, 常数 $c,d$ 给出的上式右端由 $\boldsymbol{t},\boldsymbol{e}_2$ 的平行性与**定义 8.5.1 (平行)** 是沿赤道的平行场.
 
 最后看结果: 沿赤道平行移动的切向量, 其沿赤道切向的分量 $c\,\boldsymbol{t}\left(s\right)$ 随赤道的切向量一起绕 $Ox^3$ 轴转动, 而沿 $Ox^3$ 轴的分量 $\left(0,0,d\right)$ 保持为常向量; 即与赤道的夹角 $\arccos\left(c/r\right)$ 与到 $Ox^3$ 轴的分量 $d$ 都不变.
 
@@ -450,7 +450,7 @@ $\blacksquare$
 
 ### 解答 2.9
 
-先由 $g_{11}=\left\langle\boldsymbol{r}_1,\boldsymbol{r}_1\right\rangle=E$ 得 $\left|\boldsymbol{r}_1\right|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
+先由 $g_{11}=\left\lang\boldsymbol{r}_1,\boldsymbol{r}_1\right\rang=E$ 得 $\left|\boldsymbol{r}_1\right|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
 
 $$
 v^{1}=\frac{1}{\sqrt{E}},\quad{}v^{2}=0
@@ -616,7 +616,7 @@ $$
 接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=\left(\sin{}v,-\cos{}v,u\right)$, $\left|\boldsymbol{r}_u\wedge\boldsymbol{r}_v\right|=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}\left(\sin{}v,-\cos{}v,u\right)$; 由**定义 2.5.2 (第二基本形式)**
 
 $$
-b_{11}=0,\quad{}b_{12}=\left\langle\boldsymbol{r}_{uv},\boldsymbol{n}\right\rangle=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W},\quad{}b_{22}=\left\langle\boldsymbol{r}_{vv},\boldsymbol{n}\right\rangle=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0.
+b_{11}=0,\quad{}b_{12}=\left\lang\boldsymbol{r}_{uv},\boldsymbol{n}\right\rang=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W},\quad{}b_{22}=\left\lang\boldsymbol{r}_{vv},\boldsymbol{n}\right\rang=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0.
 $$
 
 由**定理 4.2.2 (Gauss 绝妙定理)**

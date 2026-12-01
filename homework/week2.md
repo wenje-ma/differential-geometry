@@ -22,7 +22,7 @@
 
 > **命题 1.5.10 (一般参数下的曲率与挠率公式)**
 > 
-> 设 $\boldsymbol{r}=\boldsymbol{r}\left(t\right)$ 是一般参数 (非弧长) 的正则 $C^{3}$ 曲线, 记 $v:=\left|\boldsymbol{r}'\right|$, $w:=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$, 则 $\kappa=\frac{w}{v^{3}}$, $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$, 其中 $\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right):=\left\langle\boldsymbol{a}\wedge\boldsymbol{b},\boldsymbol{c}\right\rangle=\det\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right)$ 为混合积.
+> 设 $\boldsymbol{r}=\boldsymbol{r}\left(t\right)$ 是一般参数 (非弧长) 的正则 $C^{3}$ 曲线, 记 $v:=\left|\boldsymbol{r}'\right|$, $w:=\left|\boldsymbol{r}'\wedge\boldsymbol{r}''\right|$, 则 $\kappa=\frac{w}{v^{3}}$, $\tau=\frac{\left(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}'''\right)}{w^{2}}$, 其中 $\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right):=\left\lang\boldsymbol{a}\wedge\boldsymbol{b},\boldsymbol{c}\right\rang=\det\left(\boldsymbol{a},\boldsymbol{b},\boldsymbol{c}\right)$ 为混合积.
 
 > **例 1.8.1 (切线像)**
 > 
@@ -53,7 +53,7 @@ $$
 \widetilde{\boldsymbol{n}}=\frac{\dot{\widetilde{\boldsymbol{t}}}}{\widetilde{\kappa}}=-\boldsymbol{n}.
 $$
 
-再由**定义 1.5.5 (副法向量与 Frenet 标架)**, $\widetilde{C}$ 的副法向量为 $\widetilde{\boldsymbol{b}}=\widetilde{\boldsymbol{t}}\wedge\widetilde{\boldsymbol{n}}=\boldsymbol{b}\wedge\left(-\boldsymbol{n}\right)$. 用 $\boldsymbol{b}=\boldsymbol{t}\wedge\boldsymbol{n}$ 与叉积公式 $\left(\boldsymbol{t}\wedge\boldsymbol{n}\right)\wedge\boldsymbol{n}=\boldsymbol{n}\left\langle\boldsymbol{t},\boldsymbol{n}\right\rangle-\boldsymbol{t}\left\langle\boldsymbol{n},\boldsymbol{n}\right\rangle=-\boldsymbol{t}$, 得
+再由**定义 1.5.5 (副法向量与 Frenet 标架)**, $\widetilde{C}$ 的副法向量为 $\widetilde{\boldsymbol{b}}=\widetilde{\boldsymbol{t}}\wedge\widetilde{\boldsymbol{n}}=\boldsymbol{b}\wedge\left(-\boldsymbol{n}\right)$. 用 $\boldsymbol{b}=\boldsymbol{t}\wedge\boldsymbol{n}$ 与叉积公式 $\left(\boldsymbol{t}\wedge\boldsymbol{n}\right)\wedge\boldsymbol{n}=\boldsymbol{n}\left\lang\boldsymbol{t},\boldsymbol{n}\right\rang-\boldsymbol{t}\left\lang\boldsymbol{n},\boldsymbol{n}\right\rang=-\boldsymbol{t}$, 得
 
 $$
 \widetilde{\boldsymbol{b}}=-\left(\boldsymbol{b}\wedge\boldsymbol{n}\right)=\boldsymbol{t}.
@@ -203,14 +203,14 @@ $$
 故 $\boldsymbol{v}$ 是常向量. 又
 
 $$
-\left\langle\boldsymbol{t},\boldsymbol{v}\right\rangle
-=\frac{c\left\langle\boldsymbol{t},\boldsymbol{t}\right\rangle+\left\langle\boldsymbol{t},\boldsymbol{b}\right\rangle}{\sqrt{1+c^{2}}}
+\left\lang\boldsymbol{t},\boldsymbol{v}\right\rang
+=\frac{c\left\lang\boldsymbol{t},\boldsymbol{t}\right\rang+\left\lang\boldsymbol{t},\boldsymbol{b}\right\rang}{\sqrt{1+c^{2}}}
 =\frac{c}{\sqrt{1+c^{2}}},
 $$
 
 即切向量 $\boldsymbol{t}$ 与固定方向 $\boldsymbol{v}$ 的夹角恒定.
 
-反之, 设 $\boldsymbol{t}$ 与某个定常单位向量 $\boldsymbol{v}$ 的夹角 $\alpha$ 恒定. 由 $\left\langle\boldsymbol{t},\boldsymbol{v}\right\rangle\equiv\cos\alpha$ 求导得 $\left\langle\kappa\boldsymbol{n},\boldsymbol{v}\right\rangle=0$, 即 $\boldsymbol{v}\perp\boldsymbol{n}$, 故 $\boldsymbol{v}$ 落在 $\mathrm{span}\left\{\boldsymbol{t},\boldsymbol{b}\right\}$ 内, 可写为 $\boldsymbol{v}=\lambda\boldsymbol{t}+\mu\boldsymbol{b}$, $\lambda$, $\mu$ 为常数. 求导并用 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$,
+反之, 设 $\boldsymbol{t}$ 与某个定常单位向量 $\boldsymbol{v}$ 的夹角 $\alpha$ 恒定. 由 $\left\lang\boldsymbol{t},\boldsymbol{v}\right\rang\equiv\cos\alpha$ 求导得 $\left\lang\kappa\boldsymbol{n},\boldsymbol{v}\right\rang=0$, 即 $\boldsymbol{v}\perp\boldsymbol{n}$, 故 $\boldsymbol{v}$ 落在 $\mathrm{span}\left\{\boldsymbol{t},\boldsymbol{b}\right\}$ 内, 可写为 $\boldsymbol{v}=\lambda\boldsymbol{t}+\mu\boldsymbol{b}$, $\lambda$, $\mu$ 为常数. 求导并用 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$,
 
 $$
 \boldsymbol0=\dot{\boldsymbol{v}}=\lambda\kappa\boldsymbol{n}-\mu\tau\boldsymbol{n}
@@ -324,7 +324,7 @@ $$
 
 $$
 \left(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\right)
-=\left\langle\widetilde{\boldsymbol{r}}'\wedge\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\right\rangle
+=\left\lang\widetilde{\boldsymbol{r}}'\wedge\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\right\rang
 =-\frac{1}{8}.
 $$
 

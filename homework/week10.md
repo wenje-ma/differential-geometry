@@ -6,7 +6,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\right\rangle$; 它给出切向量长度的平方, 特别地 $g_{22}=\left|\boldsymbol{r}_2\right|^2>0$.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\right\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\left|\boldsymbol{r}_2\right|^2>0$.
 
 > **定义 6.2.1 (测地线)**
 > 

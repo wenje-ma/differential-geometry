@@ -2,7 +2,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$; 它给出切向量长度的平方.
 
 > **例 5.2.1 (旋转面及其主曲率)**
 > 
@@ -34,11 +34,11 @@
 
 > **推导 6.4.3 (测地曲率的展开)**
 > 
-> 测地曲率由切平面内与 $\boldsymbol{t}$ 正交的单位向量 $\boldsymbol{n}\times\boldsymbol{t}$ 定向: $k_g:=\left\langle\frac{D\boldsymbol{t}}{\mathrm{d}s},\boldsymbol{n}\times\boldsymbol{t}\right\rangle$; 因 $\frac{D\boldsymbol{t}}{\mathrm{d}s}$ 是 $\dot{\boldsymbol{t}}$ 在切平面上的投影而 $\boldsymbol{n}\times\boldsymbol{t}$ 在切平面内, 故 $k_g=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\times\boldsymbol{t}\right\rangle$.
+> 测地曲率由切平面内与 $\boldsymbol{t}$ 正交的单位向量 $\boldsymbol{n}\times\boldsymbol{t}$ 定向: $k_g:=\left\lang\frac{D\boldsymbol{t}}{\mathrm{d}s},\boldsymbol{n}\times\boldsymbol{t}\right\rang$; 因 $\frac{D\boldsymbol{t}}{\mathrm{d}s}$ 是 $\dot{\boldsymbol{t}}$ 在切平面上的投影而 $\boldsymbol{n}\times\boldsymbol{t}$ 在切平面内, 故 $k_g=\left\lang\dot{\boldsymbol{t}},\boldsymbol{n}\times\boldsymbol{t}\right\rang$.
 
 > **定义 8.2.1 (协变微分)**
 > 
-> 称由切向量场 $\left(\boldsymbol{W},\boldsymbol{V}\right)$ 给出切向量场 $D_{\boldsymbol{W}}\boldsymbol{V}$ 的运算 $D$ 为曲面 $S$ 上的协变微分, 若对任意光滑函数 $\lambda,\mu$ 与任意切向量场 $\boldsymbol{W},\boldsymbol{W}_1,\boldsymbol{W}_2,\boldsymbol{V},\boldsymbol{V}_1,\boldsymbol{V}_2$ 满足 $D_{\lambda\boldsymbol{W}_1+\mu\boldsymbol{W}_2}\boldsymbol{V}=\lambda{}D_{\boldsymbol{W}_1}\boldsymbol{V}+\mu{}D_{\boldsymbol{W}_2}\boldsymbol{V}$, $D_{\boldsymbol{W}}\left(\lambda\boldsymbol{V}_1+\mu\boldsymbol{V}_2\right)=\boldsymbol{W}\left(\lambda\right)\boldsymbol{V}_1+\lambda{}D_{\boldsymbol{W}}\boldsymbol{V}_1+\boldsymbol{W}\left(\mu\right)\boldsymbol{V}_2+\mu{}D_{\boldsymbol{W}}\boldsymbol{V}_2$, $\boldsymbol{W}\left\langle\boldsymbol{V}_1,\boldsymbol{V}_2\right\rangle=\left\langle{}D_{\boldsymbol{W}}\boldsymbol{V}_1,\boldsymbol{V}_2\right\rangle+\left\langle\boldsymbol{V}_1,{D}_{\boldsymbol{W}}\boldsymbol{V}_2\right\rangle$, $D_{\boldsymbol{r}_\alpha}\boldsymbol{r}_\beta=D_{\boldsymbol{r}_\beta}\boldsymbol{r}_\alpha$.
+> 称由切向量场 $\left(\boldsymbol{W},\boldsymbol{V}\right)$ 给出切向量场 $D_{\boldsymbol{W}}\boldsymbol{V}$ 的运算 $D$ 为曲面 $S$ 上的协变微分, 若对任意光滑函数 $\lambda,\mu$ 与任意切向量场 $\boldsymbol{W},\boldsymbol{W}_1,\boldsymbol{W}_2,\boldsymbol{V},\boldsymbol{V}_1,\boldsymbol{V}_2$ 满足 $D_{\lambda\boldsymbol{W}_1+\mu\boldsymbol{W}_2}\boldsymbol{V}=\lambda{}D_{\boldsymbol{W}_1}\boldsymbol{V}+\mu{}D_{\boldsymbol{W}_2}\boldsymbol{V}$, $D_{\boldsymbol{W}}\left(\lambda\boldsymbol{V}_1+\mu\boldsymbol{V}_2\right)=\boldsymbol{W}\left(\lambda\right)\boldsymbol{V}_1+\lambda{}D_{\boldsymbol{W}}\boldsymbol{V}_1+\boldsymbol{W}\left(\mu\right)\boldsymbol{V}_2+\mu{}D_{\boldsymbol{W}}\boldsymbol{V}_2$, $\boldsymbol{W}\left\lang\boldsymbol{V}_1,\boldsymbol{V}_2\right\rang=\left\lang{}D_{\boldsymbol{W}}\boldsymbol{V}_1,\boldsymbol{V}_2\right\rang+\left\lang\boldsymbol{V}_1,{D}_{\boldsymbol{W}}\boldsymbol{V}_2\right\rang$, $D_{\boldsymbol{r}_\alpha}\boldsymbol{r}_\beta=D_{\boldsymbol{r}_\beta}\boldsymbol{r}_\alpha$.
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
@@ -46,7 +46,7 @@
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
-> 对切向量场 $\boldsymbol{V}$ 与切向量场 $\boldsymbol{W}$, 有 $D_{\boldsymbol{W}}\boldsymbol{V}=\boldsymbol{W}\left(\boldsymbol{V}\right)-\left\langle\boldsymbol{W}\left(\boldsymbol{V}\right),\boldsymbol{n}\right\rangle\boldsymbol{n}$, 其中 $\boldsymbol{W}\left(\boldsymbol{V}\right)$ 是把 $\boldsymbol{V}$ 的分量沿 $\boldsymbol{W}$ 作普通方向导数所得的 $E^3$ 向量.
+> 对切向量场 $\boldsymbol{V}$ 与切向量场 $\boldsymbol{W}$, 有 $D_{\boldsymbol{W}}\boldsymbol{V}=\boldsymbol{W}\left(\boldsymbol{V}\right)-\left\lang\boldsymbol{W}\left(\boldsymbol{V}\right),\boldsymbol{n}\right\rang\boldsymbol{n}$, 其中 $\boldsymbol{W}\left(\boldsymbol{V}\right)$ 是把 $\boldsymbol{V}$ 的分量沿 $\boldsymbol{W}$ 作普通方向导数所得的 $E^3$ 向量.
 
 > **定义 8.5.1 (平行)**
 > 
@@ -66,7 +66,7 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\left\langle\boldsymbol{V},\boldsymbol{V}\right\rangle}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\left\lang\boldsymbol{V},\boldsymbol{V}\right\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **例 10.2.2 (圆柱面)**
 > 
@@ -94,9 +94,9 @@ $$
 \begin{aligned}
 \boldsymbol{r}_u&=\left(-a\sin{}u\cos{}v,-a\sin{}u\sin{}v,a\cos{}u\right),\\
 \boldsymbol{r}_v&=\left(-a\cos{}u\sin{}v,a\cos{}u\cos{}v,0\right),\\
-g_{11}&=\left\langle\boldsymbol{r}_u,\boldsymbol{r}_u\right\rangle=a^2\left(\sin^2u\cos^2v+\sin^2u\sin^2v+\cos^2u\right)=a^2,\\
-g_{12}&=\left\langle\boldsymbol{r}_u,\boldsymbol{r}_v\right\rangle=a^2\sin{}u\cos{}u\sin{}v\cos{}v-a^2\sin{}u\cos{}u\sin{}v\cos{}v=0,\\
-g_{22}&=\left\langle\boldsymbol{r}_v,\boldsymbol{r}_v\right\rangle=a^2\cos^2u\left(\sin^2v+\cos^2v\right)=a^2\cos^2u,\\
+g_{11}&=\left\lang\boldsymbol{r}_u,\boldsymbol{r}_u\right\rang=a^2\left(\sin^2u\cos^2v+\sin^2u\sin^2v+\cos^2u\right)=a^2,\\
+g_{12}&=\left\lang\boldsymbol{r}_u,\boldsymbol{r}_v\right\rang=a^2\sin{}u\cos{}u\sin{}v\cos{}v-a^2\sin{}u\cos{}u\sin{}v\cos{}v=0,\\
+g_{22}&=\left\lang\boldsymbol{r}_v,\boldsymbol{r}_v\right\rang=a^2\cos^2u\left(\sin^2v+\cos^2v\right)=a^2\cos^2u,\\
 \end{aligned}
 $$
 
@@ -131,7 +131,7 @@ $$
 又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\left\{\boldsymbol{e}_1,\boldsymbol{e}_2\right\}$ 单位正交得
 
 $$
-\cos\theta=\left\langle\dot{\boldsymbol{c}},\boldsymbol{e}_1\right\rangle=\dot{u}\sqrt{g_{11}}=a\dot{u},\quad\sin\theta=\left\langle\dot{\boldsymbol{c}},\boldsymbol{e}_2\right\rangle=\dot{v}\sqrt{g_{22}}=a\cos{}u\,\dot{v}.
+\cos\theta=\left\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\right\rang=\dot{u}\sqrt{g_{11}}=a\dot{u},\quad\sin\theta=\left\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\right\rang=\dot{v}\sqrt{g_{22}}=a\cos{}u\,\dot{v}.
 $$
 
 把这两个式子代入测地曲率的公式,
@@ -194,7 +194,7 @@ $$
 \boldsymbol{e}_2=\boldsymbol{e}_3\times\boldsymbol{e}_1=\boldsymbol{n}\times\boldsymbol{e}_1.
 $$
 
-(1) $\boldsymbol{e}_1=\dot{\boldsymbol{r}}=\boldsymbol{t}$, $\boldsymbol{e}_3=\boldsymbol{n}$, 故 $\dot{\boldsymbol{e}}_1=\dot{\boldsymbol{t}}$; 由**推导 6.1.1 (曲面上曲线的二阶分解)**, $\dot{\boldsymbol{t}}=k_g\boldsymbol{t}_g+k_n\boldsymbol{n}$ 且 $\left\{\boldsymbol{t}_g,\boldsymbol{n}\right\}$ 是 $\boldsymbol{t}^{\perp}$ 的正交基, 又由**推导 6.4.2** 与**推导 6.4.3 (测地曲率的展开)**, $\boldsymbol{t}_g=\boldsymbol{n}\times\boldsymbol{t}$ 且 $k_g=\left\langle\dot{\boldsymbol{t}},\boldsymbol{n}\times\boldsymbol{t}\right\rangle$; 于是
+(1) $\boldsymbol{e}_1=\dot{\boldsymbol{r}}=\boldsymbol{t}$, $\boldsymbol{e}_3=\boldsymbol{n}$, 故 $\dot{\boldsymbol{e}}_1=\dot{\boldsymbol{t}}$; 由**推导 6.1.1 (曲面上曲线的二阶分解)**, $\dot{\boldsymbol{t}}=k_g\boldsymbol{t}_g+k_n\boldsymbol{n}$ 且 $\left\{\boldsymbol{t}_g,\boldsymbol{n}\right\}$ 是 $\boldsymbol{t}^{\perp}$ 的正交基, 又由**推导 6.4.2** 与**推导 6.4.3 (测地曲率的展开)**, $\boldsymbol{t}_g=\boldsymbol{n}\times\boldsymbol{t}$ 且 $k_g=\left\lang\dot{\boldsymbol{t}},\boldsymbol{n}\times\boldsymbol{t}\right\rang$; 于是
 
 $$
 \dot{\boldsymbol{e}}_1=\dot{\boldsymbol{t}}=k_g\left(\boldsymbol{n}\times\boldsymbol{t}\right)+k_n\boldsymbol{n}=k_g\boldsymbol{e}_2+k_n\boldsymbol{e}_3,
@@ -211,7 +211,7 @@ $\blacksquare$
 (2) 题给矩阵的第二行给出 $\dot{\boldsymbol{e}}_2=-\lambda_1\boldsymbol{e}_1+\lambda_3\boldsymbol{e}_3$, 故
 
 $$
-\lambda_3=\left\langle\dot{\boldsymbol{e}}_2,\boldsymbol{e}_3\right\rangle=-\left\langle\boldsymbol{e}_2,\dot{\boldsymbol{e}}_3\right\rangle;
+\lambda_3=\left\lang\dot{\boldsymbol{e}}_2,\boldsymbol{e}_3\right\rang=-\left\lang\boldsymbol{e}_2,\dot{\boldsymbol{e}}_3\right\rang;
 $$
 
 第三行给出 $\dot{\boldsymbol{e}}_3=-\lambda_2\boldsymbol{e}_1-\lambda_3\boldsymbol{e}_2$.
@@ -219,13 +219,13 @@ $$
 于是三重积为
 
 $$
-\left(\boldsymbol{e}_3,\dot{\boldsymbol{e}}_3,\boldsymbol{e}_1\right)=\left\langle\boldsymbol{e}_3\times\dot{\boldsymbol{e}}_3,\boldsymbol{e}_1\right\rangle=-\lambda_2\left\langle\boldsymbol{e}_3\times\boldsymbol{e}_1,\boldsymbol{e}_1\right\rangle-\lambda_3\left\langle\boldsymbol{e}_3\times\boldsymbol{e}_2,\boldsymbol{e}_1\right\rangle.
+\left(\boldsymbol{e}_3,\dot{\boldsymbol{e}}_3,\boldsymbol{e}_1\right)=\left\lang\boldsymbol{e}_3\times\dot{\boldsymbol{e}}_3,\boldsymbol{e}_1\right\rang=-\lambda_2\left\lang\boldsymbol{e}_3\times\boldsymbol{e}_1,\boldsymbol{e}_1\right\rang-\lambda_3\left\lang\boldsymbol{e}_3\times\boldsymbol{e}_2,\boldsymbol{e}_1\right\rang.
 $$
 
 由标架右手正交, $\boldsymbol{e}_3\times\boldsymbol{e}_1=\boldsymbol{e}_2$, $\boldsymbol{e}_3\times\boldsymbol{e}_2=-\boldsymbol{e}_1$, 故右端为
 
 $$
--\lambda_2\left\langle\boldsymbol{e}_2,\boldsymbol{e}_1\right\rangle-\lambda_3\left\langle-\boldsymbol{e}_1,\boldsymbol{e}_1\right\rangle=\lambda_3,
+-\lambda_2\left\lang\boldsymbol{e}_2,\boldsymbol{e}_1\right\rang-\lambda_3\left\lang-\boldsymbol{e}_1,\boldsymbol{e}_1\right\rang=\lambda_3,
 $$
 
 即 $\left(\boldsymbol{e}_3,\dot{\boldsymbol{e}}_3,\boldsymbol{e}_1\right)=\lambda_3=\tau_g$.
@@ -239,7 +239,7 @@ $\blacksquare$
 设 $S$ 是 $E^3$ 中的曲面, $\boldsymbol{n}$ 是 $S$ 的单位法向量场, $\boldsymbol{r}\left(t\right)$ 是曲面 $S$ 上的正则曲线. 若 $\boldsymbol{v}=\boldsymbol{v}\left(t\right)$, $\boldsymbol{w}=\boldsymbol{w}\left(t\right)$ 是沿曲线 $\boldsymbol{r}\left(t\right)$ 的曲面的单位切向量场, $\theta$ 是 $\boldsymbol{v}$ 和 $\boldsymbol{w}$ 的夹角, 证明:
 
 $$
-\left\langle\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{w}\right\rangle-\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{v}\right\rangle=\frac{\mathrm{d}\theta}{\mathrm{d}t}.
+\left\lang\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{w}\right\rang-\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{v}\right\rang=\frac{\mathrm{d}\theta}{\mathrm{d}t}.
 $$
 
 ### 解答 1.13
@@ -250,7 +250,7 @@ $$
 \boldsymbol{w}=\cos\theta\,\boldsymbol{v}+\sin\theta\,\boldsymbol{e}_2,
 $$
 
-即 $\cos\theta=\left\langle\boldsymbol{v},\boldsymbol{w}\right\rangle$, $\sin\theta=\left\langle\boldsymbol{w},\boldsymbol{e}_2\right\rangle$; 这只用到 $\left|\boldsymbol{w}\right|=1$, $\left\langle\boldsymbol{w},\boldsymbol{n}\right\rangle=0$ 与上面的正交基.
+即 $\cos\theta=\left\lang\boldsymbol{v},\boldsymbol{w}\right\rang$, $\sin\theta=\left\lang\boldsymbol{w},\boldsymbol{e}_2\right\rang$; 这只用到 $\left|\boldsymbol{w}\right|=1$, $\left\lang\boldsymbol{w},\boldsymbol{n}\right\rang=0$ 与上面的正交基.
 
 由 $\boldsymbol{n}\times\boldsymbol{v}=\boldsymbol{e}_2$ 与 $\boldsymbol{n}\times\boldsymbol{e}_2=\boldsymbol{n}\times\left(\boldsymbol{n}\times\boldsymbol{v}\right)=-\boldsymbol{v}$ 得
 
@@ -261,7 +261,7 @@ $$
 又对切向量 $\boldsymbol{a},\boldsymbol{b}$ 有
 
 $$
-\left\langle\boldsymbol{n}\times\boldsymbol{a},\boldsymbol{n}\times\boldsymbol{b}\right\rangle=\left\langle\boldsymbol{n},\boldsymbol{n}\right\rangle\left\langle\boldsymbol{a},\boldsymbol{b}\right\rangle-\left\langle\boldsymbol{n},\boldsymbol{b}\right\rangle\left\langle\boldsymbol{a},\boldsymbol{n}\right\rangle=\left\langle\boldsymbol{a},\boldsymbol{b}\right\rangle.
+\left\lang\boldsymbol{n}\times\boldsymbol{a},\boldsymbol{n}\times\boldsymbol{b}\right\rang=\left\lang\boldsymbol{n},\boldsymbol{n}\right\rang\left\lang\boldsymbol{a},\boldsymbol{b}\right\rang-\left\lang\boldsymbol{n},\boldsymbol{b}\right\rang\left\lang\boldsymbol{a},\boldsymbol{n}\right\rang=\left\lang\boldsymbol{a},\boldsymbol{b}\right\rang.
 $$
 
 由**定义 8.2.1 (协变微分)** 的 Leibniz 法则, 对上面 $\boldsymbol{w}$ 的展开式求导,
@@ -273,13 +273,13 @@ $$
 又由 $\left|\boldsymbol{v}\right|=1$ 与**定义 8.2.1 (协变微分)** 的度量相容性,
 
 $$
-0=\frac{\mathrm{d}}{\mathrm{d}t}\left\langle\boldsymbol{v},\boldsymbol{v}\right\rangle=2\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rangle;
+0=\frac{\mathrm{d}}{\mathrm{d}t}\left\lang\boldsymbol{v},\boldsymbol{v}\right\rang=2\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rang;
 $$
 
 记
 
 $$
-\omega:=\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rangle=\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{v}\right\rangle.
+\omega:=\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rang=\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{v}\right\rang.
 $$
 
 又 $\boldsymbol{e}_2=\boldsymbol{n}\times\boldsymbol{v}$, 而
@@ -288,7 +288,7 @@ $$
 \frac{\mathrm{d}}{\mathrm{d}t}\left(\boldsymbol{n}\times\boldsymbol{v}\right)=\dot{\boldsymbol{n}}\times\boldsymbol{v}+\boldsymbol{n}\times\frac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t},
 $$
 
-右端第一项是两个切向量的叉积, 沿 $\boldsymbol{n}$; 第二项中 $\frac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t}$ 的法向分量为 $\left\langle\frac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\right\rangle\boldsymbol{n}$, 它与 $\boldsymbol{n}$ 的叉积为零. 故由**命题 8.3.4 (协变微分是普通微分的切向投影)**
+右端第一项是两个切向量的叉积, 沿 $\boldsymbol{n}$; 第二项中 $\frac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t}$ 的法向分量为 $\left\lang\frac{\mathrm{d}\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\right\rang\boldsymbol{n}$, 它与 $\boldsymbol{n}$ 的叉积为零. 故由**命题 8.3.4 (协变微分是普通微分的切向投影)**
 
 $$
 \frac{D\boldsymbol{e}_2}{\mathrm{d}t}=\boldsymbol{n}\times\frac{D\boldsymbol{v}}{\mathrm{d}t}.
@@ -297,29 +297,29 @@ $$
 把上面的结果代入待证式子的左端,
 
 $$
-\left\langle\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle=\theta'+\cos\theta\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle+\sin\theta\left\langle\frac{D\boldsymbol{e}_2}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle,
+\left\lang\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang=\theta'+\cos\theta\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang+\sin\theta\left\lang\frac{D\boldsymbol{e}_2}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang,
 $$
 
 其中由上面的 $\boldsymbol{n}\times\boldsymbol{w}$ 与 $\frac{D\boldsymbol{e}_2}{\mathrm{d}t}$ 的表达式
 
 $$
-\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle=\cos\theta\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rangle-\sin\theta\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rangle=\cos\theta\,\omega,
+\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang=\cos\theta\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rang-\sin\theta\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rang=\cos\theta\,\omega,
 $$
 
 $$
-\left\langle\frac{D\boldsymbol{e}_2}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle=\left\langle\boldsymbol{n}\times\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle=\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{w}\right\rangle=\cos\theta\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rangle+\sin\theta\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rangle=\sin\theta\,\omega.
+\left\lang\frac{D\boldsymbol{e}_2}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang=\left\lang\boldsymbol{n}\times\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang=\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{w}\right\rang=\cos\theta\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\right\rang+\sin\theta\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{e}_2\right\rang=\sin\theta\,\omega.
 $$
 
 代入得
 
 $$
-\left\langle\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rangle=\theta'+\cos^2\theta\,\omega+\sin^2\theta\,\omega=\theta'+\omega.
+\left\lang\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\times\boldsymbol{w}\right\rang=\theta'+\cos^2\theta\,\omega+\sin^2\theta\,\omega=\theta'+\omega.
 $$
 
 于是两式相减,
 
 $$
-\left\langle\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{w}\right\rangle-\left\langle\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{v}\right\rangle=\theta'+\omega-\omega=\theta'=\frac{\mathrm{d}\theta}{\mathrm{d}t}.
+\left\lang\frac{D\boldsymbol{w}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{w}\right\rang-\left\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{n}\wedge\boldsymbol{v}\right\rang=\theta'+\omega-\omega=\theta'=\frac{\mathrm{d}\theta}{\mathrm{d}t}.
 $$
 
 $\blacksquare$
@@ -351,7 +351,7 @@ $$
 又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\left\{\boldsymbol{r}_u/\sqrt{g_{11}},\boldsymbol{r}_v/\sqrt{g_{22}}\right\}$ 单位正交得
 
 $$
-\cos\theta=\left\langle\dot{\boldsymbol{c}},\boldsymbol{r}_u/\sqrt{g_{11}}\right\rangle=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}.
+\cos\theta=\left\lang\dot{\boldsymbol{c}},\boldsymbol{r}_u/\sqrt{g_{11}}\right\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}.
 $$
 
 于是
@@ -385,7 +385,7 @@ $$
 $g_{12}=0$ 即参数网正交; 取 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$, $\boldsymbol{e}_2=\boldsymbol{r}_v/\sqrt{g_{22}}$, 记 $\theta$ 为曲线单位切向量 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1$ (即经线) 的夹角. 由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\left\{\boldsymbol{e}_1,\boldsymbol{e}_2\right\}$ 单位正交得
 
 $$
-\cos\theta=\left\langle\dot{\boldsymbol{c}},\boldsymbol{e}_1\right\rangle=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A},\quad\sin\theta=\left\langle\dot{\boldsymbol{c}},\boldsymbol{e}_2\right\rangle=\dot{v}\sqrt{g_{22}}=u\dot{v}.
+\cos\theta=\left\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\right\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A},\quad\sin\theta=\left\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\right\rang=\dot{v}\sqrt{g_{22}}=u\dot{v}.
 $$
 
 设 $C$ 是测地线, 由**定义 6.2.1 (测地线)** $k_g\equiv0$; $A$ 与 $g_{22}=u^2$ 都只依赖 $u$, 故 $\partial_2g_{11}=0$, $\partial_1g_{22}=2u$, 代入**推论 6.3.2 (正交参数网下的测地线方程)**
@@ -447,7 +447,7 @@ $$
 故由**定义 2.3.1 (第一基本形式)**
 
 $$
-g_{11}=\left\langle\boldsymbol{r}_\theta,\boldsymbol{r}_\theta\right\rangle=1,\quad{}g_{12}=\left\langle\boldsymbol{r}_\theta,\boldsymbol{r}_u\right\rangle=0,\quad{}g_{22}=\left\langle\boldsymbol{r}_u,\boldsymbol{r}_u\right\rangle=1,
+g_{11}=\left\lang\boldsymbol{r}_\theta,\boldsymbol{r}_\theta\right\rang=1,\quad{}g_{12}=\left\lang\boldsymbol{r}_\theta,\boldsymbol{r}_u\right\rang=0,\quad{}g_{22}=\left\lang\boldsymbol{r}_u,\boldsymbol{r}_u\right\rang=1,
 $$
 
 即 $\mathrm{I}=\mathrm{d}\theta^2+\mathrm{d}u^2$, 全部系数为常数.

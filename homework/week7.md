@@ -2,11 +2,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
@@ -14,7 +14,7 @@
 
 > **推导 2.7.1 (Christoffel 符号由第一基本形式确定)**
 > 
-> 记 $\Gamma_{\alpha\beta\tau}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\right\rangle$, 则 $\Gamma_{\alpha\beta\tau}=g_{\gamma\tau}\Gamma^{\gamma}{}_{\alpha\beta}$, 且 $\Gamma_{\alpha\beta\varepsilon}=\frac{1}{2}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, 故 $\Gamma^{\gamma}{}_{\alpha\beta}$ 完全由第一基本形式确定, 且 $\Gamma^{\gamma}{}_{\alpha\beta}=\Gamma^{\gamma}{}_{\beta\alpha}$.
+> 记 $\Gamma_{\alpha\beta\tau}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\right\rang$, 则 $\Gamma_{\alpha\beta\tau}=g_{\gamma\tau}\Gamma^{\gamma}{}_{\alpha\beta}$, 且 $\Gamma_{\alpha\beta\varepsilon}=\frac{1}{2}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, 故 $\Gamma^{\gamma}{}_{\alpha\beta}$ 完全由第一基本形式确定, 且 $\Gamma^{\gamma}{}_{\alpha\beta}=\Gamma^{\gamma}{}_{\beta\alpha}$.
 
 > **定义 2.7.2 (自然标架的运动方程)**
 > 
@@ -327,7 +327,7 @@ $$
 
 $\blacksquare$
 
-然后看把准线改为与直母线正交, 再证它是圆. 取 $\left|\boldsymbol{\xi}\right|=1$ 并把 (G) 写成 $\boldsymbol{r}\left(u,v\right)=\boldsymbol{c}\left(v\right)+u\boldsymbol{\xi}$; 记 $\rho:=\left\langle\boldsymbol{c}',\boldsymbol{\xi}\right\rangle$, 则 $g_{12}=\left\langle\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\rangle=\left\langle\boldsymbol{\xi},\boldsymbol{c}'\right\rangle=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令
+然后看把准线改为与直母线正交, 再证它是圆. 取 $\left|\boldsymbol{\xi}\right|=1$ 并把 (G) 写成 $\boldsymbol{r}\left(u,v\right)=\boldsymbol{c}\left(v\right)+u\boldsymbol{\xi}$; 记 $\rho:=\left\lang\boldsymbol{c}',\boldsymbol{\xi}\right\rang$, 则 $g_{12}=\left\lang\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\rang=\left\lang\boldsymbol{\xi},\boldsymbol{c}'\right\rang=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令
 
 $$
 \widetilde{\boldsymbol{c}}\left(v\right):=\boldsymbol{c}\left(v\right)-\rho\,v\,\boldsymbol{\xi},\quad{}w:=u+\rho\,v,
@@ -337,7 +337,7 @@ $$
 
 $$
 \boldsymbol{r}=\boldsymbol{c}\left(v\right)+u\boldsymbol{\xi}=\widetilde{\boldsymbol{c}}\left(v\right)+\left(u+\rho{}v\right)\boldsymbol{\xi}=\widetilde{\boldsymbol{c}}\left(v\right)+w\,\boldsymbol{\xi},\quad
-\left\langle\widetilde{\boldsymbol{c}}',\boldsymbol{\xi}\right\rangle=\left\langle\boldsymbol{c}',\boldsymbol{\xi}\right\rangle-\rho=0.
+\left\lang\widetilde{\boldsymbol{c}}',\boldsymbol{\xi}\right\rang=\left\lang\boldsymbol{c}',\boldsymbol{\xi}\right\rang-\rho=0.
 $$
 
 (这是常系数的线性换元, 故 $g_{\alpha\beta},b_{\alpha\beta}$ 仍为常数, 曲面不变.) 于是以下可设
@@ -347,14 +347,14 @@ g_{11}=1,\quad{}g_{12}=0,\quad{}g_{22}=\left|\boldsymbol{c}'\right|^{2}=:\Lambda
 b_{11}=b_{12}=0,\quad{}b_{22}\ne0\,\left(\text{常数}\right),\tag{H}
 $$
 
-其中 $b_{11}=\left\langle\partial_{1}\boldsymbol{r}_{1},\boldsymbol{n}\right\rangle=0$ 因 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 为常向量, $\Lambda>0$ 因 $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 正交且非零, $b_{12}=0$ 与 $b_{22}\ne0$ 由 (C)(F).
+其中 $b_{11}=\left\lang\partial_{1}\boldsymbol{r}_{1},\boldsymbol{n}\right\rang=0$ 因 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 为常向量, $\Lambda>0$ 因 $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 正交且非零, $b_{12}=0$ 与 $b_{22}\ne0$ 由 (C)(F).
 
-由于 $\mathrm{II}$ 的 $b_{22}$ 就是 $\left\langle\boldsymbol{c}'',\boldsymbol{n}\right\rangle$, 故
+由于 $\mathrm{II}$ 的 $b_{22}$ 就是 $\left\lang\boldsymbol{c}'',\boldsymbol{n}\right\rang$, 故
 
 $$
-\left\langle\boldsymbol{c}'',\boldsymbol{c}'\right\rangle=\frac{1}{2}\partial_{2}\left\langle\boldsymbol{c}',\boldsymbol{c}'\right\rangle=\frac{1}{2}\partial_{2}g_{22}=0,\quad
-\left\langle\boldsymbol{c}'',\boldsymbol{\xi}\right\rangle=\partial_{2}\left\langle\boldsymbol{c}',\boldsymbol{\xi}\right\rangle=0,\quad
-\left\langle\boldsymbol{c}'',\boldsymbol{n}\right\rangle=b_{22}.
+\left\lang\boldsymbol{c}'',\boldsymbol{c}'\right\rang=\frac{1}{2}\partial_{2}\left\lang\boldsymbol{c}',\boldsymbol{c}'\right\rang=\frac{1}{2}\partial_{2}g_{22}=0,\quad
+\left\lang\boldsymbol{c}'',\boldsymbol{\xi}\right\rang=\partial_{2}\left\lang\boldsymbol{c}',\boldsymbol{\xi}\right\rang=0,\quad
+\left\lang\boldsymbol{c}'',\boldsymbol{n}\right\rang=b_{22}.
 $$
 
 第一式用了 $\left|\boldsymbol{c}'\right|^{2}=g_{22}$ 为常数, 第三式用了 $\boldsymbol{r}_{22}=\boldsymbol{c}''$ 与**定义 2.5.2 (第二基本形式)**. 前两式说明 $\boldsymbol{c}''$ 与 $\boldsymbol{c}'$ 和 $\boldsymbol{\xi}$ 都正交, 而 $\left\{\boldsymbol{c}',\boldsymbol{\xi}\right\}$ 张成的平面的法向与 $\boldsymbol{n}$ 平行 (因 $g_{12}=0$, $\boldsymbol{n}$ 垂直于 $\boldsymbol{\xi}$ 与 $\boldsymbol{c}'$), 故 $\boldsymbol{c}''$ 平行于 $\boldsymbol{n}$, 结合第三式得 $\left|\boldsymbol{c}''\right|=\left|b_{22}\right|$ 为常数.

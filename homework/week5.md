@@ -10,7 +10,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $\mathrm{d}s^{2}$), 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\left\langle\boldsymbol{w},\boldsymbol{w}\right\rangle=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $\mathrm{d}s^{2}$), 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\left\lang\boldsymbol{w},\boldsymbol{w}\right\rang=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
 
 > **命题 2.3.2 (第一基本形式与参数选取无关)**
 > 
@@ -18,7 +18,7 @@
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$. 等价地 $\mathrm{II}=-\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,\mathrm{d}u^{1}\mathrm{d}u^{2}$.
+> 二次微分式 $\mathrm{II}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$. 等价地 $\mathrm{II}=-\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{n}\right\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,\mathrm{d}u^{1}\mathrm{d}u^{2}$.
 
 > **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
@@ -269,15 +269,15 @@ $$
 \mathrm{I}_{\lambda}=\left(1-\lambda{}k_{1}\right)^{2}\mathrm{d}u^{2}+\left(1-\lambda{}k_{2}\right)^{2}\mathrm{d}v^{2}.
 $$
 
-再算 $\mathrm{II}_{\lambda}$. 由 $\boldsymbol{n}_{1}=-k_{1}\boldsymbol{r}_{1}$ 对 $u$ 求导得 $0=\left\langle\boldsymbol{n}_{11},\boldsymbol{n}\right\rangle+\left\langle\boldsymbol{n}_{1},\boldsymbol{n}_{1}\right\rangle$, 即 $\left\langle\boldsymbol{n}_{11},\boldsymbol{n}\right\rangle=-\left|\boldsymbol{n}_{1}\right|^{2}=-k_{1}^{2}$; 同理 $\left\langle\boldsymbol{n}_{22},\boldsymbol{n}\right\rangle=-k_{2}^{2}$. 于是由**定义 2.5.2 (第二基本形式)**,
+再算 $\mathrm{II}_{\lambda}$. 由 $\boldsymbol{n}_{1}=-k_{1}\boldsymbol{r}_{1}$ 对 $u$ 求导得 $0=\left\lang\boldsymbol{n}_{11},\boldsymbol{n}\right\rang+\left\lang\boldsymbol{n}_{1},\boldsymbol{n}_{1}\right\rang$, 即 $\left\lang\boldsymbol{n}_{11},\boldsymbol{n}\right\rang=-\left|\boldsymbol{n}_{1}\right|^{2}=-k_{1}^{2}$; 同理 $\left\lang\boldsymbol{n}_{22},\boldsymbol{n}\right\rang=-k_{2}^{2}$. 于是由**定义 2.5.2 (第二基本形式)**,
 
 $$
-b_{11,\lambda}=\left\langle\boldsymbol{r}_{\lambda,11},\boldsymbol{n}\right\rangle=\left\langle\boldsymbol{r}_{11}+\lambda\boldsymbol{n}_{11},\boldsymbol{n}\right\rangle=b_{11}-\lambda{}k_{1}^{2}=k_{1}-\lambda{}k_{1}^{2}=k_{1}\left(1-\lambda{}k_{1}\right),
+b_{11,\lambda}=\left\lang\boldsymbol{r}_{\lambda,11},\boldsymbol{n}\right\rang=\left\lang\boldsymbol{r}_{11}+\lambda\boldsymbol{n}_{11},\boldsymbol{n}\right\rang=b_{11}-\lambda{}k_{1}^{2}=k_{1}-\lambda{}k_{1}^{2}=k_{1}\left(1-\lambda{}k_{1}\right),
 $$
 
 $$
 b_{22,\lambda}=k_{2}\left(1-\lambda{}k_{2}\right),\quad
-b_{12,\lambda}=\left\langle\boldsymbol{r}_{\lambda,12},\boldsymbol{n}\right\rangle=b_{12}-\lambda\left\langle\boldsymbol{n}_{1},\boldsymbol{n}_{2}\right\rangle=0,
+b_{12,\lambda}=\left\lang\boldsymbol{r}_{\lambda,12},\boldsymbol{n}\right\rang=b_{12}-\lambda\left\lang\boldsymbol{n}_{1},\boldsymbol{n}_{2}\right\rang=0,
 $$
 
 最后一式因 $\boldsymbol{n}_{1}\parallel\boldsymbol{r}_{1}$, $\boldsymbol{n}_{2}\parallel\boldsymbol{r}_{2}$ 而 $\boldsymbol{r}_{1}\perp\boldsymbol{r}_{2}$; 且 $b_{12}=0$ (同时对角化). 故
@@ -396,21 +396,21 @@ $\blacksquare$
 
 (ii) 直纹极小曲面是平面或正螺面.
 
-设直纹面 $\boldsymbol{r}\left(t,u\right)=\boldsymbol{c}\left(t\right)+u\,\boldsymbol{l}\left(t\right)$, $\left|\boldsymbol{l}\right|\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle=0$. 记 $a:=\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle$, 取 $f\left(t\right):=\int{}a\,\mathrm{d}t$, $\widetilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\left\langle\boldsymbol{l},\boldsymbol{l}'\right\rangle=0$,
+设直纹面 $\boldsymbol{r}\left(t,u\right)=\boldsymbol{c}\left(t\right)+u\,\boldsymbol{l}\left(t\right)$, $\left|\boldsymbol{l}\right|\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang=0$. 记 $a:=\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang$, 取 $f\left(t\right):=\int{}a\,\mathrm{d}t$, $\widetilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\left\lang\boldsymbol{l},\boldsymbol{l}'\right\rang=0$,
 
 $$
-\left\langle\widetilde{\boldsymbol{c}}',\boldsymbol{l}\right\rangle=\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle-f'-f\left\langle\boldsymbol{l}',\boldsymbol{l}\right\rangle=a-a=0.
+\left\lang\widetilde{\boldsymbol{c}}',\boldsymbol{l}\right\rang=\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang-f'-f\left\lang\boldsymbol{l}',\boldsymbol{l}\right\rang=a-a=0.
 $$
 
-又 $\boldsymbol{r}=\widetilde{\boldsymbol{c}}+\left(f+u\right)\boldsymbol{l}$, 而 $f+u$ 与 $u$ 取遍同一范围, 直母线族不变, 故可设 $\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle=0$.
+又 $\boldsymbol{r}=\widetilde{\boldsymbol{c}}+\left(f+u\right)\boldsymbol{l}$, 而 $f+u$ 与 $u$ 取遍同一范围, 直母线族不变, 故可设 $\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang=0$.
 
-柱面情形 $\boldsymbol{l}'\equiv\boldsymbol0$. 此时 $\boldsymbol{l}$ 为常向量, 由**例 5.4.2 (直纹面的特殊类型)** (1), 曲面是柱面; 且 $\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle=0$ 给出 $g_{12}=0$, $g_{22}=1$, $g_{11}=\left|\boldsymbol{c}'\right|^{2}$, 而 $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{l}'=\boldsymbol0$ 给出 $b_{22}=0$, $b_{12}=0$. 由**命题 3.6.2 (特征方程与 $H,K$)**,
+柱面情形 $\boldsymbol{l}'\equiv\boldsymbol0$. 此时 $\boldsymbol{l}$ 为常向量, 由**例 5.4.2 (直纹面的特殊类型)** (1), 曲面是柱面; 且 $\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang=0$ 给出 $g_{12}=0$, $g_{22}=1$, $g_{11}=\left|\boldsymbol{c}'\right|^{2}$, 而 $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{l}'=\boldsymbol0$ 给出 $b_{22}=0$, $b_{12}=0$. 由**命题 3.6.2 (特征方程与 $H,K$)**,
 
 $$
 H=\frac{b_{11}g_{22}-2b_{12}g_{12}+b_{22}g_{11}}{2\det\left(g_{\alpha\beta}\right)}=\frac{b_{11}}{2\left|\boldsymbol{c}'\right|^{2}},
 $$
 
-故 $H\equiv0$ 当且仅当 $b_{11}=\left\langle\boldsymbol{c}'',\boldsymbol{n}\right\rangle\equiv0$. 因 $\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle=0$ 而 $\boldsymbol{n}\perp\boldsymbol{c}',\boldsymbol{l}$, $\left\{\boldsymbol{c}',\boldsymbol{l},\boldsymbol{n}\right\}$ 是正交基; 把 $\boldsymbol{c}''$ 在此基下展开, $b_{11}\equiv0$ 即 $\boldsymbol{c}''$ 沿 $\boldsymbol{n}$ 的分量为零, 故 $\boldsymbol{c}''\in\operatorname{span}\left\{\boldsymbol{c}',\boldsymbol{l}\right\}$. 取平面 $\Pi:=\operatorname{span}\left\{\boldsymbol{c}'\left(t_{0}\right),\boldsymbol{l}\right\}$: 由 $\boldsymbol{c}'\left(t_{0}\right)\in\Pi$ 与 $\boldsymbol{c}''\in\operatorname{span}\left\{\boldsymbol{c}',\boldsymbol{l}\right\}\subset\Pi$ 可知 $\boldsymbol{c}'\left(t\right)\in\Pi$ 对一切 $t$ 成立, 从而
+故 $H\equiv0$ 当且仅当 $b_{11}=\left\lang\boldsymbol{c}'',\boldsymbol{n}\right\rang\equiv0$. 因 $\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang=0$ 而 $\boldsymbol{n}\perp\boldsymbol{c}',\boldsymbol{l}$, $\left\{\boldsymbol{c}',\boldsymbol{l},\boldsymbol{n}\right\}$ 是正交基; 把 $\boldsymbol{c}''$ 在此基下展开, $b_{11}\equiv0$ 即 $\boldsymbol{c}''$ 沿 $\boldsymbol{n}$ 的分量为零, 故 $\boldsymbol{c}''\in\operatorname{span}\left\{\boldsymbol{c}',\boldsymbol{l}\right\}$. 取平面 $\Pi:=\operatorname{span}\left\{\boldsymbol{c}'\left(t_{0}\right),\boldsymbol{l}\right\}$: 由 $\boldsymbol{c}'\left(t_{0}\right)\in\Pi$ 与 $\boldsymbol{c}''\in\operatorname{span}\left\{\boldsymbol{c}',\boldsymbol{l}\right\}\subset\Pi$ 可知 $\boldsymbol{c}'\left(t\right)\in\Pi$ 对一切 $t$ 成立, 从而
 
 $$
 \boldsymbol{c}\left(t\right)-\boldsymbol{c}\left(t_{0}\right)=\int_{t_{0}}^{t}\boldsymbol{c}'\,\mathrm{d}t\in\Pi.
@@ -418,7 +418,7 @@ $$
 
 于是 $\boldsymbol{c}$ 与方向 $\boldsymbol{l}$ 都平行于固定平面 $\Pi$, 全部直母线落在仿射平面 $\boldsymbol{c}\left(t_{0}\right)+\Pi$ 内, 即 $S$ 是平面的一部分.
 
-非柱面情形 $\boldsymbol{l}'\not\equiv\boldsymbol0$. 取 $\kappa:=\left|\boldsymbol{l}'\right|>0$, $\boldsymbol{p}:=\frac{\boldsymbol{l}'}{\kappa}$, $\boldsymbol{q}:=\boldsymbol{l}\wedge\boldsymbol{p}$; 由 $\left|\boldsymbol{l}\right|=1$ 得 $\left\langle\boldsymbol{l},\boldsymbol{l}'\right\rangle=0$, 故 $\left\langle\boldsymbol{l},\boldsymbol{p}\right\rangle=0$, $\left\{\boldsymbol{l},\boldsymbol{p},\boldsymbol{q}\right\}$ 是右手单位正交标架. 记 $\tau:=\left\langle\boldsymbol{p}',\boldsymbol{q}\right\rangle$, 把 $\boldsymbol{p}',\boldsymbol{q}'$ 在上述标架下展开并用 $\left\langle\boldsymbol{p}',\boldsymbol{p}\right\rangle=\left\langle\boldsymbol{q}',\boldsymbol{q}\right\rangle=0$ 得
+非柱面情形 $\boldsymbol{l}'\not\equiv\boldsymbol0$. 取 $\kappa:=\left|\boldsymbol{l}'\right|>0$, $\boldsymbol{p}:=\frac{\boldsymbol{l}'}{\kappa}$, $\boldsymbol{q}:=\boldsymbol{l}\wedge\boldsymbol{p}$; 由 $\left|\boldsymbol{l}\right|=1$ 得 $\left\lang\boldsymbol{l},\boldsymbol{l}'\right\rang=0$, 故 $\left\lang\boldsymbol{l},\boldsymbol{p}\right\rang=0$, $\left\{\boldsymbol{l},\boldsymbol{p},\boldsymbol{q}\right\}$ 是右手单位正交标架. 记 $\tau:=\left\lang\boldsymbol{p}',\boldsymbol{q}\right\rang$, 把 $\boldsymbol{p}',\boldsymbol{q}'$ 在上述标架下展开并用 $\left\lang\boldsymbol{p}',\boldsymbol{p}\right\rang=\left\lang\boldsymbol{q}',\boldsymbol{q}\right\rang=0$ 得
 
 $$
 \boldsymbol{l}'=\kappa\boldsymbol{p},\quad
@@ -426,15 +426,15 @@ $$
 \boldsymbol{q}'=-\tau\boldsymbol{p},
 $$
 
-其中 $\left\langle\boldsymbol{p}',\boldsymbol{l}\right\rangle=-\left\langle\boldsymbol{p},\boldsymbol{l}'\right\rangle=-\kappa$, $\left\langle\boldsymbol{q}',\boldsymbol{l}\right\rangle=-\left\langle\boldsymbol{q},\boldsymbol{l}'\right\rangle=0$, $\left\langle\boldsymbol{q}',\boldsymbol{p}\right\rangle=-\left\langle\boldsymbol{q},\boldsymbol{p}'\right\rangle=-\tau$.
+其中 $\left\lang\boldsymbol{p}',\boldsymbol{l}\right\rang=-\left\lang\boldsymbol{p},\boldsymbol{l}'\right\rang=-\kappa$, $\left\lang\boldsymbol{q}',\boldsymbol{l}\right\rang=-\left\lang\boldsymbol{q},\boldsymbol{l}'\right\rang=0$, $\left\lang\boldsymbol{q}',\boldsymbol{p}\right\rang=-\left\lang\boldsymbol{q},\boldsymbol{p}'\right\rang=-\tau$.
 
-由上面的 $\left\langle\boldsymbol{c}',\boldsymbol{l}\right\rangle=0$, 记 $\boldsymbol{c}'=\alpha\boldsymbol{p}+\beta\boldsymbol{q}$. 于是
+由上面的 $\left\lang\boldsymbol{c}',\boldsymbol{l}\right\rang=0$, 记 $\boldsymbol{c}'=\alpha\boldsymbol{p}+\beta\boldsymbol{q}$. 于是
 
 $$
 \boldsymbol{r}_{t}=\boldsymbol{c}'+u\boldsymbol{l}'=\left(\alpha+u\kappa\right)\boldsymbol{p}+\beta\boldsymbol{q},\quad\boldsymbol{r}_{u}=\boldsymbol{l},
 $$
 
-故 $g_{12}=\left\langle\boldsymbol{r}_{t},\boldsymbol{l}\right\rangle=0$, $g_{22}=1$, $g_{11}=\left(\alpha+u\kappa\right)^{2}+\beta^{2}$. 且
+故 $g_{12}=\left\lang\boldsymbol{r}_{t},\boldsymbol{l}\right\rang=0$, $g_{22}=1$, $g_{11}=\left(\alpha+u\kappa\right)^{2}+\beta^{2}$. 且
 
 $$
 \boldsymbol{r}_{t}\wedge\boldsymbol{r}_{u}=\left(\alpha+u\kappa\right)\left(\boldsymbol{p}\wedge\boldsymbol{l}\right)+\beta\left(\boldsymbol{q}\wedge\boldsymbol{l}\right)=-\left(\alpha+u\kappa\right)\boldsymbol{q}+\beta\boldsymbol{p},
@@ -462,10 +462,10 @@ $$
 =-\kappa\left(\alpha+u\kappa\right)\boldsymbol{l}+\left(\alpha'-\beta\tau+u\kappa'\right)\boldsymbol{p}+\left(\alpha\tau+\beta'+u\kappa\tau\right)\boldsymbol{q}.
 $$
 
-由**定义 2.5.2 (第二基本形式)**, $b_{22}=\left\langle\boldsymbol{r}_{uu},\boldsymbol{n}\right\rangle=0$, $b_{12}=\left\langle\boldsymbol{r}_{tu},\boldsymbol{n}\right\rangle=\frac{\kappa\beta}{\sqrt{\beta^{2}+\left(\alpha+u\kappa\right)^{2}}}$, 且
+由**定义 2.5.2 (第二基本形式)**, $b_{22}=\left\lang\boldsymbol{r}_{uu},\boldsymbol{n}\right\rang=0$, $b_{12}=\left\lang\boldsymbol{r}_{tu},\boldsymbol{n}\right\rang=\frac{\kappa\beta}{\sqrt{\beta^{2}+\left(\alpha+u\kappa\right)^{2}}}$, 且
 
 $$
-b_{11}=\left\langle\boldsymbol{r}_{tt},\boldsymbol{n}\right\rangle
+b_{11}=\left\lang\boldsymbol{r}_{tt},\boldsymbol{n}\right\rang
 =\frac{\left(\alpha'-\beta\tau+u\kappa'\right)\beta-\left(\alpha\tau+\beta'+u\kappa\tau\right)\left(\alpha+u\kappa\right)}{\sqrt{\beta^{2}+\left(\alpha+u\kappa\right)^{2}}}.
 $$
 
@@ -492,7 +492,7 @@ $$
 
 于是 $\boldsymbol{q}'=-\tau\boldsymbol{p}=\boldsymbol0$, 即 $\boldsymbol{q}$ 为常向量, 而 $\boldsymbol{l}\perp\boldsymbol{q}$, 故 $\boldsymbol{l}$ 在平面 $\boldsymbol{q}^{\perp}$ 的单位圆上取值.
 
-若 $\beta\equiv0$: 则 $\boldsymbol{c}'=\alpha\boldsymbol{p}$ 与 $\boldsymbol{p}$ 平行, 而 $\boldsymbol{p}\perp\boldsymbol{q}$, $\boldsymbol{l}\perp\boldsymbol{q}$, 故 $\left\langle\boldsymbol{c}',\boldsymbol{q}\right\rangle=\left\langle\boldsymbol{l},\boldsymbol{q}\right\rangle=0$, 从而 $\left\langle\boldsymbol{c},\boldsymbol{q}\right\rangle\equiv$ 常数. 于是全部直母线落在平面 $\left\{\boldsymbol{x}:\left\langle\boldsymbol{x},\boldsymbol{q}\right\rangle=\left\langle\boldsymbol{c}\left(t_{0}\right),\boldsymbol{q}\right\rangle\right\}$ 内, $S$ 是平面的一部分.
+若 $\beta\equiv0$: 则 $\boldsymbol{c}'=\alpha\boldsymbol{p}$ 与 $\boldsymbol{p}$ 平行, 而 $\boldsymbol{p}\perp\boldsymbol{q}$, $\boldsymbol{l}\perp\boldsymbol{q}$, 故 $\left\lang\boldsymbol{c}',\boldsymbol{q}\right\rang=\left\lang\boldsymbol{l},\boldsymbol{q}\right\rang=0$, 从而 $\left\lang\boldsymbol{c},\boldsymbol{q}\right\rang\equiv$ 常数. 于是全部直母线落在平面 $\left\{\boldsymbol{x}:\left\lang\boldsymbol{x},\boldsymbol{q}\right\rang=\left\lang\boldsymbol{c}\left(t_{0}\right),\boldsymbol{q}\right\rang\right\}$ 内, $S$ 是平面的一部分.
 
 若 $\beta\not\equiv0$: 由 $\left(\ast\right)$, $\left(\frac{\kappa}{\beta}\right)'=0$ 与 $\left(\frac{\alpha}{\beta}\right)'=0$, 故有常数 $c$ 与 $d\ne0$ 使 $\alpha=c\beta$, $\kappa=d\beta$. 取 $\boldsymbol{q}^{\perp}$ 的单位正交基 $\boldsymbol{e}_{1},\boldsymbol{e}_{2}$ 与函数 $\theta$ 使 $\boldsymbol{l}=\cos\theta\,\boldsymbol{e}_{1}+\sin\theta\,\boldsymbol{e}_{2}$; 由 $\boldsymbol{l}'=\theta'\left(-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2}\right)$ 与 $\kappa=\left|\boldsymbol{l}'\right|$ 知 $\kappa=\left|\theta'\right|$, 取 $\theta'>0$ 的定向后 $\boldsymbol{p}=-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2}$, $\kappa=\theta'$. 由
 
@@ -541,7 +541,7 @@ $$
 (a) 面积与参数选取无关. 由**定义 2.1.2 (单位法向与定向)** 与**定义 2.3.1 (第一基本形式)**, $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$ 的长度与 $\det\left(g_{\alpha\beta}\right)$ 满足
 
 $$
-\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|^{2}=\left|\boldsymbol{r}_{u}\right|^{2}\left|\boldsymbol{r}_{v}\right|^{2}-\left\langle\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\rangle^{2}=g_{11}g_{22}-g_{12}^{2}=\det\left(g_{\alpha\beta}\right),
+\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|^{2}=\left|\boldsymbol{r}_{u}\right|^{2}\left|\boldsymbol{r}_{v}\right|^{2}-\left\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\rang^{2}=g_{11}g_{22}-g_{12}^{2}=\det\left(g_{\alpha\beta}\right),
 $$
 
 故 $\mathrm{Area}\left(S\right)=\int_{D}\sqrt{\det\left(g_{\alpha\beta}\right)}\,\mathrm{d}u\,\mathrm{d}v$ (面积微元的来处即参数小矩形经 $\boldsymbol{r}$ 的像为以 $\boldsymbol{r}_{u}\mathrm{d}u$, $\boldsymbol{r}_{v}\mathrm{d}v$ 为邻边的平行四边形, 其面积为 $\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|\mathrm{d}u\,\mathrm{d}v$). 设 $\left(\widetilde{u},\widetilde{v}\right)$ 是另一组参数, 由链式法则 $\widetilde{\boldsymbol{r}}_{\alpha}=\boldsymbol{r}_{\varepsilon}\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}$, 故由**命题 2.3.2 (第一基本形式与参数选取无关)**,

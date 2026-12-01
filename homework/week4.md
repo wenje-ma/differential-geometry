@@ -14,11 +14,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rangle=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $\mathrm{d}s^{2}$), 其中 $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\left\langle\boldsymbol{w},\boldsymbol{w}\right\rangle=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
+> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $\mathrm{d}s^{2}$), 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\left\lang\boldsymbol{w},\boldsymbol{w}\right\rang=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$. 等价地 $\mathrm{II}=-\left\langle\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{n}\right\rangle$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,\mathrm{d}u^{1}\mathrm{d}u^{2}$.
+> 二次微分式 $\mathrm{II}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$. 等价地 $\mathrm{II}=-\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{n}\right\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,\mathrm{d}u^{1}\mathrm{d}u^{2}$.
 
 ## 1.1 (二次曲面的参数表达式)
 
@@ -104,22 +104,22 @@ $$
 
 ### 解答 1.7
 
-取 1.1 (1) 中的参数化, 其 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 已在 解答 1.1 算出. 按**定义 2.3.1 (第一基本形式)**, $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$:
+取 1.1 (1) 中的参数化, 其 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 已在 解答 1.1 算出. 按**定义 2.3.1 (第一基本形式)**, $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$:
 
 $$
-g_{11}=\left\langle\boldsymbol{r}_{u},\boldsymbol{r}_{u}\right\rangle
+g_{11}=\left\lang\boldsymbol{r}_{u},\boldsymbol{r}_{u}\right\rang
 =a^{2}\cos^{2}u\cos^{2}v+b^{2}\cos^{2}u\sin^{2}v+c^{2}\sin^{2}u
 =\left(a^{2}\cos^{2}v+b^{2}\sin^{2}v\right)\cos^{2}u+c^{2}\sin^{2}u,
 $$
 
 $$
-g_{12}=\left\langle\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\rangle
+g_{12}=\left\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\rang
 =-a^{2}\sin{}u\cos{}u\sin{}v\cos{}v+b^{2}\sin{}u\cos{}u\sin{}v\cos{}v
 =\left(b^{2}-a^{2}\right)\sin{}u\cos{}u\sin{}v\cos{}v,
 $$
 
 $$
-g_{22}=\left\langle\boldsymbol{r}_{v},\boldsymbol{r}_{v}\right\rangle
+g_{22}=\left\lang\boldsymbol{r}_{v},\boldsymbol{r}_{v}\right\rang
 =a^{2}\sin^{2}u\sin^{2}v+b^{2}\sin^{2}u\cos^{2}v
 =\left(a^{2}\sin^{2}v+b^{2}\cos^{2}v\right)\sin^{2}u.
 $$
@@ -144,7 +144,7 @@ $\blacksquare$
 
 ### 解答 1.8
 
-由**定义 2.3.1 (第一基本形式)**, $g_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle$, 故只需算 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 并作内积.
+由**定义 2.3.1 (第一基本形式)**, $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$, 故只需算 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 并作内积.
 
 (1) $\boldsymbol{r}\left(u,v\right)=\left(u\cos{}v,u\sin{}v,bv\right)$.
 
@@ -251,7 +251,7 @@ $\blacksquare$
 
 ### 解答 1.14
 
-两小题都先按**定义 2.1.2 (单位法向与定向)** 取单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|}$, 再按**定义 2.5.2 (第二基本形式)** 算 $b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle$.
+两小题都先按**定义 2.1.2 (单位法向与定向)** 取单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|}$, 再按**定义 2.5.2 (第二基本形式)** 算 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$.
 
 (1) $\boldsymbol{r}\left(u,v\right)=\left(u\cos{}v,u\sin{}v,bv\right)$. 由 解答 1.8 (1),
 
@@ -281,9 +281,9 @@ $$
 于是
 
 $$
-b_{11}=\left\langle\boldsymbol{r}_{uu},\boldsymbol{n}\right\rangle=0,\quad
-b_{12}=\left\langle\boldsymbol{r}_{uv},\boldsymbol{n}\right\rangle=\frac{-b\sin^{2}v-b\cos^{2}v}{\sqrt{b^{2}+u^{2}}}=-\frac{b}{\sqrt{b^{2}+u^{2}}},\quad
-b_{22}=\left\langle\boldsymbol{r}_{vv},\boldsymbol{n}\right\rangle=\frac{bu\sin{}v\cos{}v-bu\cos{}v\sin{}v}{\sqrt{b^{2}+u^{2}}}=0.
+b_{11}=\left\lang\boldsymbol{r}_{uu},\boldsymbol{n}\right\rang=0,\quad
+b_{12}=\left\lang\boldsymbol{r}_{uv},\boldsymbol{n}\right\rang=\frac{-b\sin^{2}v-b\cos^{2}v}{\sqrt{b^{2}+u^{2}}}=-\frac{b}{\sqrt{b^{2}+u^{2}}},\quad
+b_{22}=\left\lang\boldsymbol{r}_{vv},\boldsymbol{n}\right\rang=\frac{bu\sin{}v\cos{}v-bu\cos{}v\sin{}v}{\sqrt{b^{2}+u^{2}}}=0.
 $$
 
 故
@@ -368,23 +368,23 @@ $\blacksquare$
 
 ### 解答 2
 
-先对单位球面的任一参数化 $\boldsymbol{r}=\boldsymbol{r}\left(u,v\right)$ 作通用处理. 由 $\left\langle\boldsymbol{r},\boldsymbol{r}\right\rangle\equiv1$ 对参数求偏导得 $\left\langle\boldsymbol{r}_{u},\boldsymbol{r}\right\rangle=\left\langle\boldsymbol{r}_{v},\boldsymbol{r}\right\rangle=0$, 故 $\boldsymbol{r}$ 与 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 都垂直; 由**定义 2.1.3 (切平面)**, 切平面 $\operatorname{span}\left\{\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\}$ 的正交补正是 $\operatorname{span}\left\{\boldsymbol{r}\right\}$, 故
+先对单位球面的任一参数化 $\boldsymbol{r}=\boldsymbol{r}\left(u,v\right)$ 作通用处理. 由 $\left\lang\boldsymbol{r},\boldsymbol{r}\right\rang\equiv1$ 对参数求偏导得 $\left\lang\boldsymbol{r}_{u},\boldsymbol{r}\right\rang=\left\lang\boldsymbol{r}_{v},\boldsymbol{r}\right\rang=0$, 故 $\boldsymbol{r}$ 与 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 都垂直; 由**定义 2.1.3 (切平面)**, 切平面 $\operatorname{span}\left\{\boldsymbol{r}_{u},\boldsymbol{r}_{v}\right\}$ 的正交补正是 $\operatorname{span}\left\{\boldsymbol{r}\right\}$, 故
 
 $$
-T_{\boldsymbol{r}}S=\left\{\boldsymbol{w}:\left\langle\boldsymbol{w},\boldsymbol{r}\right\rangle=0\right\},\quad
+T_{\boldsymbol{r}}S=\left\{\boldsymbol{w}:\left\lang\boldsymbol{w},\boldsymbol{r}\right\rang=0\right\},\quad
 \boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|}=\sigma\boldsymbol{r},\quad\sigma=\pm1,
 $$
 
-其中 $\sigma$ 由 $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$ 与 $\boldsymbol{r}$ 同向或反向决定 (**定义 2.1.2 (单位法向与定向)**). 第二基本形式与第一基本形式的关系. 由 $\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}\right\rangle\equiv0$ 对 $u^{\beta}$ 求导,
+其中 $\sigma$ 由 $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$ 与 $\boldsymbol{r}$ 同向或反向决定 (**定义 2.1.2 (单位法向与定向)**). 第二基本形式与第一基本形式的关系. 由 $\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}\right\rang\equiv0$ 对 $u^{\beta}$ 求导,
 
 $$
-0=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rangle+\left\langle\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rangle=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rangle+g_{\alpha\beta},
+0=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rang+\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rang+g_{\alpha\beta},
 $$
 
-即 $\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rangle=-g_{\alpha\beta}$. 由 $\boldsymbol{n}=\sigma\boldsymbol{r}$ 与**定义 2.5.2 (第二基本形式)**,
+即 $\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rang=-g_{\alpha\beta}$. 由 $\boldsymbol{n}=\sigma\boldsymbol{r}$ 与**定义 2.5.2 (第二基本形式)**,
 
 $$
-b_{\alpha\beta}=\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rangle=\sigma\left\langle\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rangle=-\sigma{}g_{\alpha\beta},
+b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang=\sigma\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\right\rang=-\sigma{}g_{\alpha\beta},
 $$
 
 故
@@ -415,9 +415,9 @@ $$
 $\varphi\in\left(0,\pi\right)$ 时 $\sin\varphi>0$, $\left|\boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\varphi}\right|=\sin\varphi$, 由**定义 2.1.2 (单位法向与定向)**, $\boldsymbol{n}=-\boldsymbol{r}$ (内法向, $\sigma=-1$). 由**定义 2.3.1 (第一基本形式)**,
 
 $$
-g_{11}=\left\langle\boldsymbol{r}_{\theta},\boldsymbol{r}_{\theta}\right\rangle=\sin^{2}\varphi,\quad
+g_{11}=\left\lang\boldsymbol{r}_{\theta},\boldsymbol{r}_{\theta}\right\rang=\sin^{2}\varphi,\quad
 g_{12}=0,\quad
-g_{22}=\left\langle\boldsymbol{r}_{\varphi},\boldsymbol{r}_{\varphi}\right\rangle=1,
+g_{22}=\left\lang\boldsymbol{r}_{\varphi},\boldsymbol{r}_{\varphi}\right\rang=1,
 $$
 
 故 $\mathrm{I}=\sin^{2}\varphi\,\mathrm{d}\theta^{2}+\mathrm{d}\varphi^{2}$, 由 $\mathrm{II}=-\sigma\,\mathrm{I}$ 得 $\mathrm{II}=\mathrm{I}$.
@@ -480,9 +480,9 @@ $$
 故 $\boldsymbol{n}=-\boldsymbol{r}$ (内法向, $\sigma=-1$). 由**定义 2.3.1 (第一基本形式)**,
 
 $$
-g_{11}=\left\langle\boldsymbol{r}_{u},\boldsymbol{r}_{u}\right\rangle=\frac{4}{D^{2}},\quad
+g_{11}=\left\lang\boldsymbol{r}_{u},\boldsymbol{r}_{u}\right\rang=\frac{4}{D^{2}},\quad
 g_{12}=0,\quad
-g_{22}=\left\langle\boldsymbol{r}_{v},\boldsymbol{r}_{v}\right\rangle=\frac{4}{D^{2}},
+g_{22}=\left\lang\boldsymbol{r}_{v},\boldsymbol{r}_{v}\right\rang=\frac{4}{D^{2}},
 $$
 
 故
