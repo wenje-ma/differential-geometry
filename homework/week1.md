@@ -72,13 +72,13 @@
 
 (1) 记 $f\left(t\right):=\left|\boldsymbol{a}\left(t\right)\right|^{2}=\left\lang\boldsymbol{a}\left(t\right),\boldsymbol{a}\left(t\right)\right\rang$. 由内积的双线性与求导法则, $f'\left(t\right)=\left\lang\boldsymbol{a}',\boldsymbol{a}\right\rang+\left\lang\boldsymbol{a},\boldsymbol{a}'\right\rang=2\left\lang\boldsymbol{a}\left(t\right),\boldsymbol{a}'\left(t\right)\right\rang$. 则 $\left|\boldsymbol{a}\right|^2$ 为常数当且仅当 $\left\lang\boldsymbol{a}\left(t\right),\boldsymbol{a}'\left(t\right)\right\rang=0$. $\blacksquare$
 
-(2) 令 $\boldsymbol{u}:=\frac{\boldsymbol{a}}{\left|\boldsymbol{a}\right|}$, 则 $\boldsymbol{a}\left(t\right)$ 的方向不变当且仅当 $\boldsymbol{u}'=0$, 当且仅当 $\boldsymbol{a}'|\boldsymbol{a}|=|\boldsymbol{a}|'\boldsymbol{a}$. 而 $|\boldsymbol{a}|'=\sqrt{\lang\boldsymbol{a},\boldsymbol{a}\rang}=\frac{\lang\boldsymbol{a},\boldsymbol{a}'\rang}{|\boldsymbol{a}|}$, 则 $\boldsymbol{a}\left(t\right)$ 的方向不变当且仅当
+(2) 令 $\boldsymbol{u}:=\frac{\boldsymbol{a}}{\left|\boldsymbol{a}\right|}$, 则 $\boldsymbol{a}\left(t\right)$ 的方向不变当且仅当 $\boldsymbol{u}'=0$, 当且仅当 $\boldsymbol{a}'\left|\boldsymbol{a}\right|=\left|\boldsymbol{a}\right|'\boldsymbol{a}$. 而 $\left|\boldsymbol{a}\right|'=\sqrt{\left\lang\boldsymbol{a},\boldsymbol{a}\right\rang}=\frac{\left\lang\boldsymbol{a},\boldsymbol{a}'\right\rang}{\left|\boldsymbol{a}\right|}$, 则 $\boldsymbol{a}\left(t\right)$ 的方向不变当且仅当
 
 $$
-\boldsymbol{a}'|\boldsymbol{a}|^2=\lang\boldsymbol{a},\boldsymbol{a}'\rang\boldsymbol{a}.\tag{1-1}
+\boldsymbol{a}'\left|\boldsymbol{a}\right|^2=\left\lang\boldsymbol{a},\boldsymbol{a}'\right\rang\boldsymbol{a}.\tag{1-1}
 $$
 
-由于 $\boldsymbol{a}\left(t\right)\wedge\boldsymbol{a}'\left(t\right)=\boldsymbol0$ 当且仅当存在一个 $\lambda$ 使得 $\boldsymbol{a}'=\lambda\boldsymbol{a}$, 则带入式 (1.1) 得 $\lambda\boldsymbol{a}|\boldsymbol{a}|^2=\lambda|\boldsymbol{a}|^2\boldsymbol{a}$. $\blacksquare$
+由于 $\boldsymbol{a}\left(t\right)\wedge\boldsymbol{a}'\left(t\right)=\boldsymbol0$ 当且仅当存在一个 $\lambda$ 使得 $\boldsymbol{a}'=\lambda\boldsymbol{a}$, 则带入式 (1.1) 得 $\lambda\boldsymbol{a}\left|\boldsymbol{a}\right|^2=\lambda\left|\boldsymbol{a}\right|^2\boldsymbol{a}$. $\blacksquare$
 
 ## 2 (光滑曲线弧长的积分公式与直线最短性)
 
