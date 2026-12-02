@@ -66,11 +66,11 @@
 
 > **定义 5.4.1 (直纹面)**
 > 
-> 由一族直线生成的曲面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$ ($|\boldsymbol{l}|\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 处处线性无关) 称为直纹面; 对固定的 $t$, 直线 $u\mapsto\boldsymbol{r}(t,u)$ 称为直母线, $\boldsymbol{c}(t)$ 称为准线.
+> 由一族直线生成的曲面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$ ($\left|\boldsymbol{l}\right|\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 处处线性无关) 称为直纹面; 对固定的 $t$, 直线 $u\mapsto\boldsymbol{r}(t,u)$ 称为直母线, $\boldsymbol{c}(t)$ 称为准线.
 
 > **例 5.4.2 (直纹面的特殊类型)**
 > 
-> (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{|\boldsymbol{c}'|}$, 直母线沿准线的切线方向, 曲面是切线面.
+> (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{\left|\boldsymbol{c}'\right|}$, 直母线沿准线的切线方向, 曲面是切线面.
 
 ## 1.6 (正交曲率线网下 Codazzi 方程的化简)
 
@@ -110,7 +110,7 @@ $$
 \Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}=\frac{1}{2}g^{22}(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12})=\frac{\partial_{1}g_{22}}{2g_{22}}.\tag{E}
 $$
 
-接着看 Codazzi 方程的 $(1,1,2$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=1$, $\beta=1$, $\gamma=2$:
+接着看 Codazzi 方程的 $\left(1,1,2\right$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=1$, $\beta=1$, $\gamma=2$:
 
 $$
 \partial_{2}b_{11}-\partial_{1}b_{12}+\Gamma^{\varepsilon}{}_{11}b_{\varepsilon2}-\Gamma^{\varepsilon}{}_{12}b_{\varepsilon1}=0.
@@ -145,7 +145,7 @@ $$
 
 $\blacksquare$
 
-最后看 Codazzi 方程的 $(2,2,1$ 分量). 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$:
+最后看 Codazzi 方程的 $\left(2,2,1\right$ 分量). 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$:
 
 $$
 \partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0,
@@ -198,7 +198,7 @@ $$
 
 其中 $k_{1}+k_{2}=2H$ 用了**定义 3.6.1 (平均曲率与总曲率)** (或**命题 3.6.2 (特征方程与 $H,K$)**). 不妨设 $\varepsilon>0$ (若 $\varepsilon<0$, 交换 $u,v$ 两坐标, $\varepsilon$ 变号而 $H$ 与结论的形式不变).
 
-再看 Codazzi 方程给出 $(\varepsilon{}g_{11}_{v}=0$ 等). 由**解答 1.6** 的第三个式子 (Codazzi 方程的 $(1,1,2)$ 分量), 在 (A) 之下有
+再看 Codazzi 方程给出 $\left(\varepsilon{}g_{11}\right_{v}=0$ 等). 由**解答 1.6** 的第三个式子 (Codazzi 方程的 $(1,1,2)$ 分量), 在 (A) 之下有
 
 $$
 \partial_{2}b_{11}=H\partial_{2}g_{11}.
@@ -323,11 +323,11 @@ $$
 \boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\,\boldsymbol{\xi},\quad\boldsymbol{c}(v):=\boldsymbol{r}(0,v).\tag{G}
 $$
 
-把 $\boldsymbol{\xi}$ 换成单位向量 $\boldsymbol{l}:=\frac{\boldsymbol{\xi}}{|\boldsymbol{\xi}|}$ (直母线方向), 则 (G) 即 $\boldsymbol{r}=\boldsymbol{c}(v)+\widetilde{u}\,\boldsymbol{l}$ ($\widetilde{u}=u|\boldsymbol{\xi}|$), 其中 $|\boldsymbol{l}|=1$ 为常向量, $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{l}=\boldsymbol{r}_{1}$ 线性无关 (参数表示正则). 由**定义 5.4.1 (直纹面)**, $S$ 是直纹面; 由**例 5.4.2 (直纹面的特殊类型)** (1), $\boldsymbol{l}$ 常向量时直母线互相平行, $S$ 是柱面.
+把 $\boldsymbol{\xi}$ 换成单位向量 $\boldsymbol{l}:=\frac{\boldsymbol{\xi}}{\left|\boldsymbol{\xi}\right|}$ (直母线方向), 则 (G) 即 $\boldsymbol{r}=\boldsymbol{c}(v)+\widetilde{u}\,\boldsymbol{l}$ ($\widetilde{u}=u\left|\boldsymbol{\xi}\right|$), 其中 $\left|\boldsymbol{l}\right|=1$ 为常向量, $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{l}=\boldsymbol{r}_{1}$ 线性无关 (参数表示正则). 由**定义 5.4.1 (直纹面)**, $S$ 是直纹面; 由**例 5.4.2 (直纹面的特殊类型)** (1), $\boldsymbol{l}$ 常向量时直母线互相平行, $S$ 是柱面.
 
 $\blacksquare$
 
-然后看把准线改为与直母线正交, 再证它是圆. 取 $|\boldsymbol{\xi}|=1$ 并把 (G) 写成 $\boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\boldsymbol{\xi}$; 记 $\rho:=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang$, 则 $g_{12}=\lang\boldsymbol{r}_{1},\boldsymbol{r}_{2}\rang=\lang\boldsymbol{\xi},\boldsymbol{c}'\rang=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令
+然后看把准线改为与直母线正交, 再证它是圆. 取 $\left|\boldsymbol{\xi}\right|=1$ 并把 (G) 写成 $\boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\boldsymbol{\xi}$; 记 $\rho:=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang$, 则 $g_{12}=\lang\boldsymbol{r}_{1},\boldsymbol{r}_{2}\rang=\lang\boldsymbol{\xi},\boldsymbol{c}'\rang=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令
 
 $$
 \widetilde{\boldsymbol{c}}(v):=\boldsymbol{c}(v)-\rho\,v\,\boldsymbol{\xi},\quad{}w:=u+\rho\,v,
@@ -343,7 +343,7 @@ $$
 (这是常系数的线性换元, 故 $g_{\alpha\beta},b_{\alpha\beta}$ 仍为常数, 曲面不变.) 于是以下可设
 
 $$
-g_{11}=1,\quad{}g_{12}=0,\quad{}g_{22}=|\boldsymbol{c}'|^{2}=:\Lambda>0\,(\text{常数}),\quad
+g_{11}=1,\quad{}g_{12}=0,\quad{}g_{22}=\left|\boldsymbol{c}'\right|^{2}=:\Lambda>0\,(\text{常数}),\quad
 b_{11}=b_{12}=0,\quad{}b_{22}\ne0\,(\text{常数}),\tag{H}
 $$
 
@@ -357,15 +357,15 @@ $$
 \lang\boldsymbol{c}'',\boldsymbol{n}\rang=b_{22}.
 $$
 
-第一式用了 $|\boldsymbol{c}'|^{2}=g_{22}$ 为常数, 第三式用了 $\boldsymbol{r}_{22}=\boldsymbol{c}''$ 与**定义 2.5.2 (第二基本形式)**. 前两式说明 $\boldsymbol{c}''$ 与 $\boldsymbol{c}'$ 和 $\boldsymbol{\xi}$ 都正交, 而 $\{\boldsymbol{c}',\boldsymbol{\xi}\}$ 张成的平面的法向与 $\boldsymbol{n}$ 平行 (因 $g_{12}=0$, $\boldsymbol{n}$ 垂直于 $\boldsymbol{\xi}$ 与 $\boldsymbol{c}'$), 故 $\boldsymbol{c}''$ 平行于 $\boldsymbol{n}$, 结合第三式得 $|\boldsymbol{c}''|=|b_{22}|$ 为常数.
+第一式用了 $\left|\boldsymbol{c}'\right|^{2}=g_{22}$ 为常数, 第三式用了 $\boldsymbol{r}_{22}=\boldsymbol{c}''$ 与**定义 2.5.2 (第二基本形式)**. 前两式说明 $\boldsymbol{c}''$ 与 $\boldsymbol{c}'$ 和 $\boldsymbol{\xi}$ 都正交, 而 $\{\boldsymbol{c}',\boldsymbol{\xi}\}$ 张成的平面的法向与 $\boldsymbol{n}$ 平行 (因 $g_{12}=0$, $\boldsymbol{n}$ 垂直于 $\boldsymbol{\xi}$ 与 $\boldsymbol{c}'$), 故 $\boldsymbol{c}''$ 平行于 $\boldsymbol{n}$, 结合第三式得 $\left|\boldsymbol{c}''\right|=\left|b_{22}\right|$ 为常数.
 
-最后看准线是圆. 由 (H) 中 $g_{12}=0$ 知曲线 $\boldsymbol{c}$ 落在与 $\boldsymbol{\xi}$ 垂直的平面内, 故其挠率 $\tau_{c}=0$; 又 $|\boldsymbol{c}'|^{2}=\Lambda$ 与 $|\boldsymbol{c}''|^{2}=b_{22}^{2}$ 都是常数, 故 $\boldsymbol{c}$ 的曲率
+最后看准线是圆. 由 (H) 中 $g_{12}=0$ 知曲线 $\boldsymbol{c}$ 落在与 $\boldsymbol{\xi}$ 垂直的平面内, 故其挠率 $\tau_{c}=0$; 又 $\left|\boldsymbol{c}'\right|^{2}=\Lambda$ 与 $\left|\boldsymbol{c}''\right|^{2}=b_{22}^{2}$ 都是常数, 故 $\boldsymbol{c}$ 的曲率
 
 $$
-\kappa_{c}=\frac{|\boldsymbol{c}''|}{|\boldsymbol{c}'|^{2}}=\frac{|b_{22}|}{\Lambda}
+\kappa_{c}=\frac{\left|\boldsymbol{c}''\right|}{\left|\boldsymbol{c}'\right|^{2}}=\frac{\left|b_{22}\right|}{\Lambda}
 $$
 
-为常数. 曲率为常数且挠率为零的曲线是圆, 其半径 $\frac{\Lambda}{|b_{22}|}$; 于是 $S$ 是以 $\boldsymbol{\xi}$ 为轴, 以该圆为准线的圆柱面.
+为常数. 曲率为常数且挠率为零的曲线是圆, 其半径 $\frac{\Lambda}{\left|b_{22}\right|}$; 于是 $S$ 是以 $\boldsymbol{\xi}$ 为轴, 以该圆为准线的圆柱面.
 
 $\blacksquare$
 
@@ -403,7 +403,7 @@ $$
 \Gamma^{2}{}_{21}=\Gamma^{2}{}_{12}=\frac{1}{2}g^{22}(\partial_{1}g_{22})=\frac{1}{2\cos^{2}u}\cdot(-2\cos{}u\sin{}u)=-\tan{}u.
 $$
 
-再看 Codazzi 方程的 $(2,2,1$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=2$, $\beta=2$, $\gamma=1$, 并用 $b_{12}=0$:
+再看 Codazzi 方程的 $\left(2,2,1\right$ 分量). 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=2$, $\beta=2$, $\gamma=1$, 并用 $b_{12}=0$:
 
 $$
 \partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0
@@ -435,7 +435,7 @@ $$
 g_{11}=1+p^{2},\quad{}g_{12}=pq,\quad{}g_{22}=1+q^{2},\quad\det(g_{\alpha\beta})=1+p^{2}+q^{2}=W^{2}.\tag{A}
 $$
 
-单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}|}=\frac{(-p,-q,1)}{W}$. 由 $\boldsymbol{r}_{11}=(0,0,r)$, $\boldsymbol{r}_{12}=(0,0,s)$, $\boldsymbol{r}_{22}=(0,0,t)$ 与**定义 2.5.2 (第二基本形式)**,
+单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|}=\frac{(-p,-q,1)}{W}$. 由 $\boldsymbol{r}_{11}=(0,0,r)$, $\boldsymbol{r}_{12}=(0,0,s)$, $\boldsymbol{r}_{22}=(0,0,t)$ 与**定义 2.5.2 (第二基本形式)**,
 
 $$
 b_{11}=\frac{r}{W},\quad{}b_{12}=\frac{s}{W},\quad{}b_{22}=\frac{t}{W}.\tag{B}
@@ -478,7 +478,7 @@ $$
 又由 (C) 与 $W^{2}=1+p^{2}+q^{2}$,
 
 $$
-W^{2}=1+\frac{F_{x}^{2}+F_{y}^{2}}{F_{z}^{2}}=\frac{F_{x}^{2}+F_{y}^{2}+F_{z}^{2}}{F_{z}^{2}},\quad\text{即}\quad{}W^{4}=\frac{|\nabla{}F|^{4}}{F_{z}^{4}}.\tag{F}
+W^{2}=1+\frac{F_{x}^{2}+F_{y}^{2}}{F_{z}^{2}}=\frac{F_{x}^{2}+F_{y}^{2}+F_{z}^{2}}{F_{z}^{2}},\quad\text{即}\quad{}W^{4}=\frac{\left|\nabla{}F\right|^{4}}{F_{z}^{4}}.\tag{F}
 $$
 
 把 (D)(F) 代入 (E). 记
@@ -491,7 +491,7 @@ $$
 则逐项展开并合并同类项得 $rt-s^{2}=\frac{\Omega}{F_{z}^{4}}$, 故
 
 $$
-K=\frac{\Omega}{F_{z}^{4}}\cdot\frac{F_{z}^{4}}{|\nabla{}F|^{4}}=\frac{\Omega}{|\nabla{}F|^{4}}.
+K=\frac{\Omega}{F_{z}^{4}}\cdot\frac{F_{z}^{4}}{\left|\nabla{}F\right|^{4}}=\frac{\Omega}{\left|\nabla{}F\right|^{4}}.
 $$
 
 即
@@ -616,9 +616,9 @@ $$
 K=\frac{\det(b_{\alpha\beta})}{\det(g_{\alpha\beta})}=\frac{\lambda^{2}EG}{EG}=\lambda^{2}.\tag{D}
 $$
 
-而 $K$ 只依赖 $(g_{\alpha\beta})=\mathrm{diag}(E,G)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $rightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
+而 $K$ 只依赖 $(g_{\alpha\beta})=\mathrm{diag}(E,G)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
 
-最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $rightarrow$
+最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $\Leftrightarrow$
 
 $$
 \lambda\equiv\text{常数},\quad\text{且度量}\;E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}\;\text{的~Gauss~曲率}\;K\equiv\lambda^{2}.\tag{E}
@@ -649,7 +649,7 @@ $$
 最后看写出一族解. 取 $z=u+\mathrm{i}v$ 与任一解析函数 $w=w(z)$, 令
 
 $$
-f=\frac{4|w'(z)|^{2}}{\lambda^{2}(1+|w(z)|^{2})^{2}},\tag{H}
+f=\frac{4\left|w'(z)\right|^{2}}{\lambda^{2}(1+\left|w(z)\right|^{2})^{2}},\tag{H}
 $$
 
 则 (G) 成立 (这可由直接求导验证: 对 $w=z$ 的情形, $\Psi=\ln\frac{2}{\lambda(1+u^{2}+v^{2})}$, $\Delta\ln(1+u^{2}+v^{2})=\frac{4}{(1+u^{2}+v^{2})^{2}}$, 故 $\Delta\Psi=-\frac{4}{(1+u^{2}+v^{2})^{2}}=-\lambda^{2}e^{2\Psi}$). 取 $w=z$ 得最常用的一支:
@@ -658,6 +658,6 @@ $$
 E=G=f(u,v)=\frac{4}{\lambda^{2}(1+u^{2}+v^{2})^{2}},\quad\lambda\equiv\text{常数},\tag{I}
 $$
 
-它正是半径 $\frac{1}{|\lambda|}$ 的球面在球极投影参数下的第一基本形式, 而 $\psi=\lambda\varphi$ 给出 $K=\lambda^{2}$, 与球面的 $K$ 相符.
+它正是半径 $\frac{1}{\left|\lambda\right|}$ 的球面在球极投影参数下的第一基本形式, 而 $\psi=\lambda\varphi$ 给出 $K=\lambda^{2}$, 与球面的 $K$ 相符.
 
 $\blacksquare$

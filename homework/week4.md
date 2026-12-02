@@ -6,7 +6,7 @@
 
 > **定义 2.1.2 (单位法向与定向)**
 > 
-> 由正则性 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 曲面上每点有确定的单位法向 $\boldsymbol{n}:=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}|}$. $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 构成 $E^{3}$ 的一组正定向标架, 定向由参数化本身给出; 参数反向则 $\boldsymbol{n}$ 同时反向.
+> 由正则性 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 曲面上每点有确定的单位法向 $\boldsymbol{n}:=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|}$. $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 构成 $E^{3}$ 的一组正定向标架, 定向由参数化本身给出; 参数反向则 $\boldsymbol{n}$ 同时反向.
 
 > **定义 2.1.3 (切平面)**
 > 
@@ -251,7 +251,7 @@ $\blacksquare$
 
 ### 解答 1.14
 
-两小题都先按**定义 2.1.2 (单位法向与定向)** 取单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|}$, 再按**定义 2.5.2 (第二基本形式)** 算 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$.
+两小题都先按**定义 2.1.2 (单位法向与定向)** 取单位法向 $\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|}$, 再按**定义 2.5.2 (第二基本形式)** 算 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$.
 
 (1) $\boldsymbol{r}(u,v)=(u\cos{}v,u\sin{}v,bv)$. 由 解答 1.8 (1),
 
@@ -261,7 +261,7 @@ $$
 
 $$
 \boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(b\sin{}v,-b\cos{}v,u),\quad
-|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=\sqrt{b^{2}+u^{2}},
+\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|=\sqrt{b^{2}+u^{2}},
 $$
 
 故
@@ -301,7 +301,7 @@ $$
 \boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(2b(u+v),2a(u-v),-2ab).
 $$
 
-记 $\Delta:=\sqrt{b^{2}(u+v)^{2}+a^{2}(u-v)^{2}+a^{2}b^{2}}$, 则 $|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=2\Delta$, 故
+记 $\Delta:=\sqrt{b^{2}(u+v)^{2}+a^{2}(u-v)^{2}+a^{2}b^{2}}$, 则 $\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|=2\Delta$, 故
 
 $$
 \boldsymbol{n}=\frac{(b(u+v),a(u-v),-ab)}{\Delta}.
@@ -337,7 +337,7 @@ $$
 $$
 
 $$
-|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}|=\sqrt{1+f_{x}^{2}+f_{y}^{2}},
+\left|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}\right|=\sqrt{1+f_{x}^{2}+f_{y}^{2}},
 $$
 
 故由**定义 2.1.2 (单位法向与定向)**,
@@ -372,7 +372,7 @@ $\blacksquare$
 
 $$
 T_{\boldsymbol{r}}S=\{\boldsymbol{w}:\lang\boldsymbol{w},\boldsymbol{r}\rang=0\},\quad
-\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|}=\sigma\boldsymbol{r},\quad\sigma=\pm1,
+\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|}=\sigma\boldsymbol{r},\quad\sigma=\pm1,
 $$
 
 其中 $\sigma$ 由 $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$ 与 $\boldsymbol{r}$ 同向或反向决定 (**定义 2.1.2 (单位法向与定向)**). 第二基本形式与第一基本形式的关系. 由 $\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}\rang\equiv0$ 对 $u^{\beta}$ 求导,
@@ -412,7 +412,7 @@ $$
 \boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\varphi}=-\sin\varphi(\sin\varphi\cos\theta,\sin\varphi\sin\theta,\cos\varphi)=-\sin\varphi\,\boldsymbol{r}.
 $$
 
-$\varphi\in(0,\pi)$ 时 $\sin\varphi>0$, $|\boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\varphi}|=\sin\varphi$, 由**定义 2.1.2 (单位法向与定向)**, $\boldsymbol{n}=-\boldsymbol{r}$ (内法向, $\sigma=-1$). 由**定义 2.3.1 (第一基本形式)**,
+$\varphi\in(0,\pi)$ 时 $\sin\varphi>0$, $\left|\boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\varphi}\right|=\sin\varphi$, 由**定义 2.1.2 (单位法向与定向)**, $\boldsymbol{n}=-\boldsymbol{r}$ (内法向, $\sigma=-1$). 由**定义 2.3.1 (第一基本形式)**,
 
 $$
 g_{11}=\lang\boldsymbol{r}_{\theta},\boldsymbol{r}_{\theta}\rang=\sin^{2}\varphi,\quad
@@ -439,7 +439,7 @@ $$
 
 $$
 \boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(\frac{x}{f},\frac{y}{f},1)=\frac{1}{f}(x,y,f)=\frac{1}{f}\,\boldsymbol{r},\quad
-|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}|=\frac{1}{f},
+\left|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}\right|=\frac{1}{f},
 $$
 
 故 $\boldsymbol{n}=\boldsymbol{r}$ (外法向, $\sigma=+1$). 由**定义 2.3.1 (第一基本形式)**,
@@ -465,7 +465,7 @@ $$
 \boldsymbol{r}(u,v)=\frac{(2u,2v,u^{2}+v^{2}-1)}{1+u^{2}+v^{2}},\quad(u,v)\in\mathbb{R}^{2}.
 $$
 
-记 $\rho^{2}:=u^{2}+v^{2}$, $D:=1+\rho^{2}$, 则 $\boldsymbol{r}=\frac{1}{D}(2u,2v,\rho^{2}-1)$, 且由 $(2u)^{2}+(2v)^{2}+(\rho^{2}-1)^{2}=(1+\rho^{2})^{2}$ 知 $|\boldsymbol{r}|=1$. 坐标切向量
+记 $\rho^{2}:=u^{2}+v^{2}$, $D:=1+\rho^{2}$, 则 $\boldsymbol{r}=\frac{1}{D}(2u,2v,\rho^{2}-1)$, 且由 $(2u)^{2}+(2v)^{2}+(\rho^{2}-1)^{2}=(1+\rho^{2})^{2}$ 知 $\left|\boldsymbol{r}\right|=1$. 坐标切向量
 
 $$
 \boldsymbol{r}_{u}=\frac{2}{D^{2}}(1+v^{2}-u^{2},-2uv,2u),\quad
@@ -474,7 +474,7 @@ $$
 
 $$
 \boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=\frac{4}{D^{3}}(-2u,-2v,1-\rho^{2})=\frac{4}{D^{3}}(-D)\boldsymbol{r}=-\frac{4}{D^{2}}\,\boldsymbol{r},\quad
-|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=\frac{4}{D^{2}},
+\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|=\frac{4}{D^{2}},
 $$
 
 故 $\boldsymbol{n}=-\boldsymbol{r}$ (内法向, $\sigma=-1$). 由**定义 2.3.1 (第一基本形式)**,

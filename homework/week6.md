@@ -406,11 +406,11 @@ $$
 其中第二式的两个 $\Gamma^{\sigma}{}_{\beta\alpha}b^{\xi}{}_{\sigma}$ 与 $\Gamma^{\sigma}{}_{\alpha\beta}b^{\xi}{}_{\sigma}$ 相消, 而 $b^{\sigma}{}_{\alpha}=b_{\alpha\tau}g^{\tau\sigma}$ 与 $b^{\sigma}{}_{\beta}=b_{\beta\tau}g^{\tau\sigma}$. 由于哑指标改名不改变求和, 上两式的右端分别就是 (I) 与 (II) 的左端, 故
 
 $$
-(\mathrm{I})\text{对一切}\alpha,\beta,\gamma\text{成立}rightarrow\nabla_{\gamma}b_{\alpha\beta}\text{关于}\gamma,\beta\text{对称},
+(\mathrm{I})\text{对一切}\alpha,\beta,\gamma\text{成立}\Leftrightarrow\nabla_{\gamma}b_{\alpha\beta}\text{关于}\gamma,\beta\text{对称},
 $$
 
 $$
-(\mathrm{II})\text{对一切}\alpha,\beta,\xi\text{成立}rightarrow\nabla_{\beta}b^{\xi}{}_{\alpha}\text{关于}\alpha,\beta\text{对称}.
+(\mathrm{II})\text{对一切}\alpha,\beta,\xi\text{成立}\Leftrightarrow\nabla_{\beta}b^{\xi}{}_{\alpha}\text{关于}\alpha,\beta\text{对称}.
 $$
 
 再证 $\nabla{}b$ 本来就关于 $b$ 的两个下标对称. 由 $b_{\alpha\beta}=b_{\beta\alpha}$ 与 $\Gamma^{\sigma}{}_{\beta\gamma}=\Gamma^{\sigma}{}_{\gamma\beta}$, 在 $\nabla_{\gamma}b_{\alpha\beta}$ 的定义中交换 $\alpha,\beta$ 得

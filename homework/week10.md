@@ -6,7 +6,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=|\boldsymbol{r}_2|^2>0$.
+> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\left|\boldsymbol{r}_2\right|^2>0$.
 
 > **定义 6.2.1 (测地线)**
 > 
@@ -50,7 +50,7 @@ $$
 
 ### 解答 1.16
 
-记 $\varphi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=|\boldsymbol{r}_2|^2>0$, 故 $\varphi$ 光滑且处处为正.
+记 $\varphi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=\left|\boldsymbol{r}_2\right|^2>0$, 故 $\varphi$ 光滑且处处为正.
 
 题设的 $\mathrm{I}$ 是正交网 ($g_{12}=0$), 由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)**
 
@@ -81,10 +81,10 @@ $$
 记 $\varepsilon(t,v):=K(t,v)\varphi(t,v)-K(0,v)$. 因 $K$ 与 $\varphi$ 都光滑, $t\to0$ 时 $\varepsilon(t,v)\to0$, 且
 
 $$
-|\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t|\le\frac{u^2}{2}\sup_{0\le{}t\le|u|}|\varepsilon(t,v)|=o(u^2),
+\left|\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t\right|\le\frac{u^2}{2}\sup_{0\le{}t\le\left|u\right|}\left|\varepsilon(t,v)\right|=o(u^2),
 $$
 
-末一步因为 $u\to0$ 时右端的上确界趋于 $|\varepsilon(0,v)|=0$. 故
+末一步因为 $u\to0$ 时右端的上确界趋于 $\left|\varepsilon(0,v)\right|=0$. 故
 
 $$
 \int_0^u(u-t)K(t,v)\varphi(t,v)\mathrm{d}t=\int_0^u(u-t)K(0,v)\mathrm{d}t+\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t=\frac{u^2}{2}K(0,v)+o(u^2),
@@ -122,13 +122,13 @@ $$
 \gamma_1(s_1)=\gamma_2(s_2)=Q,\quad{}s_1,s_2>0.
 $$
 
-把 $\gamma_1|{}_{[0,s_1]}.$ 与 $\gamma_2|{}_{[0,s_2]}.$ 首尾相接成一条闭曲线 $C$: 从 $P$ 沿 $\gamma_1$ 到 $Q$, 再沿 $\gamma_2$ 反向回到 $P$. 设 $C$ 以弧长 $t\in[0,L]$ 参数化, 则 $L=s_1+s_2$ 且 $C(0)=C(L)=P$.
+把 $\gamma_1\left|{}_{[0,s_1]}\right.$ 与 $\gamma_2\left|{}_{[0,s_2]}\right.$ 首尾相接成一条闭曲线 $C$: 从 $P$ 沿 $\gamma_1$ 到 $Q$, 再沿 $\gamma_2$ 反向回到 $P$. 设 $C$ 以弧长 $t\in[0,L]$ 参数化, 则 $L=s_1+s_2$ 且 $C(0)=C(L)=P$.
 
-先从 $C$ 上取出一段简单闭子曲线. 在所有满足 $C(t')=C(t)$ 的 $(t',t)$ 中 ($0\le{}t'<{}t\le{}L$), 取使 $t-t'$ 最小的一对. 这样的对存在: 该集合是 $[0,L]^2$ 中的有界闭集 (由 $C$ 连续), 且含 $(0,L)$. 于是 $C|{}_{[t',t]}.$ 是简单闭曲线: 若其内部还有 $t_1<{}t_2$ 使 $C(t_1)=C(t_2)$, 则 $t_2-t_1<{}t-t'$, 与最小性矛盾.
+先从 $C$ 上取出一段简单闭子曲线. 在所有满足 $C(t')=C(t)$ 的 $(t',t)$ 中 ($0\le{}t'<{}t\le{}L$), 取使 $t-t'$ 最小的一对. 这样的对存在: 该集合是 $[0,L]^2$ 中的有界闭集 (由 $C$ 连续), 且含 $(0,L)$. 于是 $C\left|{}_{[t',t]}\right.$ 是简单闭曲线: 若其内部还有 $t_1<{}t_2$ 使 $C(t_1)=C(t_2)$, 则 $t_2-t_1<{}t-t'$, 与最小性矛盾.
 
-这段 $C|{}_{[t',t]}.$ 至多由两段测地线弧拼成: $C$ 只在 $Q$ 处由一条 $\gamma_i$ 换到另一条, 而一段连续子弧跨过至多一个这样的接点, 故它要么落在某一条 $\gamma_i$ 上, 要么由 $\gamma_1$ 的一段与 $\gamma_2$ 的一段拼成. 把它的各段记为 $\Gamma_1,\dots,\Gamma_n$ $(n\le2)$, 相邻两段在公共端点处的内角记为 $\beta_1,\dots,\beta_n\in(0,2\pi)$; 若某接点处两段相切 ($\beta_i=\pi$), 就把该点并掉, 不计作顶点, $n$ 随之减少.
+这段 $C\left|{}_{[t',t]}\right.$ 至多由两段测地线弧拼成: $C$ 只在 $Q$ 处由一条 $\gamma_i$ 换到另一条, 而一段连续子弧跨过至多一个这样的接点, 故它要么落在某一条 $\gamma_i$ 上, 要么由 $\gamma_1$ 的一段与 $\gamma_2$ 的一段拼成. 把它的各段记为 $\Gamma_1,\dots,\Gamma_n$ $(n\le2)$, 相邻两段在公共端点处的内角记为 $\beta_1,\dots,\beta_n\in(0,2\pi)$; 若某接点处两段相切 ($\beta_i=\pi$), 就把该点并掉, 不计作顶点, $n$ 随之减少.
 
-由 $D$ 单连通, 简单闭曲线 $C|{}_{[t',t]}.$ 在 $D$ 内围成一个同胚于圆盘的区域 $A$. 每段 $\Gamma_i$ 都落在某条测地线上, 由**定义 6.2.1 (测地线)** 在其上 $k_g\equiv0$, 故
+由 $D$ 单连通, 简单闭曲线 $C\left|{}_{[t',t]}\right.$ 在 $D$ 内围成一个同胚于圆盘的区域 $A$. 每段 $\Gamma_i$ 都落在某条测地线上, 由**定义 6.2.1 (测地线)** 在其上 $k_g\equiv0$, 故
 
 $$
 \int_{\partial{}A}k_g\,\mathrm{d}s=\sum_{i=1}^n\int_{\Gamma_i}k_g\,\mathrm{d}s=0.
@@ -205,7 +205,7 @@ $$
 $$
 
 $$
-\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0),\quad|\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}|=1>0,
+\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0),\quad\left|\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}\right|=1>0,
 $$
 
 故 $\boldsymbol{r}_1$ 正则; 它又是一一映射: 由 $\boldsymbol{r}_1(\theta,u)=(x,y,z)$ 可读出 $u=z$ 与 $(\cos\theta,\sin\theta)=(x,y)$, 后者在 $0<\theta<2\pi$ 内唯一确定 $\theta$, 其逆 $\theta$ 就是 $(x,y)$ 的辐角 (取 $(0,2\pi)$ 内那个, 因 $\Sigma_1$ 上 $x\ne1$, 该取值连续). 由**定义 2.1.1 (参数曲面)**, $\Sigma_1$ 是曲面片. 同法
@@ -215,12 +215,12 @@ $$
 $$
 
 $$
-\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}=(\cos\varphi,\sin\varphi,0),\quad|\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}|=1>0,
+\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}=(\cos\varphi,\sin\varphi,0),\quad\left|\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}\right|=1>0,
 $$
 
 $\boldsymbol{r}_2$ 正则且一一, $\Sigma_2$ 也是曲面片.
 
-(2) 两片覆盖 $S$. 柱面上每点满足 $|x|\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
+(2) 两片覆盖 $S$. 柱面上每点满足 $\left|x\right|\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
 
 (3) 拼接光滑. 在 $\Sigma_1\cap\Sigma_2=\{(x,y,z)\in{}S\mid{}x^2<1\}$ 上, 由**例 10.2.2 (圆柱面)**
 
@@ -296,9 +296,9 @@ $$
 
 都满足 $x^2+y^2-z^2=0$, 即都在 $S$ 中; 当 $(x,y)$ 足够小时它们都在 $O$ 附近, 且 $(x,y)$ 相同而 $z$ 不同, 与"图在每个 $(x,y)$ 上只给一个 $z$"矛盾.
 
-若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $|z|$ 足够小, 则两点 $(0,|z|,z)$, $(0,-|z|,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $\left|z\right|$ 足够小, 则两点 $(0,\left|z\right|,z)$, $(0,-\left|z\right|,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
 
-若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $|z|$ 足够小的 $z\ne0$, 两点 $(|z|,0,z)$, $(-|z|,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $\left|z\right|$ 足够小的 $z\ne0$, 两点 $(\left|z\right|,0,z)$, $(-\left|z\right|,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
 
 故 $S$ 在 $O$ 处不正则, 双叶锥面不是正则曲面.
 

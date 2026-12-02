@@ -26,7 +26,7 @@
 
 > **推导 7.1.2 (切映射及其系数矩阵)**
 > 
-> 设 $\sigma:S\to\widetilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\widetilde{\boldsymbol{r}}(\widetilde{u},\widetilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=.\frac{\mathrm{d}}{\mathrm{d}t}\sigma(\boldsymbol{r}(u(t),v(t)))|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\widetilde{\boldsymbol{r}}_{\widetilde{u}},\widetilde{\boldsymbol{r}}_{\widetilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\widetilde{u}_u&\widetilde{v}_u\\\widetilde{u}_v&\widetilde{v}_v\end{bmatrix}$.
+> 设 $\sigma:S\to\widetilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\widetilde{\boldsymbol{r}}(\widetilde{u},\widetilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=\left.\frac{\mathrm{d}}{\mathrm{d}t}\sigma(\boldsymbol{r}(u(t),v(t)))\right|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\widetilde{\boldsymbol{r}}_{\widetilde{u}},\widetilde{\boldsymbol{r}}_{\widetilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\widetilde{u}_u&\widetilde{v}_u\\\widetilde{u}_v&\widetilde{v}_v\end{bmatrix}$.
 
 > **定义 7.1.4 (拉回)**
 > 
@@ -58,7 +58,7 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $|\boldsymbol{V}|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **定义 9.1.1 (测地线)**
 > 
@@ -70,7 +70,7 @@
 
 > **例 9.2.1 (单位球面上的测地线恰为大圆)**
 > 
-> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:|\boldsymbol{x}|=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
+> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:\left|\boldsymbol{x}\right|=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
 
 ## 1 (链式法则)
 
@@ -382,16 +382,16 @@ $$
 \frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,\mathrm{d}\theta,
 $$
 
-被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}|\sin\theta\cos\theta|\mathrm{d}\theta=\frac{1}{2}\int_0^{2\pi}|\sin2\theta|\mathrm{d}\theta=2$, 故
+被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\left|\sin\theta\cos\theta\right|\mathrm{d}\theta=\frac{1}{2}\int_0^{2\pi}\left|\sin2\theta\right|\mathrm{d}\theta=2$, 故
 
 $$
-\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=|a-b|\int_0^{2\pi}|\sin\theta\cos\theta|\mathrm{d}\theta=2|a-b|.\tag{J}
+\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\left|a-b\right|\int_0^{2\pi}\left|\sin\theta\cos\theta\right|\mathrm{d}\theta=2\left|a-b\right|.\tag{J}
 $$
 
 对 $\widetilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限,
 
 $$
-|a-b|=|\widetilde{a}-\widetilde{b}|.\tag{K}
+\left|a-b\right|=\left|\widetilde{a}-\widetilde{b}\right|.\tag{K}
 $$
 
 然后由 (F) 与 (K), $a,b$ 与 $\widetilde{a},\widetilde{b}$ 的和也相同:
@@ -422,7 +422,7 @@ $$
 \lang\boldsymbol{v}(s),\boldsymbol{t}(s)\rang\equiv{}c
 $$
 
-是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $|\boldsymbol{v}(s)|\equiv{}r$ 是常数.
+是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\left|\boldsymbol{v}(s)\right|\equiv{}r$ 是常数.
 
 然后看取定一组沿赤道平行的正交基: 以单位球面的赤道 $z=0$ 为例,
 
@@ -450,7 +450,7 @@ $\blacksquare$
 
 ### 解答 2.9
 
-先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $|\boldsymbol{r}_1|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
+先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $\left|\boldsymbol{r}_1\right|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
 
 $$
 v^{1}=\frac{1}{\sqrt{E}},\quad{}v^{2}=0
@@ -471,7 +471,7 @@ $$
 \beta=2:\quad(u^{\alpha})'\frac{1}{\sqrt{E}}\Gamma^{2}{}_{1\alpha}.
 $$
 
-由**定义 8.5.1 (平行)** 与 $\boldsymbol{r}_1,\boldsymbol{r}_2$ 线性无关, $\boldsymbol{v}$ 沿 $C$ 平行 $rightarrow$ 上面两个式子同时为零, 即
+由**定义 8.5.1 (平行)** 与 $\boldsymbol{r}_1,\boldsymbol{r}_2$ 线性无关, $\boldsymbol{v}$ 沿 $C$ 平行 $\Leftrightarrow$ 上面两个式子同时为零, 即
 
 $$
 (\frac{1}{\sqrt{E}})'+\frac{1}{\sqrt{E}}(u^{\alpha})'\Gamma^{1}{}_{1\alpha}=0,\tag{B}
@@ -513,13 +513,13 @@ $$
 
 故 (B) 与 (F) 等价.
 
-最后由上面的论证, (B) 成立 $rightarrow$ (F) 成立; 于是
+最后由上面的论证, (B) 成立 $\Leftrightarrow$ (F) 成立; 于是
 
 若 (C) 成立, 则 (F) 成立, 从而 (B) 成立, 两个式子同时成立;
 
 若 (B) 与 (C) 同时成立, 则 (C) 成立.
 
-故 (B) 与 (C) 同时成立 $rightarrow$ (C) 成立, 即 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿 $C$ 平行当且仅当沿着 $C$ 有
+故 (B) 与 (C) 同时成立 $\Leftrightarrow$ (C) 成立, 即 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿 $C$ 平行当且仅当沿着 $C$ 有
 
 $$
 \Gamma^{2}{}_{1\alpha}\frac{\mathrm{d}u^{\alpha}}{\mathrm{d}t}=0.
@@ -569,7 +569,7 @@ $$
 
 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1+4u^{2}$, $g_{12}=-4uv$, $g_{22}=1+4v^{2}$, $\det(g_{\alpha\beta})=(1+4u^{2})(1+4v^{2})-16u^{2}v^{2}=1+4u^{2}+4v^{2}$.
 
-$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $|\boldsymbol{r}_u\wedge\boldsymbol{r}_v|=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)**
+$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $\left|\boldsymbol{r}_u\wedge\boldsymbol{r}_v\right|=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)**
 
 $$
 b_{11}=\frac{2}{W},\quad{}b_{12}=0,\quad{}b_{22}=-\frac{2}{W},
@@ -613,7 +613,7 @@ $$
 
 故由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=1+u^{2}$.
 
-接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $|\boldsymbol{r}_u\wedge\boldsymbol{r}_v|=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)**
+接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $\left|\boldsymbol{r}_u\wedge\boldsymbol{r}_v\right|=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)**
 
 $$
 b_{11}=0,\quad{}b_{12}=\lang\boldsymbol{r}_{uv},\boldsymbol{n}\rang=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W},\quad{}b_{22}=\lang\boldsymbol{r}_{vv},\boldsymbol{n}\rang=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0.
@@ -661,4 +661,4 @@ $$
 
 $\blacksquare$
 
-> 这说明, $\text{等距}arrow{}K\;\text{相同}$.
+> 这说明, $\text{等距}\Rightarrow{}K\;\text{相同}$.

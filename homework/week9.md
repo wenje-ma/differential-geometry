@@ -66,7 +66,7 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $|\boldsymbol{V}|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **例 10.2.2 (圆柱面)**
 > 
@@ -106,7 +106,7 @@ $$
 \mathrm{I}=a^2\mathrm{d}u^2+a^2\cos^2u\,\mathrm{d}v^2,
 $$
 
-取 $|u|<\pi/2$ 使 $\cos{}u>0$, 参数正则.
+取 $\left|u\right|<\pi/2$ 使 $\cos{}u>0$, 参数正则.
 
 $g_{12}=0$ 即参数网正交, 故由**推导 6.3.1 (正交参数网下的测地曲率)**
 
@@ -128,7 +128,7 @@ $$
 \frac{\partial_2g_{11}}{2g_{11}\sqrt{g_{22}}}=0,\quad\frac{\partial_1g_{22}}{2g_{22}\sqrt{g_{11}}}=\frac{-2a^2\sin{}u\cos{}u}{2a^2\cos^2u\cdot{}a}=-\frac{\sin{}u}{a\cos{}u}.
 $$
 
-又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得
+又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得
 
 $$
 \cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=a\dot{u},\quad\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=a\cos{}u\,\dot{v}.
@@ -142,7 +142,7 @@ $$
 
 $\blacksquare$
 
-(2) 纬圆 $u\equiv{}u_0$ $(|u_0|<\pi/2)$ 的切向量沿 $v$ 线, 故 $\theta\equiv\pi/2$, $\dot\theta=0$; 又 $s$ 是纬圆的弧长参数, 由 $|\dot{\boldsymbol{c}}|=|\dot{v}|\sqrt{g_{22}}=1$ 得 $\dot{v}=1/(a\cos{}u_0)$. 代入上面 $k_g$ 的表达式
+(2) 纬圆 $u\equiv{}u_0$ $(\left|u_0\right|<\pi/2)$ 的切向量沿 $v$ 线, 故 $\theta\equiv\pi/2$, $\dot\theta=0$; 又 $s$ 是纬圆的弧长参数, 由 $\left|\dot{\boldsymbol{c}}\right|=\left|\dot{v}\right|\sqrt{g_{22}}=1$ 得 $\dot{v}=1/(a\cos{}u_0)$. 代入上面 $k_g$ 的表达式
 
 $$
 k_g=-\sin{}u_0\cdot\frac{1}{a\cos{}u_0}=-\frac{\tan{}u_0}{a}.
@@ -250,7 +250,7 @@ $$
 \boldsymbol{w}=\cos\theta\,\boldsymbol{v}+\sin\theta\,\boldsymbol{e}_2,
 $$
 
-即 $\cos\theta=\lang\boldsymbol{v},\boldsymbol{w}\rang$, $\sin\theta=\lang\boldsymbol{w},\boldsymbol{e}_2\rang$; 这只用到 $|\boldsymbol{w}|=1$, $\lang\boldsymbol{w},\boldsymbol{n}\rang=0$ 与上面的正交基.
+即 $\cos\theta=\lang\boldsymbol{v},\boldsymbol{w}\rang$, $\sin\theta=\lang\boldsymbol{w},\boldsymbol{e}_2\rang$; 这只用到 $\left|\boldsymbol{w}\right|=1$, $\lang\boldsymbol{w},\boldsymbol{n}\rang=0$ 与上面的正交基.
 
 由 $\boldsymbol{n}\times\boldsymbol{v}=\boldsymbol{e}_2$ 与 $\boldsymbol{n}\times\boldsymbol{e}_2=\boldsymbol{n}\times(\boldsymbol{n}\times\boldsymbol{v})=-\boldsymbol{v}$ 得
 
@@ -270,7 +270,7 @@ $$
 \frac{D\boldsymbol{w}}{\mathrm{d}t}=\theta'(-\sin\theta\,\boldsymbol{v}+\cos\theta\,\boldsymbol{e}_2)+\cos\theta\frac{D\boldsymbol{v}}{\mathrm{d}t}+\sin\theta\frac{D\boldsymbol{e}_2}{\mathrm{d}t}.
 $$
 
-又由 $|\boldsymbol{v}|=1$ 与**定义 8.2.1 (协变微分)** 的度量相容性,
+又由 $\left|\boldsymbol{v}\right|=1$ 与**定义 8.2.1 (协变微分)** 的度量相容性,
 
 $$
 0=\frac{\mathrm{d}}{\mathrm{d}t}\lang\boldsymbol{v},\boldsymbol{v}\rang=2\lang\frac{D\boldsymbol{v}}{\mathrm{d}t},\boldsymbol{v}\rang;
@@ -348,7 +348,7 @@ $$
 \theta'=-\frac{2ff'}{2f^2\sqrt{A}}\sin\theta=-\frac{f'}{f\sqrt{A}}\sin\theta.
 $$
 
-又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{r}_u/\sqrt{g_{11}},\boldsymbol{r}_v/\sqrt{g_{22}}\}$ 单位正交得
+又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\{\boldsymbol{r}_u/\sqrt{g_{11}},\boldsymbol{r}_v/\sqrt{g_{22}}\}$ 单位正交得
 
 $$
 \cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{r}_u/\sqrt{g_{11}}\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}.
@@ -382,7 +382,7 @@ $$
 g_{11}=1+(f')^2=:A,\quad{}g_{12}=0,\quad{}g_{22}=u^2.
 $$
 
-$g_{12}=0$ 即参数网正交; 取 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$, $\boldsymbol{e}_2=\boldsymbol{r}_v/\sqrt{g_{22}}$, 记 $\theta$ 为曲线单位切向量 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1$ (即经线) 的夹角. 由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得
+$g_{12}=0$ 即参数网正交; 取 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$, $\boldsymbol{e}_2=\boldsymbol{r}_v/\sqrt{g_{22}}$, 记 $\theta$ 为曲线单位切向量 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1$ (即经线) 的夹角. 由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\left|\dot{\boldsymbol{c}}\right|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得
 
 $$
 \cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A},\quad\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=u\dot{v}.
@@ -408,13 +408,13 @@ $$
 
 为常数.
 
-由 $|\dot{\boldsymbol{c}}|^2=A\dot{u}^2+u^2\dot{v}^2=1$ 与 $u\sin\theta=u^2\dot{v}=h$ 得
+由 $\left|\dot{\boldsymbol{c}}\right|^2=A\dot{u}^2+u^2\dot{v}^2=1$ 与 $u\sin\theta=u^2\dot{v}=h$ 得
 
 $$
 A\dot{u}^2=1-\frac{h^2}{u^2},
 $$
 
-故必须有 $u\ge|h|$, 且 $\dot{u}=\pm\sqrt{(1-h^2/u^2)/A}$.
+故必须有 $u\ge\left|h\right|$, 且 $\dot{u}=\pm\sqrt{(1-h^2/u^2)/A}$.
 
 $h=0$ 时 $\dot{v}=0$, 即 $v\equiv{}v_0$, 曲线是经线, 其弧长参数满足 $A\dot{u}^2=1$, 即 $\dot{u}=\pm1/\sqrt{A}$.
 
