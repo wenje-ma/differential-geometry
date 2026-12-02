@@ -6,7 +6,7 @@
 
 > **定义 2.1.2 (单位法向与定向)**
 > 
-> 由正则性 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 曲面上每点有确定的单位法向 $\boldsymbol{n}:=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|}$. $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 构成 $E^{3}$ 的一组正定向标架, 定向由参数化本身给出; 参数反向则 $\boldsymbol{n}$ 同时反向.
+> 由正则性 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 曲面上每点有确定的单位法向 $\boldsymbol{n}:=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert}$. $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 构成 $E^{3}$ 的一组正定向标架, 定向由参数化本身给出; 参数反向则 $\boldsymbol{n}$ 同时反向.
 
 > **定义 2.3.1 (第一基本形式)**
 > 
@@ -54,11 +54,11 @@
 
 > **定义 5.4.1 (直纹面)**
 > 
-> 设 $\boldsymbol{c},\boldsymbol{l}$ 是区间 $I$ 上的光滑向量值函数, $\left|\boldsymbol{l}(t)\right|\equiv1$, 且 $\boldsymbol{c}'(t)$ 与 $\boldsymbol{l}(t)$ 处处线性无关. 由一族直线生成的曲面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$ 称为直纹面; 对固定的 $t$, 直线 $u\mapsto\boldsymbol{r}(t,u)$ 称为直线 (直母线), $\boldsymbol{c}(t)$ 称为准线.
+> 设 $\boldsymbol{c},\boldsymbol{l}$ 是区间 $I$ 上的光滑向量值函数, $\lvert\boldsymbol{l}(t)\rvert\equiv1$, 且 $\boldsymbol{c}'(t)$ 与 $\boldsymbol{l}(t)$ 处处线性无关. 由一族直线生成的曲面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$ 称为直纹面; 对固定的 $t$, 直线 $u\mapsto\boldsymbol{r}(t,u)$ 称为直线 (直母线), $\boldsymbol{c}(t)$ 称为准线.
 
 > **例 5.4.2 (直纹面的特殊类型)**
 > 
-> (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{\left|\boldsymbol{c}'\right|}$, 直母线沿准线的切线方向, 曲面是切线面.
+> (1) 若 $\boldsymbol{l}\equiv$ 常向量, 直母线互相平行, 曲面是柱面; (2) 若 $\boldsymbol{c}\equiv$ 常向量, 所有直母线过同一固定点, 曲面是锥面; (3) 若 $\boldsymbol{l}=\frac{\boldsymbol{c}'}{\lvert\boldsymbol{c}'\rvert}$, 直母线沿准线的切线方向, 曲面是切线面.
 
 ## 1 (函数图的 $\mathrm{I},\mathrm{II}$ 与平均, Gauss 曲率)
 
@@ -82,7 +82,7 @@ $$
 \mathrm{I}=(1+f_{x}^{2})\mathrm{d}x^{2}+2f_{x}f_{y}\,\mathrm{d}x\,\mathrm{d}y+(1+f_{y}^{2})\mathrm{d}y^{2}.
 $$
 
-又 $\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(-f_{x},-f_{y},1)$, $\left|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}\right|=\sqrt{1+f_{x}^{2}+f_{y}^{2}}=:W$, 由**定义 2.1.2 (单位法向与定向)**
+又 $\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(-f_{x},-f_{y},1)$, $\lvert\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}\rvert=\sqrt{1+f_{x}^{2}+f_{y}^{2}}=:W$, 由**定义 2.1.2 (单位法向与定向)**
 
 $$
 \boldsymbol{n}=\frac{(-f_{x},-f_{y},1)}{W}.
@@ -208,7 +208,7 @@ $$
 z_{xy}=\frac{-F_{xy}F_{z}^{2}+F_{x}F_{yz}F_{z}+F_{y}F_{xz}F_{z}-F_{x}F_{y}F_{zz}}{F_{z}^{3}}.
 $$
 
-记 $W:=\sqrt{1+z_{x}^{2}+z_{y}^{2}}=\frac{\sqrt{F_{x}^{2}+F_{y}^{2}+F_{z}^{2}}}{\left|F_{z}\right|}$, 由 解答 1 与**定义 2.5.2 (第二基本形式)**,
+记 $W:=\sqrt{1+z_{x}^{2}+z_{y}^{2}}=\frac{\sqrt{F_{x}^{2}+F_{y}^{2}+F_{z}^{2}}}{\lvert{}F_{z}\rvert}$, 由 解答 1 与**定义 2.5.2 (第二基本形式)**,
 
 $$
 \mathrm{II}=\frac{z_{xx}\,\mathrm{d}x^{2}+2z_{xy}\,\mathrm{d}x\,\mathrm{d}y+z_{yy}\,\mathrm{d}y^{2}}{W},
@@ -249,7 +249,7 @@ $$
 \boldsymbol{r}_{\lambda,\alpha}=\boldsymbol{r}_{\alpha}+\lambda\boldsymbol{n}_{\alpha}=(1-\lambda{}k_{\alpha})\boldsymbol{r}_{\alpha}.
 $$
 
-$S$ 上无抛物点即由**定义 3.8.2 (椭圆点, 双曲点, 抛物点与平点)**, $K=k_{1}k_{2}\ne0$, 故 $k_{1},k_{2}$ 都非零; 在该点的邻域内 $\left|k_{\alpha}\right|$ 有界, 取 $\lambda$ 充分小使 $1-\lambda{}k_{\alpha}\ne0$ ($\alpha=1,2$). 此时 $\boldsymbol{r}_{\lambda,1},\boldsymbol{r}_{\lambda,2}$ 线性无关, $\dim{}T_{\boldsymbol{r}_{\lambda}}S_{\lambda}=2$, 与 $T_{\boldsymbol{r}}S$ 的二维子空间 $T_{\boldsymbol{r}}S$ 同维且含于其中, 故
+$S$ 上无抛物点即由**定义 3.8.2 (椭圆点, 双曲点, 抛物点与平点)**, $K=k_{1}k_{2}\ne0$, 故 $k_{1},k_{2}$ 都非零; 在该点的邻域内 $\lvert{}k_{\alpha}\rvert$ 有界, 取 $\lambda$ 充分小使 $1-\lambda{}k_{\alpha}\ne0$ ($\alpha=1,2$). 此时 $\boldsymbol{r}_{\lambda,1},\boldsymbol{r}_{\lambda,2}$ 线性无关, $\dim{}T_{\boldsymbol{r}_{\lambda}}S_{\lambda}=2$, 与 $T_{\boldsymbol{r}}S$ 的二维子空间 $T_{\boldsymbol{r}}S$ 同维且含于其中, 故
 
 $$
 T_{\boldsymbol{r}_{\lambda}}S_{\lambda}=T_{\boldsymbol{r}}S,
@@ -269,7 +269,7 @@ $$
 \mathrm{I}_{\lambda}=(1-\lambda{}k_{1})^{2}\mathrm{d}u^{2}+(1-\lambda{}k_{2})^{2}\mathrm{d}v^{2}.
 $$
 
-再算 $\mathrm{II}_{\lambda}$. 由 $\boldsymbol{n}_{1}=-k_{1}\boldsymbol{r}_{1}$ 对 $u$ 求导得 $0=\lang\boldsymbol{n}_{11},\boldsymbol{n}\rang+\lang\boldsymbol{n}_{1},\boldsymbol{n}_{1}\rang$, 即 $\lang\boldsymbol{n}_{11},\boldsymbol{n}\rang=-\left|\boldsymbol{n}_{1}\right|^{2}=-k_{1}^{2}$; 同理 $\lang\boldsymbol{n}_{22},\boldsymbol{n}\rang=-k_{2}^{2}$. 于是由**定义 2.5.2 (第二基本形式)**,
+再算 $\mathrm{II}_{\lambda}$. 由 $\boldsymbol{n}_{1}=-k_{1}\boldsymbol{r}_{1}$ 对 $u$ 求导得 $0=\lang\boldsymbol{n}_{11},\boldsymbol{n}\rang+\lang\boldsymbol{n}_{1},\boldsymbol{n}_{1}\rang$, 即 $\lang\boldsymbol{n}_{11},\boldsymbol{n}\rang=-\lvert\boldsymbol{n}_{1}\rvert^{2}=-k_{1}^{2}$; 同理 $\lang\boldsymbol{n}_{22},\boldsymbol{n}\rang=-k_{2}^{2}$. 于是由**定义 2.5.2 (第二基本形式)**,
 
 $$
 b_{11,\lambda}=\lang\boldsymbol{r}_{\lambda,11},\boldsymbol{n}\rang=\lang\boldsymbol{r}_{11}+\lambda\boldsymbol{n}_{11},\boldsymbol{n}\rang=b_{11}-\lambda{}k_{1}^{2}=k_{1}-\lambda{}k_{1}^{2}=k_{1}(1-\lambda{}k_{1}),
@@ -338,19 +338,19 @@ $$
 由 $\frac{\mathrm{d}}{\mathrm{d}x}\arctan(f')=\frac{f''}{1+(f')^{2}}$, 第一式积分得 $\arctan(f')=cx+\alpha$, 即 $f'=\tan(cx+\alpha)$, 故
 
 $$
-f(x)=-\frac{1}{c}\ln\left|\cos(cx+\alpha)\right|+C_{1},
+f(x)=-\frac{1}{c}\ln\lvert\cos(cx+\alpha)\rvert+C_{1},
 $$
 
 同理 $\frac{\mathrm{d}}{\mathrm{d}y}\arctan(g')=-c$ 给出 $g'=\tan(-cy+\beta)$, 故
 
 $$
-g(y)=\frac{1}{c}\ln\left|\cos(cy-\beta)\right|+C_{2}.
+g(y)=\frac{1}{c}\ln\lvert\cos(cy-\beta)\rvert+C_{2}.
 $$
 
 于是
 
 $$
-z=-\frac{1}{c}\ln\left|\cos(cx+\alpha)\right|+\frac{1}{c}\ln\left|\cos(cy-\beta)\right|+C
+z=-\frac{1}{c}\ln\lvert\cos(cx+\alpha)\rvert+\frac{1}{c}\ln\lvert\cos(cy-\beta)\rvert+C
 =\frac{1}{c}\ln\frac{\cos(cy-\beta)}{\cos(cx+\alpha)}+C,
 $$
 
@@ -376,7 +376,7 @@ $$
 g_{11}=1,\quad{}g_{12}=0,\quad{}g_{22}=u^{2}+b^{2}.
 $$
 
-又 $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(b\sin{}v,-b\cos{}v,u)$, $\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|=\sqrt{b^{2}+u^{2}}$, 故由**定义 2.1.2 (单位法向与定向)**
+又 $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(b\sin{}v,-b\cos{}v,u)$, $\lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert=\sqrt{b^{2}+u^{2}}$, 故由**定义 2.1.2 (单位法向与定向)**
 
 $$
 \boldsymbol{n}=\frac{(b\sin{}v,-b\cos{}v,u)}{\sqrt{b^{2}+u^{2}}}.
@@ -396,7 +396,7 @@ $\blacksquare$
 
 (ii) 直纹极小曲面是平面或正螺面.
 
-设直纹面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$, $\left|\boldsymbol{l}\right|\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$. 记 $a:=\lang\boldsymbol{c}',\boldsymbol{l}\rang$, 取 $f(t):=\int{}a\,\mathrm{d}t$, $\widetilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$,
+设直纹面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$, $\lvert\boldsymbol{l}\rvert\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$. 记 $a:=\lang\boldsymbol{c}',\boldsymbol{l}\rang$, 取 $f(t):=\int{}a\,\mathrm{d}t$, $\widetilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$,
 
 $$
 \lang\widetilde{\boldsymbol{c}}',\boldsymbol{l}\rang=\lang\boldsymbol{c}',\boldsymbol{l}\rang-f'-f\lang\boldsymbol{l}',\boldsymbol{l}\rang=a-a=0.
@@ -404,10 +404,10 @@ $$
 
 又 $\boldsymbol{r}=\widetilde{\boldsymbol{c}}+(f+u)\boldsymbol{l}$, 而 $f+u$ 与 $u$ 取遍同一范围, 直母线族不变, 故可设 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$.
 
-柱面情形 $\boldsymbol{l}'\equiv\boldsymbol0$. 此时 $\boldsymbol{l}$ 为常向量, 由**例 5.4.2 (直纹面的特殊类型)** (1), 曲面是柱面; 且 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$ 给出 $g_{12}=0$, $g_{22}=1$, $g_{11}=\left|\boldsymbol{c}'\right|^{2}$, 而 $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{l}'=\boldsymbol0$ 给出 $b_{22}=0$, $b_{12}=0$. 由**命题 3.6.2 (特征方程与 $H,K$)**,
+柱面情形 $\boldsymbol{l}'\equiv\boldsymbol0$. 此时 $\boldsymbol{l}$ 为常向量, 由**例 5.4.2 (直纹面的特殊类型)** (1), 曲面是柱面; 且 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$ 给出 $g_{12}=0$, $g_{22}=1$, $g_{11}=\lvert\boldsymbol{c}'\rvert^{2}$, 而 $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{l}'=\boldsymbol0$ 给出 $b_{22}=0$, $b_{12}=0$. 由**命题 3.6.2 (特征方程与 $H,K$)**,
 
 $$
-H=\frac{b_{11}g_{22}-2b_{12}g_{12}+b_{22}g_{11}}{2\det(g_{\alpha\beta})}=\frac{b_{11}}{2\left|\boldsymbol{c}'\right|^{2}},
+H=\frac{b_{11}g_{22}-2b_{12}g_{12}+b_{22}g_{11}}{2\det(g_{\alpha\beta})}=\frac{b_{11}}{2\lvert\boldsymbol{c}'\rvert^{2}},
 $$
 
 故 $H\equiv0$ 当且仅当 $b_{11}=\lang\boldsymbol{c}'',\boldsymbol{n}\rang\equiv0$. 因 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$ 而 $\boldsymbol{n}\perp\boldsymbol{c}',\boldsymbol{l}$, $\{\boldsymbol{c}',\boldsymbol{l},\boldsymbol{n}\}$ 是正交基; 把 $\boldsymbol{c}''$ 在此基下展开, $b_{11}\equiv0$ 即 $\boldsymbol{c}''$ 沿 $\boldsymbol{n}$ 的分量为零, 故 $\boldsymbol{c}''\in\operatorname{span}\{\boldsymbol{c}',\boldsymbol{l}\}$. 取平面 $\Pi:=\operatorname{span}\{\boldsymbol{c}'(t_{0}),\boldsymbol{l}\}$: 由 $\boldsymbol{c}'(t_{0})\in\Pi$ 与 $\boldsymbol{c}''\in\operatorname{span}\{\boldsymbol{c}',\boldsymbol{l}\}\subset\Pi$ 可知 $\boldsymbol{c}'(t)\in\Pi$ 对一切 $t$ 成立, 从而
@@ -418,7 +418,7 @@ $$
 
 于是 $\boldsymbol{c}$ 与方向 $\boldsymbol{l}$ 都平行于固定平面 $\Pi$, 全部直母线落在仿射平面 $\boldsymbol{c}(t_{0})+\Pi$ 内, 即 $S$ 是平面的一部分.
 
-非柱面情形 $\boldsymbol{l}'\not\equiv\boldsymbol0$. 取 $\kappa:=\left|\boldsymbol{l}'\right|>0$, $\boldsymbol{p}:=\frac{\boldsymbol{l}'}{\kappa}$, $\boldsymbol{q}:=\boldsymbol{l}\wedge\boldsymbol{p}$; 由 $\left|\boldsymbol{l}\right|=1$ 得 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$, 故 $\lang\boldsymbol{l},\boldsymbol{p}\rang=0$, $\{\boldsymbol{l},\boldsymbol{p},\boldsymbol{q}\}$ 是右手单位正交标架. 记 $\tau:=\lang\boldsymbol{p}',\boldsymbol{q}\rang$, 把 $\boldsymbol{p}',\boldsymbol{q}'$ 在上述标架下展开并用 $\lang\boldsymbol{p}',\boldsymbol{p}\rang=\lang\boldsymbol{q}',\boldsymbol{q}\rang=0$ 得
+非柱面情形 $\boldsymbol{l}'\not\equiv\boldsymbol0$. 取 $\kappa:=\lvert\boldsymbol{l}'\rvert>0$, $\boldsymbol{p}:=\frac{\boldsymbol{l}'}{\kappa}$, $\boldsymbol{q}:=\boldsymbol{l}\wedge\boldsymbol{p}$; 由 $\lvert\boldsymbol{l}\rvert=1$ 得 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$, 故 $\lang\boldsymbol{l},\boldsymbol{p}\rang=0$, $\{\boldsymbol{l},\boldsymbol{p},\boldsymbol{q}\}$ 是右手单位正交标架. 记 $\tau:=\lang\boldsymbol{p}',\boldsymbol{q}\rang$, 把 $\boldsymbol{p}',\boldsymbol{q}'$ 在上述标架下展开并用 $\lang\boldsymbol{p}',\boldsymbol{p}\rang=\lang\boldsymbol{q}',\boldsymbol{q}\rang=0$ 得
 
 $$
 \boldsymbol{l}'=\kappa\boldsymbol{p},\quad
@@ -494,7 +494,7 @@ $$
 
 若 $\beta\equiv0$: 则 $\boldsymbol{c}'=\alpha\boldsymbol{p}$ 与 $\boldsymbol{p}$ 平行, 而 $\boldsymbol{p}\perp\boldsymbol{q}$, $\boldsymbol{l}\perp\boldsymbol{q}$, 故 $\lang\boldsymbol{c}',\boldsymbol{q}\rang=\lang\boldsymbol{l},\boldsymbol{q}\rang=0$, 从而 $\lang\boldsymbol{c},\boldsymbol{q}\rang\equiv$ 常数. 于是全部直母线落在平面 $\{\boldsymbol{x}:\lang\boldsymbol{x},\boldsymbol{q}\rang=\lang\boldsymbol{c}(t_{0}),\boldsymbol{q}\rang\}$ 内, $S$ 是平面的一部分.
 
-若 $\beta\not\equiv0$: 由 $(\ast)$, $(\frac{\kappa}{\beta})'=0$ 与 $(\frac{\alpha}{\beta})'=0$, 故有常数 $c$ 与 $d\ne0$ 使 $\alpha=c\beta$, $\kappa=d\beta$. 取 $\boldsymbol{q}^{\perp}$ 的单位正交基 $\boldsymbol{e}_{1},\boldsymbol{e}_{2}$ 与函数 $\theta$ 使 $\boldsymbol{l}=\cos\theta\,\boldsymbol{e}_{1}+\sin\theta\,\boldsymbol{e}_{2}$; 由 $\boldsymbol{l}'=\theta'(-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2})$ 与 $\kappa=\left|\boldsymbol{l}'\right|$ 知 $\kappa=\left|\theta'\right|$, 取 $\theta'>0$ 的定向后 $\boldsymbol{p}=-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2}$, $\kappa=\theta'$. 由
+若 $\beta\not\equiv0$: 由 $(\ast)$, $(\frac{\kappa}{\beta})'=0$ 与 $(\frac{\alpha}{\beta})'=0$, 故有常数 $c$ 与 $d\ne0$ 使 $\alpha=c\beta$, $\kappa=d\beta$. 取 $\boldsymbol{q}^{\perp}$ 的单位正交基 $\boldsymbol{e}_{1},\boldsymbol{e}_{2}$ 与函数 $\theta$ 使 $\boldsymbol{l}=\cos\theta\,\boldsymbol{e}_{1}+\sin\theta\,\boldsymbol{e}_{2}$; 由 $\boldsymbol{l}'=\theta'(-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2})$ 与 $\kappa=\lvert\boldsymbol{l}'\rvert$ 知 $\kappa=\lvert\theta'\rvert$, 取 $\theta'>0$ 的定向后 $\boldsymbol{p}=-\sin\theta\,\boldsymbol{e}_{1}+\cos\theta\,\boldsymbol{e}_{2}$, $\kappa=\theta'$. 由
 
 $$
 \boldsymbol{c}'=\alpha\boldsymbol{p}+\beta\boldsymbol{q}=\frac{c}{d}\kappa\boldsymbol{p}+\frac{\kappa}{d}\boldsymbol{q}=\frac{c}{d}\boldsymbol{l}'+\frac{\kappa}{d}\boldsymbol{q}
@@ -528,7 +528,7 @@ $\blacksquare$
 
 设 $S$ 是参数曲面片 $\boldsymbol{r}:D\to\mathbb{R}^{3}$, $(u,v)\mapsto\boldsymbol{r}(u,v)$.
 
-(a) 定义参数曲面片 $S$ 的面积为 $\mathrm{Area}(S):=\int_{D}\left|\boldsymbol{r}_u\times\boldsymbol{r}_v\right|\mathrm{d}u\,\mathrm{d}v=\int_{D}\sqrt{g_{11}g_{22}-g_{12}^{2}}\,\mathrm{d}u\,\mathrm{d}v$. 试证明面积的定义与参数选取无关.
+(a) 定义参数曲面片 $S$ 的面积为 $\mathrm{Area}(S):=\int_{D}\lvert\boldsymbol{r}_u\times\boldsymbol{r}_v\rvert\mathrm{d}u\,\mathrm{d}v=\int_{D}\sqrt{g_{11}g_{22}-g_{12}^{2}}\,\mathrm{d}u\,\mathrm{d}v$. 试证明面积的定义与参数选取无关.
 
 (b) 设 $p_0=\boldsymbol{r}(u_0,v_0)$ 是参数曲面片上的一点, 且 Gauss 曲率 $K(p_0)>0$. 考虑参数区域 $D$ 中 $(u_0,v_0)$ 的球形开邻域 $B_{\delta}(u_0,v_0):=\{(u,v)\mid\sqrt{(u-u_0)^{2}+(v-v_0)^{2}}<\delta\}$. 试证明当 $\delta$ 充分小时, $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}:B_{\delta}(u_0,v_0)\to\mathbb{R}^{3}$, $(u,v)\mapsto\boldsymbol{n}(u,v)$ 是参数曲面片, 即单位球面 $S^{2}(1)$ 在点 $\boldsymbol{n}(u_0,v_0)$ 附近的参数化, 其中 $g$ 和 $\boldsymbol{n}$ 分别是参数曲面片 $S$ 的 Gauss 映射和单位法向量. 进一步证明
 
@@ -541,21 +541,21 @@ $$
 (a) 面积与参数选取无关. 由**定义 2.1.2 (单位法向与定向)** 与**定义 2.3.1 (第一基本形式)**, $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$ 的长度与 $\det(g_{\alpha\beta})$ 满足
 
 $$
-\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|^{2}=\left|\boldsymbol{r}_{u}\right|^{2}\left|\boldsymbol{r}_{v}\right|^{2}-\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\rang^{2}=g_{11}g_{22}-g_{12}^{2}=\det(g_{\alpha\beta}),
+\lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert^{2}=\lvert\boldsymbol{r}_{u}\rvert^{2}\lvert\boldsymbol{r}_{v}\rvert^{2}-\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\rang^{2}=g_{11}g_{22}-g_{12}^{2}=\det(g_{\alpha\beta}),
 $$
 
-故 $\mathrm{Area}(S)=\int_{D}\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v$ (面积微元的来处即参数小矩形经 $\boldsymbol{r}$ 的像为以 $\boldsymbol{r}_{u}\mathrm{d}u$, $\boldsymbol{r}_{v}\mathrm{d}v$ 为邻边的平行四边形, 其面积为 $\left|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\right|\mathrm{d}u\,\mathrm{d}v$). 设 $(\widetilde{u},\widetilde{v})$ 是另一组参数, 由链式法则 $\widetilde{\boldsymbol{r}}_{\alpha}=\boldsymbol{r}_{\varepsilon}\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}$, 故由**命题 2.3.2 (第一基本形式与参数选取无关)**,
+故 $\mathrm{Area}(S)=\int_{D}\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v$ (面积微元的来处即参数小矩形经 $\boldsymbol{r}$ 的像为以 $\boldsymbol{r}_{u}\mathrm{d}u$, $\boldsymbol{r}_{v}\mathrm{d}v$ 为邻边的平行四边形, 其面积为 $\lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert\mathrm{d}u\,\mathrm{d}v$). 设 $(\widetilde{u},\widetilde{v})$ 是另一组参数, 由链式法则 $\widetilde{\boldsymbol{r}}_{\alpha}=\boldsymbol{r}_{\varepsilon}\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}$, 故由**命题 2.3.2 (第一基本形式与参数选取无关)**,
 
 $$
 \widetilde{\mathrm{I}}=\mathrm{I},\quad\text{即}\quad(\widetilde{g}_{\alpha\beta})=\boldsymbol{J}^{\top}(g_{\varepsilon\tau})\boldsymbol{J},\quad
 \boldsymbol{J}:=(\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}).
 $$
 
-取行列式得 $\det(\widetilde{g}_{\alpha\beta})=(\det\boldsymbol{J})^{2}\det(g_{\alpha\beta})$, 而换元公式 $\mathrm{d}u\,\mathrm{d}v=\left|\det\boldsymbol{J}\right|\mathrm{d}\widetilde{u}\,\mathrm{d}\widetilde{v}$, 故
+取行列式得 $\det(\widetilde{g}_{\alpha\beta})=(\det\boldsymbol{J})^{2}\det(g_{\alpha\beta})$, 而换元公式 $\mathrm{d}u\,\mathrm{d}v=\lvert\det\boldsymbol{J}\rvert\mathrm{d}\widetilde{u}\,\mathrm{d}\widetilde{v}$, 故
 
 $$
 \sqrt{\det(\widetilde{g}_{\alpha\beta})}\,\mathrm{d}\widetilde{u}\,\mathrm{d}\widetilde{v}
-=\left|\det\boldsymbol{J}\right|\sqrt{\det(g_{\alpha\beta})}\cdot\frac{1}{\left|\det\boldsymbol{J}\right|}\,\mathrm{d}u\,\mathrm{d}v
+=\lvert\det\boldsymbol{J}\rvert\sqrt{\det(g_{\alpha\beta})}\cdot\frac{1}{\lvert\det\boldsymbol{J}\rvert}\,\mathrm{d}u\,\mathrm{d}v
 =\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v,
 $$
 
@@ -576,23 +576,23 @@ $$
 \boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=K\,\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}.
 $$
 
-在 $(u_{0},v_{0})$ 处 $K(p_{0})>0$, 而 $K$ 连续, 故存在 $\delta_{0}>0$ 使 $K>0$ 于 $B_{\delta_{0}}(u_{0},v_{0})$. 在该邻域内 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$ 且 $K\ne0$, 故 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\ne\boldsymbol0$, 即 $\boldsymbol{n}_{1},\boldsymbol{n}_{2}$ 线性无关; 由**定义 2.1.1 (参数曲面)**, $\widetilde{\boldsymbol{r}}:(u,v)\mapsto\boldsymbol{n}(u,v)$ 是正则参数曲面片. 又 $\left|\boldsymbol{n}\right|=1$, 故 $\widetilde{\boldsymbol{r}}$ 取值于 $S^{2}(1)$, 是单位球面在 $\boldsymbol{n}(u_{0},v_{0})$ 附近的参数化.
+在 $(u_{0},v_{0})$ 处 $K(p_{0})>0$, 而 $K$ 连续, 故存在 $\delta_{0}>0$ 使 $K>0$ 于 $B_{\delta_{0}}(u_{0},v_{0})$. 在该邻域内 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$ 且 $K\ne0$, 故 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\ne\boldsymbol0$, 即 $\boldsymbol{n}_{1},\boldsymbol{n}_{2}$ 线性无关; 由**定义 2.1.1 (参数曲面)**, $\widetilde{\boldsymbol{r}}:(u,v)\mapsto\boldsymbol{n}(u,v)$ 是正则参数曲面片. 又 $\lvert\boldsymbol{n}\rvert=1$, 故 $\widetilde{\boldsymbol{r}}$ 取值于 $S^{2}(1)$, 是单位球面在 $\boldsymbol{n}(u_{0},v_{0})$ 附近的参数化.
 
 再证极限公式. 由 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=K\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}$ 与 (a) 中面积微元, 像 $\widetilde{\boldsymbol{r}}(B_{\delta})$ 的面积为
 
 $$
-\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}))=\int_{B_{\delta}}\left|\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\right|\mathrm{d}u\,\mathrm{d}v
-=\int_{B_{\delta}}K\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|\mathrm{d}u\,\mathrm{d}v,
+\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}))=\int_{B_{\delta}}\lvert\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\rvert\mathrm{d}u\,\mathrm{d}v
+=\int_{B_{\delta}}K\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v,
 $$
 
-其中 $K>0$ 于 $B_{\delta}$ 已取 $\delta<\delta_{0}$. 原像的面积为 $\mathrm{Area}(\boldsymbol{r}(B_{\delta}))=\int_{B_{\delta}}\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|\mathrm{d}u\,\mathrm{d}v$, 故
+其中 $K>0$ 于 $B_{\delta}$ 已取 $\delta<\delta_{0}$. 原像的面积为 $\mathrm{Area}(\boldsymbol{r}(B_{\delta}))=\int_{B_{\delta}}\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v$, 故
 
 $$
 \frac{\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}))}
-=\frac{\int_{B_{\delta}}K\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|\mathrm{d}u\,\mathrm{d}v}{\int_{B_{\delta}}\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|\mathrm{d}u\,\mathrm{d}v}.
+=\frac{\int_{B_{\delta}}K\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v}{\int_{B_{\delta}}\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v}.
 $$
 
-右端是以 $\left|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\right|\mathrm{d}u\,\mathrm{d}v$ 为权的 $K$ 在 $B_{\delta}$ 上的加权平均; 权函数连续且正, $K$ 连续, 而 $B_{\delta}$ 收缩到 $(u_{0},v_{0})$, 故该加权平均当 $\delta\to0$ 时趋于 $K(u_{0},v_{0})=K(p_{0})$, 即
+右端是以 $\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v$ 为权的 $K$ 在 $B_{\delta}$ 上的加权平均; 权函数连续且正, $K$ 连续, 而 $B_{\delta}$ 收缩到 $(u_{0},v_{0})$, 故该加权平均当 $\delta\to0$ 时趋于 $K(u_{0},v_{0})=K(p_{0})$, 即
 
 $$
 K(p_{0})=\lim_{\delta\to0}\frac{\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}(u_0,v_0)))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}(u_0,v_0)))}.

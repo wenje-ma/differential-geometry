@@ -58,7 +58,7 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\left|\boldsymbol{V}\right|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\lvert\boldsymbol{V}\rvert=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **定义 9.1.1 (测地线)**
 > 
@@ -70,7 +70,7 @@
 
 > **例 9.2.1 (单位球面上的测地线恰为大圆)**
 > 
-> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:\left|\boldsymbol{x}\right|=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
+> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:\lvert\boldsymbol{x}\rvert=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
 
 ## 1 (链式法则)
 
@@ -350,7 +350,7 @@ $$
 ab=\widetilde{a}\widetilde{b}.\tag{F}
 $$
 
-然后看 $K$ 的等值线: 由 (D), $K$ 只依赖 $W^{2}=1+u^{2}+v^{2}$, 而在 $[1,+\infty)$ 上 $\frac{1}{abW^{4}}$ 严格单调递减, 故 $S$ 上 $K=c$ $(0<{}c\le\frac{1}{ab})$ 的等值线恰是参数圆
+然后看 $K$ 的等值线: 由 (D), $K$ 只依赖 $W^{2}=1+u^{2}+v^{2}$, 而在 $\left[1,+\infty\right)$ 上 $\frac{1}{abW^{4}}$ 严格单调递减, 故 $S$ 上 $K=c$ $(0<{}c\le\frac{1}{ab})$ 的等值线恰是参数圆
 
 $$
 C_\rho:\quad{}u^{2}+v^{2}=\rho^{2},\quad\rho:=\sqrt{\frac{1}{\sqrt{abc}}-1}>0.\tag{G}
@@ -382,16 +382,16 @@ $$
 \frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,\mathrm{d}\theta,
 $$
 
-被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\left|\sin\theta\cos\theta\right|\mathrm{d}\theta=\frac{1}{2}\int_0^{2\pi}\left|\sin2\theta\right|\mathrm{d}\theta=2$, 故
+被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert\mathrm{d}\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvert\mathrm{d}\theta=2$, 故
 
 $$
-\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\left|a-b\right|\int_0^{2\pi}\left|\sin\theta\cos\theta\right|\mathrm{d}\theta=2\left|a-b\right|.\tag{J}
+\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert\mathrm{d}\theta=2\lvert{}a-b\rvert.\tag{J}
 $$
 
 对 $\widetilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限,
 
 $$
-\left|a-b\right|=\left|\widetilde{a}-\widetilde{b}\right|.\tag{K}
+\lvert{}a-b\rvert=\lvert\widetilde{a}-\widetilde{b}\rvert.\tag{K}
 $$
 
 然后由 (F) 与 (K), $a,b$ 与 $\widetilde{a},\widetilde{b}$ 的和也相同:
@@ -422,7 +422,7 @@ $$
 \lang\boldsymbol{v}(s),\boldsymbol{t}(s)\rang\equiv{}c
 $$
 
-是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\left|\boldsymbol{v}(s)\right|\equiv{}r$ 是常数.
+是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\lvert\boldsymbol{v}(s)\rvert\equiv{}r$ 是常数.
 
 然后看取定一组沿赤道平行的正交基: 以单位球面的赤道 $z=0$ 为例,
 
@@ -450,7 +450,7 @@ $\blacksquare$
 
 ### 解答 2.9
 
-先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $\left|\boldsymbol{r}_1\right|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
+先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $\lvert\boldsymbol{r}_1\rvert=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有
 
 $$
 v^{1}=\frac{1}{\sqrt{E}},\quad{}v^{2}=0
@@ -569,7 +569,7 @@ $$
 
 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1+4u^{2}$, $g_{12}=-4uv$, $g_{22}=1+4v^{2}$, $\det(g_{\alpha\beta})=(1+4u^{2})(1+4v^{2})-16u^{2}v^{2}=1+4u^{2}+4v^{2}$.
 
-$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $\left|\boldsymbol{r}_u\wedge\boldsymbol{r}_v\right|=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)**
+$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $\lvert\boldsymbol{r}_u\wedge\boldsymbol{r}_v\rvert=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)**
 
 $$
 b_{11}=\frac{2}{W},\quad{}b_{12}=0,\quad{}b_{22}=-\frac{2}{W},
@@ -613,7 +613,7 @@ $$
 
 故由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=1+u^{2}$.
 
-接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $\left|\boldsymbol{r}_u\wedge\boldsymbol{r}_v\right|=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)**
+接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $\lvert\boldsymbol{r}_u\wedge\boldsymbol{r}_v\rvert=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)**
 
 $$
 b_{11}=0,\quad{}b_{12}=\lang\boldsymbol{r}_{uv},\boldsymbol{n}\rang=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W},\quad{}b_{22}=\lang\boldsymbol{r}_{vv},\boldsymbol{n}\rang=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0.

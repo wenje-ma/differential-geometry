@@ -6,7 +6,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\left|\boldsymbol{r}_2\right|^2>0$.
+> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\lvert\boldsymbol{r}_2\rvert^2>0$.
 
 > **定义 6.2.1 (测地线)**
 > 
@@ -50,7 +50,7 @@ $$
 
 ### 解答 1.16
 
-记 $\varphi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=\left|\boldsymbol{r}_2\right|^2>0$, 故 $\varphi$ 光滑且处处为正.
+记 $\varphi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=\lvert\boldsymbol{r}_2\rvert^2>0$, 故 $\varphi$ 光滑且处处为正.
 
 题设的 $\mathrm{I}$ 是正交网 ($g_{12}=0$), 由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)**
 
@@ -81,10 +81,10 @@ $$
 记 $\varepsilon(t,v):=K(t,v)\varphi(t,v)-K(0,v)$. 因 $K$ 与 $\varphi$ 都光滑, $t\to0$ 时 $\varepsilon(t,v)\to0$, 且
 
 $$
-\left|\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t\right|\le\frac{u^2}{2}\sup_{0\le{}t\le\left|u\right|}\left|\varepsilon(t,v)\right|=o(u^2),
+\lvert\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t\rvert\le\frac{u^2}{2}\sup_{0\le{}t\le\lvert{}u\rvert}\lvert\varepsilon(t,v)\rvert=o(u^2),
 $$
 
-末一步因为 $u\to0$ 时右端的上确界趋于 $\left|\varepsilon(0,v)\right|=0$. 故
+末一步因为 $u\to0$ 时右端的上确界趋于 $\lvert\varepsilon(0,v)\rvert=0$. 故
 
 $$
 \int_0^u(u-t)K(t,v)\varphi(t,v)\mathrm{d}t=\int_0^u(u-t)K(0,v)\mathrm{d}t+\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t=\frac{u^2}{2}K(0,v)+o(u^2),
@@ -205,7 +205,7 @@ $$
 $$
 
 $$
-\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0),\quad\left|\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}\right|=1>0,
+\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0),\quad\lvert\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}\rvert=1>0,
 $$
 
 故 $\boldsymbol{r}_1$ 正则; 它又是一一映射: 由 $\boldsymbol{r}_1(\theta,u)=(x,y,z)$ 可读出 $u=z$ 与 $(\cos\theta,\sin\theta)=(x,y)$, 后者在 $0<\theta<2\pi$ 内唯一确定 $\theta$, 其逆 $\theta$ 就是 $(x,y)$ 的辐角 (取 $(0,2\pi)$ 内那个, 因 $\Sigma_1$ 上 $x\ne1$, 该取值连续). 由**定义 2.1.1 (参数曲面)**, $\Sigma_1$ 是曲面片. 同法
@@ -215,12 +215,12 @@ $$
 $$
 
 $$
-\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}=(\cos\varphi,\sin\varphi,0),\quad\left|\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}\right|=1>0,
+\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}=(\cos\varphi,\sin\varphi,0),\quad\lvert\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}\rvert=1>0,
 $$
 
 $\boldsymbol{r}_2$ 正则且一一, $\Sigma_2$ 也是曲面片.
 
-(2) 两片覆盖 $S$. 柱面上每点满足 $\left|x\right|\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
+(2) 两片覆盖 $S$. 柱面上每点满足 $\lvert{}x\rvert\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
 
 (3) 拼接光滑. 在 $\Sigma_1\cap\Sigma_2=\{(x,y,z)\in{}S\mid{}x^2<1\}$ 上, 由**例 10.2.2 (圆柱面)**
 
@@ -296,9 +296,9 @@ $$
 
 都满足 $x^2+y^2-z^2=0$, 即都在 $S$ 中; 当 $(x,y)$ 足够小时它们都在 $O$ 附近, 且 $(x,y)$ 相同而 $z$ 不同, 与"图在每个 $(x,y)$ 上只给一个 $z$"矛盾.
 
-若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $\left|z\right|$ 足够小, 则两点 $(0,\left|z\right|,z)$, $(0,-\left|z\right|,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $\lvert{}z\rvert$ 足够小, 则两点 $(0,\lvert{}z\rvert,z)$, $(0,-\lvert{}z\rvert,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
 
-若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $\left|z\right|$ 足够小的 $z\ne0$, 两点 $(\left|z\right|,0,z)$, $(-\left|z\right|,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $\lvert{}z\rvert$ 足够小的 $z\ne0$, 两点 $(\lvert{}z\rvert,0,z)$, $(-\lvert{}z\rvert,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
 
 故 $S$ 在 $O$ 处不正则, 双叶锥面不是正则曲面.
 
