@@ -2,23 +2,23 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\left\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\right\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\right\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
-> $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, $\mathrm{d}\boldsymbol{n}\left(\boldsymbol{v}\right)=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}\left(u_{0}\right)}S\to{}T_{\boldsymbol{r}\left(u_{0}\right)}S$, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\right\}$ 下其系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$, 其中 $\left(g^{\alpha\beta}\right)$ 是 $\left(g_{\alpha\beta}\right)$ 的逆矩阵.
+> $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $\mathrm{d}\boldsymbol{n}(\boldsymbol{v})=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}(u_{0})}S\to{}T_{\boldsymbol{r}(u_{0})}S$, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 下其系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$, 其中 $(g^{\alpha\beta})$ 是 $(g_{\alpha\beta})$ 的逆矩阵.
 
 > **推导 2.7.1 (Christoffel 符号由第一基本形式确定)**
 > 
-> 因 $\left\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\right\}$ 是 $E^{3}$ 的基, 二阶偏导可分解为 $\boldsymbol{r}_{\alpha\beta}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$. 记第一类 Christoffel 符号 $\Gamma_{\alpha\beta\tau}:=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\right\rang$, 则 $\Gamma_{\alpha\beta\tau}=g_{\gamma\tau}\Gamma^{\gamma}{}_{\alpha\beta}$, 且由 $\partial_{\varepsilon}g_{\alpha\beta}=\Gamma_{\alpha\varepsilon\beta}+\Gamma_{\beta\varepsilon\alpha}$ 轮换指标求得 $\Gamma_{\alpha\beta\varepsilon}=\frac{1}{2}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$, 提升指标得 $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$. 右端只含 $g_{\alpha\beta}$ 及其一阶偏导, 故 $\Gamma^{\gamma}{}_{\alpha\beta}$ 完全由第一基本形式确定, 且 $\Gamma^{\gamma}{}_{\alpha\beta}=\Gamma^{\gamma}{}_{\beta\alpha}$.
+> 因 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 是 $E^{3}$ 的基, 二阶偏导可分解为 $\boldsymbol{r}_{\alpha\beta}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$. 记第一类 Christoffel 符号 $\Gamma_{\alpha\beta\tau}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\rang$, 则 $\Gamma_{\alpha\beta\tau}=g_{\gamma\tau}\Gamma^{\gamma}{}_{\alpha\beta}$, 且由 $\partial_{\varepsilon}g_{\alpha\beta}=\Gamma_{\alpha\varepsilon\beta}+\Gamma_{\beta\varepsilon\alpha}$ 轮换指标求得 $\Gamma_{\alpha\beta\varepsilon}=\frac{1}{2}(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta})$, 提升指标得 $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta})$. 右端只含 $g_{\alpha\beta}$ 及其一阶偏导, 故 $\Gamma^{\gamma}{}_{\alpha\beta}$ 完全由第一基本形式确定, 且 $\Gamma^{\gamma}{}_{\alpha\beta}=\Gamma^{\gamma}{}_{\beta\alpha}$.
 
 > **定义 2.7.2 (自然标架的运动方程)**
 > 
-> 自然标架 $\left\{\boldsymbol{r};\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\right\}$ 随参数的运动方程为 $\partial_{\beta}\boldsymbol{r}=\boldsymbol{r}_{\beta}$, $\partial_{\beta}\boldsymbol{r}_{\alpha}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$, $\partial_{\beta}\boldsymbol{n}=-b_{\alpha\beta}g^{\alpha\gamma}\boldsymbol{r}_{\gamma}$. 其中第一式是定义, 第二式是 $\boldsymbol{r}_{\alpha\beta}$ 的分解式, 第三式由 $\left\lang\partial_{\beta}\boldsymbol{n},\boldsymbol{r}_{\alpha}\right\rang=-b_{\alpha\beta}$ 与 $\left(g^{\alpha\beta}\right)=\left(g_{\alpha\beta}\right)^{-1}$ 而得; 故自然标架的运动完全由第一, 第二基本形式的系数及其一阶偏导决定.
+> 自然标架 $\{\boldsymbol{r};\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 随参数的运动方程为 $\partial_{\beta}\boldsymbol{r}=\boldsymbol{r}_{\beta}$, $\partial_{\beta}\boldsymbol{r}_{\alpha}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$, $\partial_{\beta}\boldsymbol{n}=-b_{\alpha\beta}g^{\alpha\gamma}\boldsymbol{r}_{\gamma}$. 其中第一式是定义, 第二式是 $\boldsymbol{r}_{\alpha\beta}$ 的分解式, 第三式由 $\lang\partial_{\beta}\boldsymbol{n},\boldsymbol{r}_{\alpha}\rang=-b_{\alpha\beta}$ 与 $(g^{\alpha\beta})=(g_{\alpha\beta})^{-1}$ 而得; 故自然标架的运动完全由第一, 第二基本形式的系数及其一阶偏导决定.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -26,7 +26,7 @@
 
 > **命题 3.6.2 (特征方程与 $H,K$)**
 > 
-> 主曲率 $k_{1},k_{2}$ 是方程 $\det\left(b_{\alpha\beta}-kg_{\alpha\beta}\right)=0$ 的根, 该方程等价于 $k^{2}-2Hk+K=0$. 于是 $\operatorname{tr}\left(g^{-1}b\right)=2H$, $\det\left(g^{-1}b\right)=K$.
+> 主曲率 $k_{1},k_{2}$ 是方程 $\det(b_{\alpha\beta}-kg_{\alpha\beta})=0$ 的根, 该方程等价于 $k^{2}-2Hk+K=0$. 于是 $\operatorname{tr}(g^{-1}b)=2H$, $\det(g^{-1}b)=K$.
 
 > **推导 4.1.2 (Gauss 方程与 Codazzi 方程)**
 > 
@@ -38,11 +38,11 @@
 
 (1) $g^{\alpha\beta}g_{\alpha\beta}=2$;
 
-(2) $\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\Gamma^{1}_{1\alpha}+\Gamma^{2}_{2\alpha}$, 其中 $g=\det\left(g_{\alpha\beta}\right)$.
+(2) $\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\Gamma^{1}_{1\alpha}+\Gamma^{2}_{2\alpha}$, 其中 $g=\det(g_{\alpha\beta})$.
 
 ### 解答 1.1
 
-(1) 由**定义 2.6.1 (Weingarten 变换/形状算子)** 中的约定 $\left(g^{\alpha\beta}\right)=\left(g_{\alpha\beta}\right)^{-1}$, 有 $g^{\alpha\beta}g_{\beta\gamma}=\delta^{\alpha}{}_{\gamma}$. 故
+(1) 由**定义 2.6.1 (Weingarten 变换/形状算子)** 中的约定 $(g^{\alpha\beta})=(g_{\alpha\beta})^{-1}$, 有 $g^{\alpha\beta}g_{\beta\gamma}=\delta^{\alpha}{}_{\gamma}$. 故
 
 $$
 g^{\alpha\beta}g_{\alpha\beta}=\delta^{\alpha}{}_{\alpha}=\delta^{1}{}_{1}+\delta^{2}{}_{2}=1+1=2.
@@ -50,7 +50,7 @@ $$
 
 $\blacksquare$
 
-(2) 由 $g=\det\left(g_{\alpha\beta}\right)=g_{11}g_{22}-g_{12}^{2}>0$ 与 $\ln\sqrt{g}=\frac{1}{2}\ln{}g$,
+(2) 由 $g=\det(g_{\alpha\beta})=g_{11}g_{22}-g_{12}^{2}>0$ 与 $\ln\sqrt{g}=\frac{1}{2}\ln{}g$,
 
 $$
 \frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\frac{1}{2g}\frac{\partial{}g}{\partial{}u^{\alpha}}.
@@ -62,7 +62,7 @@ $$
 \frac{\partial{}g}{\partial{}u^{\alpha}}=g_{22}\partial_{\alpha}g_{11}-2g_{12}\partial_{\alpha}g_{12}+g_{11}\partial_{\alpha}g_{22}.
 $$
 
-又 $\left(g^{\alpha\beta}\right)$ 是 $\left(g_{\alpha\beta}\right)$ 的逆矩阵, 对 $2\times2$ 情形
+又 $(g^{\alpha\beta})$ 是 $(g_{\alpha\beta})$ 的逆矩阵, 对 $2\times2$ 情形
 
 $$
 g^{11}=\frac{g_{22}}{g},\quad{}g^{12}=-\frac{g_{12}}{g},\quad{}g^{22}=\frac{g_{11}}{g},
@@ -72,7 +72,7 @@ $$
 
 $$
 \frac{1}{2}g^{\xi\beta}\partial_{\alpha}g_{\xi\beta}
-=\frac{1}{2}\left(g^{11}\partial_{\alpha}g_{11}+2g^{12}\partial_{\alpha}g_{12}+g^{22}\partial_{\alpha}g_{22}\right)
+=\frac{1}{2}(g^{11}\partial_{\alpha}g_{11}+2g^{12}\partial_{\alpha}g_{12}+g^{22}\partial_{\alpha}g_{22})
 =\frac{g_{22}\partial_{\alpha}g_{11}-2g_{12}\partial_{\alpha}g_{12}+g_{11}\partial_{\alpha}g_{22}}{2g}
 =\frac{1}{2g}\frac{\partial{}g}{\partial{}u^{\alpha}}.
 $$
@@ -87,26 +87,26 @@ $$
 
 $$
 \frac{1}{2}g^{\xi\beta}\partial_{\alpha}g_{\xi\beta}
-=\frac{1}{2}\left(g^{\xi\beta}\Gamma_{\xi\alpha\beta}+g^{\xi\beta}\Gamma_{\beta\alpha\xi}\right).
+=\frac{1}{2}(g^{\xi\beta}\Gamma_{\xi\alpha\beta}+g^{\xi\beta}\Gamma_{\beta\alpha\xi}).
 $$
 
 第一项 $g^{\xi\beta}\Gamma_{\xi\alpha\beta}=g^{\xi\beta}g_{\xi\tau}\Gamma^{\tau}{}_{\alpha\beta}=\delta^{\beta}{}_{\tau}\Gamma^{\tau}{}_{\alpha\beta}=\Gamma^{\beta}{}_{\alpha\beta}$; 第二项 $g^{\xi\beta}\Gamma_{\beta\alpha\xi}=g^{\xi\beta}g_{\beta\tau}\Gamma^{\tau}{}_{\alpha\xi}=\delta^{\xi}{}_{\tau}\Gamma^{\tau}{}_{\alpha\xi}=\Gamma^{\xi}{}_{\alpha\xi}$. 两式相同, 故
 
 $$
-\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\frac{1}{2}\left(2\Gamma^{\beta}{}_{\alpha\beta}\right)=\Gamma^{1}{}_{1\alpha}+\Gamma^{2}{}_{2\alpha}.
+\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\frac{1}{2}(2\Gamma^{\beta}{}_{\alpha\beta})=\Gamma^{1}{}_{1\alpha}+\Gamma^{2}{}_{2\alpha}.
 $$
 
 $\blacksquare$
 
 ## 1.2 (参数变换下第一, 第二基本形式与 Christoffel 符号的变换规律)
 
-设曲面 $S:\boldsymbol{r}\left(u^{1},u^{2}\right)$ 有参数变换 $u^{\alpha}=u^{\alpha}\left(\widetilde{u}^{1},\widetilde{u}^{2}\right)$, $\alpha=1,2$. 记
+设曲面 $S:\boldsymbol{r}(u^{1},u^{2})$ 有参数变换 $u^{\alpha}=u^{\alpha}(\widetilde{u}^{1},\widetilde{u}^{2})$, $\alpha=1,2$. 记
 
 $$
-a^{\alpha}_{i}=\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}},\quad\widetilde{a}^{i}_{\alpha}=\frac{\partial\widetilde{u}^{i}}{\partial{}u^{\alpha}}\quad\left(1\le\alpha,i\le2\right),
+a^{\alpha}_{i}=\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}},\quad\widetilde{a}^{i}_{\alpha}=\frac{\partial\widetilde{u}^{i}}{\partial{}u^{\alpha}}\quad(1\le\alpha,i\le2),
 $$
 
-$S$ 在参数 $\left(\widetilde{u}^{1},\widetilde{u}^{2}\right)$ 下的第一, 第二基本形式的系数为 $\widetilde{g}_{ij}$, $\widetilde{b}_{ij}$, 证明:
+$S$ 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下的第一, 第二基本形式的系数为 $\widetilde{g}_{ij}$, $\widetilde{b}_{ij}$, 证明:
 
 (1) $\widetilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $\widetilde{b}_{ij}=b_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $g^{\alpha\beta}=\widetilde{g}^{ij}a^{\alpha}_{i}a^{\beta}_{j}$;
 
@@ -120,28 +120,28 @@ $$
 \boldsymbol{r}_{\widetilde{u}^{i}}=\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}}\boldsymbol{r}_{\alpha}=a^{\alpha}_{i}\boldsymbol{r}_{\alpha}.
 $$
 
-由**定义 2.3.1 (第一基本形式)** 中 $g_{\alpha\beta}=\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang$,
+由**定义 2.3.1 (第一基本形式)** 中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$,
 
 $$
-\widetilde{g}_{ij}=\left\lang\boldsymbol{r}_{\widetilde{u}^{i}},\boldsymbol{r}_{\widetilde{u}^{j}}\right\rang=a^{\alpha}_{i}a^{\beta}_{j}\left\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\right\rang=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}.
+\widetilde{g}_{ij}=\lang\boldsymbol{r}_{\widetilde{u}^{i}},\boldsymbol{r}_{\widetilde{u}^{j}}\rang=a^{\alpha}_{i}a^{\beta}_{j}\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}.
 $$
 
 再对 $\widetilde{u}^{j}$ 求偏导, 用乘积法则与链式法则:
 
 $$
-\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=\frac{\partial}{\partial\widetilde{u}^{j}}\left(a^{\alpha}_{i}\boldsymbol{r}_{\alpha}\right)=\frac{\partial{}a^{\alpha}_{i}}{\partial\widetilde{u}^{j}}\boldsymbol{r}_{\alpha}+a^{\alpha}_{i}a^{\beta}_{j}\partial_{\beta}\boldsymbol{r}_{\alpha},
+\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=\frac{\partial}{\partial\widetilde{u}^{j}}(a^{\alpha}_{i}\boldsymbol{r}_{\alpha})=\frac{\partial{}a^{\alpha}_{i}}{\partial\widetilde{u}^{j}}\boldsymbol{r}_{\alpha}+a^{\alpha}_{i}a^{\beta}_{j}\partial_{\beta}\boldsymbol{r}_{\alpha},
 $$
 
 代入**定义 2.7.2 (自然标架的运动方程)** 的第二式 $\partial_{\beta}\boldsymbol{r}_{\alpha}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$:
 
 $$
-\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=\left(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta}\right)\boldsymbol{r}_{\gamma}+a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}\boldsymbol{n}.\quad\left(\mathrm{A}\right)
+\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})\boldsymbol{r}_{\gamma}+a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}\boldsymbol{n}.\quad(\mathrm{A})
 $$
 
-因 $\left\lang\boldsymbol{r}_{\gamma},\boldsymbol{n}\right\rang=0$, 在参数 $\left(\widetilde{u}^{1},\widetilde{u}^{2}\right)$ 下用同一个单位法向 $\boldsymbol{n}$ 计算第二基本形式 (**定义 2.5.2 (第二基本形式)**) 得
+因 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{n}\rang=0$, 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下用同一个单位法向 $\boldsymbol{n}$ 计算第二基本形式 (**定义 2.5.2 (第二基本形式)**) 得
 
 $$
-\widetilde{b}_{ij}=\left\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{n}\right\rang=a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}.
+\widetilde{b}_{ij}=\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{n}\rang=a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}.
 $$
 
 最后算 $g^{\alpha\beta}$. 由 $\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}}\frac{\partial\widetilde{u}^{i}}{\partial{}u^{\beta}}=\delta^{\alpha}{}_{\beta}$ 得
@@ -150,7 +150,7 @@ $$
 a^{\alpha}_{i}\widetilde{a}^{i}_{\beta}=\delta^{\alpha}{}_{\beta},\quad\widetilde{a}^{i}_{\alpha}a^{\alpha}_{j}=\delta^{i}{}_{j},
 $$
 
-即 $A\widetilde{A}=I_{2}$ 与 $\widetilde{A}A=I_{2}$, 其中 $A=\left(a^{\alpha}_{i}\right)$, $\widetilde{A}=\left(\widetilde{a}^{i}_{\alpha}\right)$; 故 $\widetilde{A}=A^{-1}$. 已证的 $\widetilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$ 即矩阵等式 $\widetilde{G}=A^{\top}GA$, 于是
+即 $A\widetilde{A}=I_{2}$ 与 $\widetilde{A}A=I_{2}$, 其中 $A=(a^{\alpha}_{i})$, $\widetilde{A}=(\widetilde{a}^{i}_{\alpha})$; 故 $\widetilde{A}=A^{-1}$. 已证的 $\widetilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$ 即矩阵等式 $\widetilde{G}=A^{\top}GA$, 于是
 
 $$
 \widetilde{G}^{-1}=\widetilde{A}G^{-1}\widetilde{A}^{\top},\quad\text{即}\quad\widetilde{g}^{ij}=g^{\alpha\beta}\widetilde{a}^{i}_{\alpha}\widetilde{a}^{j}_{\beta}.
@@ -164,37 +164,37 @@ $$
 
 $\blacksquare$
 
-(2) 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 中 $\Gamma^{\gamma}{}_{\alpha\beta}g_{\gamma\tau}=\left\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\right\rang$, 在参数 $\left(\widetilde{u}^{1},\widetilde{u}^{2}\right)$ 下
+(2) 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 中 $\Gamma^{\gamma}{}_{\alpha\beta}g_{\gamma\tau}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\rang$, 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下
 
 $$
-\widetilde\Gamma^{k}_{ij}\widetilde{g}_{k\ell}=\left\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\right\rang.
+\widetilde\Gamma^{k}_{ij}\widetilde{g}_{k\ell}=\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\rang.
 $$
 
-把 (A) 与 $\boldsymbol{r}_{\widetilde{u}^{\ell}}=a^{\sigma}_{\ell}\boldsymbol{r}_{\sigma}$ 代入右端, 用 $\left\lang\boldsymbol{r}_{\gamma},\boldsymbol{r}_{\sigma}\right\rang=g_{\gamma\sigma}$:
+把 (A) 与 $\boldsymbol{r}_{\widetilde{u}^{\ell}}=a^{\sigma}_{\ell}\boldsymbol{r}_{\sigma}$ 代入右端, 用 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{r}_{\sigma}\rang=g_{\gamma\sigma}$:
 
 $$
-\left\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\right\rang=\left(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta}\right)a^{\sigma}_{\ell}g_{\gamma\sigma}.
+\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\rang=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})a^{\sigma}_{\ell}g_{\gamma\sigma}.
 $$
 
 又由 (1) $\widetilde{g}_{k\ell}=g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}$, 故
 
 $$
 \widetilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}
-=\left(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta}\right)g_{\gamma\sigma}a^{\sigma}_{\ell}.
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\sigma}a^{\sigma}_{\ell}.
 $$
 
 两边乘 $\widetilde{a}^{\ell}_{\theta}$ 并对 $\ell$ 求和, 用 $a^{\beta}_{\ell}\widetilde{a}^{\ell}_{\theta}=\delta^{\beta}{}_{\theta}$ 与 $a^{\sigma}_{\ell}\widetilde{a}^{\ell}_{\theta}=\delta^{\sigma}{}_{\theta}$:
 
 $$
 \widetilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}\delta^{\beta}{}_{\theta}
-=\left(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta}\right)g_{\gamma\theta},
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta},
 $$
 
 即
 
 $$
-g_{\alpha\theta}\left(a^{\alpha}_{k}\widetilde\Gamma^{k}_{ij}\right)
-=\left(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta}\right)g_{\gamma\theta}.
+g_{\alpha\theta}(a^{\alpha}_{k}\widetilde\Gamma^{k}_{ij})
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta}.
 $$
 
 两边乘 $g^{\theta\rho}$ 并对 $\theta$ 求和, 用 $g_{\alpha\theta}g^{\theta\rho}=\delta^{\rho}{}_{\alpha}$, $g_{\gamma\theta}g^{\theta\rho}=\delta^{\rho}{}_{\gamma}$:
@@ -218,30 +218,30 @@ $\blacksquare$
 
 ### 解答 1.3
 
-由**定义 2.6.1 (Weingarten 变换/形状算子)**, $W$ 在自然基下的系数矩阵为 $\left(b^{\beta}{}_{\alpha}\right)=\left(b_{\alpha\gamma}g^{\gamma\beta}\right)$, 即 $g^{-1}b$; 其迹为
+由**定义 2.6.1 (Weingarten 变换/形状算子)**, $W$ 在自然基下的系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$, 即 $g^{-1}b$; 其迹为
 
 $$
-\operatorname{tr}\left(g^{-1}b\right)=b^{\gamma}{}_{\gamma}=b_{\gamma\xi}g^{\xi\gamma}=b_{\alpha\beta}g^{\beta\alpha},
+\operatorname{tr}(g^{-1}b)=b^{\gamma}{}_{\gamma}=b_{\gamma\xi}g^{\xi\gamma}=b_{\alpha\beta}g^{\beta\alpha},
 $$
 
-最后一式只是改名 ($\gamma\to\alpha$, $\xi\to\beta$) 与用 $b_{\alpha\beta}=b_{\beta\alpha}$. 又由**命题 3.6.2 (特征方程与 $H,K$)**, $\operatorname{tr}\left(g^{-1}b\right)=k_{1}+k_{2}=2H$ (**定义 3.6.1 (平均曲率与总曲率)**), 故
+最后一式只是改名 ($\gamma\to\alpha$, $\xi\to\beta$) 与用 $b_{\alpha\beta}=b_{\beta\alpha}$. 又由**命题 3.6.2 (特征方程与 $H,K$)**, $\operatorname{tr}(g^{-1}b)=k_{1}+k_{2}=2H$ (**定义 3.6.1 (平均曲率与总曲率)**), 故
 
 $$
-H=\frac{1}{2}\operatorname{tr}\left(g^{-1}b\right)=\frac{1}{2}b_{\alpha\beta}g^{\beta\alpha}.
+H=\frac{1}{2}\operatorname{tr}(g^{-1}b)=\frac{1}{2}b_{\alpha\beta}g^{\beta\alpha}.
 $$
 
 $\blacksquare$
 
 ## 1.4 (第一基本形式为 $\mathrm{d}u^{2}+\rho^{2}\mathrm{d}v^{2}$ 的曲面的 Christoffel 符号)
 
-已知曲面的第一基本形式 $\mathrm{I}=\mathrm{d}u^{2}+\rho^{2}\left(u,v\right)\mathrm{d}v^{2}$, 求它的 Christoffel 符号.
+已知曲面的第一基本形式 $\mathrm{I}=\mathrm{d}u^{2}+\rho^{2}(u,v)\mathrm{d}v^{2}$, 求它的 Christoffel 符号.
 
 ### 解答 1.4
 
 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=\rho^{2}$; 由**定义 2.6.1 (Weingarten 变换/形状算子)** 的约定, 逆矩阵为 $g^{11}=1$, $g^{12}=0$, $g^{22}=\frac{1}{\rho^{2}}$. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式
 
 $$
-\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right),
+\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}),
 $$
 
 只需知道 $g_{\alpha\beta}$ 的一阶偏导: $\partial_{1}g_{11}=\partial_{2}g_{11}=0$, $\partial_{\alpha}g_{12}=0$, $\partial_{1}g_{22}=2\rho\rho_{u}$, $\partial_{2}g_{22}=2\rho\rho_{v}$.
@@ -249,43 +249,43 @@ $$
 含 $\gamma=1$ 的三个符号:
 
 $$
-\Gamma^{1}{}_{11}=\frac{1}{2}g^{11}\left(\partial_{1}g_{11}+\partial_{1}g_{11}-\partial_{1}g_{11}\right)=0,
+\Gamma^{1}{}_{11}=\frac{1}{2}g^{11}(\partial_{1}g_{11}+\partial_{1}g_{11}-\partial_{1}g_{11})=0,
 $$
 
 $$
-\Gamma^{1}{}_{12}=\Gamma^{1}{}_{21}=\frac{1}{2}g^{11}\left(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12}\right)=0,
+\Gamma^{1}{}_{12}=\Gamma^{1}{}_{21}=\frac{1}{2}g^{11}(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12})=0,
 $$
 
 $$
-\Gamma^{1}{}_{22}=\frac{1}{2}g^{11}\left(\partial_{2}g_{21}+\partial_{2}g_{21}-\partial_{1}g_{22}\right)=\frac{1}{2}\left(0-2\rho\rho_{u}\right)=-\rho\rho_{u}.
+\Gamma^{1}{}_{22}=\frac{1}{2}g^{11}(\partial_{2}g_{21}+\partial_{2}g_{21}-\partial_{1}g_{22})=\frac{1}{2}(0-2\rho\rho_{u})=-\rho\rho_{u}.
 $$
 
 含 $\gamma=2$ 的三个符号:
 
 $$
-\Gamma^{2}{}_{11}=\frac{1}{2}g^{22}\left(2\partial_{1}g_{12}-\partial_{2}g_{11}\right)=0,
+\Gamma^{2}{}_{11}=\frac{1}{2}g^{22}(2\partial_{1}g_{12}-\partial_{2}g_{11})=0,
 $$
 
 $$
-\Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}=\frac{1}{2}g^{22}\left(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12}\right)=\frac{1}{2\rho^{2}}\cdot2\rho\rho_{u}=\frac{\rho_{u}}{\rho},
+\Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}=\frac{1}{2}g^{22}(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12})=\frac{1}{2\rho^{2}}\cdot2\rho\rho_{u}=\frac{\rho_{u}}{\rho},
 $$
 
 $$
-\Gamma^{2}{}_{22}=\frac{1}{2}g^{22}\left(\partial_{2}g_{22}+\partial_{2}g_{22}-\partial_{2}g_{22}\right)=\frac{1}{2\rho^{2}}\cdot2\rho\rho_{v}=\frac{\rho_{v}}{\rho}.
+\Gamma^{2}{}_{22}=\frac{1}{2}g^{22}(\partial_{2}g_{22}+\partial_{2}g_{22}-\partial_{2}g_{22})=\frac{1}{2\rho^{2}}\cdot2\rho\rho_{v}=\frac{\rho_{v}}{\rho}.
 $$
 
 $\blacksquare$
 
-## 1.5 (曲面 $z=f\left(x,y\right)$ 的 Christoffel 符号)
+## 1.5 (曲面 $z=f(x,y)$ 的 Christoffel 符号)
 
-求曲面 $z=f\left(x,y\right)$ 的 Christoffel 符号.
+求曲面 $z=f(x,y)$ 的 Christoffel 符号.
 
 ### 解答 1.5
 
-取参数 $\left(u,v\right)=\left(x,y\right)$ 与 $\boldsymbol{r}\left(u,v\right)=\left(u,v,f\left(u,v\right)\right)$, 记 $p:=f_{u}$, $q:=f_{v}$, $r_{0}:=f_{uu}$, $s_{0}:=f_{uv}$, $t_{0}:=f_{vv}$. 则
+取参数 $(u,v)=(x,y)$ 与 $\boldsymbol{r}(u,v)=(u,v,f(u,v))$, 记 $p:=f_{u}$, $q:=f_{v}$, $r_{0}:=f_{uu}$, $s_{0}:=f_{uv}$, $t_{0}:=f_{vv}$. 则
 
 $$
-\boldsymbol{r}_{1}=\left(1,0,p\right),\quad\boldsymbol{r}_{2}=\left(0,1,q\right),
+\boldsymbol{r}_{1}=(1,0,p),\quad\boldsymbol{r}_{2}=(0,1,q),
 $$
 
 由**定义 2.3.1 (第一基本形式)**,
@@ -295,7 +295,7 @@ g_{11}=1+p^{2},\quad{}g_{12}=pq,\quad{}g_{22}=1+q^{2},
 $$
 
 $$
-g=\det\left(g_{\alpha\beta}\right)=\left(1+p^{2}\right)\left(1+q^{2}\right)-p^{2}q^{2}=1+p^{2}+q^{2}=:W^{2}.
+g=\det(g_{\alpha\beta})=(1+p^{2})(1+q^{2})-p^{2}q^{2}=1+p^{2}+q^{2}=:W^{2}.
 $$
 
 由**定义 2.6.1 (Weingarten 变换/形状算子)** 的约定,
@@ -317,48 +317,48 @@ $$
 \partial_{1}g_{22}=2qs_{0},\quad\partial_{2}g_{22}=2qt_{0}.
 $$
 
-按**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式 $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}\left(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta}\right)$ 逐个计算.
+按**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式 $\Gamma^{\gamma}{}_{\alpha\beta}=\frac{1}{2}g^{\gamma\varepsilon}(\partial_{\alpha}g_{\beta\varepsilon}+\partial_{\beta}g_{\alpha\varepsilon}-\partial_{\varepsilon}g_{\alpha\beta})$ 逐个计算.
 
 $\gamma=1$, $\alpha=\beta=1$:
 
 $$
-\Gamma^{1}{}_{11}=\frac{1}{2}g^{11}\partial_{1}g_{11}+\frac{1}{2}g^{12}\left(2\partial_{1}g_{12}-\partial_{2}g_{11}\right)
-=\frac{1}{W^{2}}\left[\left(1+q^{2}\right)pr_{0}-pq\left(r_{0}q+ps_{0}-ps_{0}\right)\right]=\frac{pr_{0}}{W^{2}}.
+\Gamma^{1}{}_{11}=\frac{1}{2}g^{11}\partial_{1}g_{11}+\frac{1}{2}g^{12}(2\partial_{1}g_{12}-\partial_{2}g_{11})
+=\frac{1}{W^{2}}[(1+q^{2})pr_{0}-pq(r_{0}q+ps_{0}-ps_{0})]=\frac{pr_{0}}{W^{2}}.
 $$
 
 $\gamma=1$, $\alpha=1$, $\beta=2$ (对称地 $\Gamma^{1}{}_{21}=\Gamma^{1}{}_{12}$):
 
 $$
-\Gamma^{1}{}_{12}=\frac{1}{2}g^{11}\left(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12}\right)+\frac{1}{2}g^{12}\left(\partial_{1}g_{22}\right)
-=\frac{1}{W^{2}}\left[\left(1+q^{2}\right)ps_{0}-pq\cdot{}qs_{0}\right]=\frac{ps_{0}}{W^{2}}.
+\Gamma^{1}{}_{12}=\frac{1}{2}g^{11}(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12})+\frac{1}{2}g^{12}(\partial_{1}g_{22})
+=\frac{1}{W^{2}}[(1+q^{2})ps_{0}-pq\cdot{}qs_{0}]=\frac{ps_{0}}{W^{2}}.
 $$
 
 $\gamma=1$, $\alpha=\beta=2$:
 
 $$
-\Gamma^{1}{}_{22}=\frac{1}{2}g^{11}\left(2\partial_{2}g_{21}-\partial_{1}g_{22}\right)+\frac{1}{2}g^{12}\partial_{2}g_{22}
-=\frac{1}{W^{2}}\left[\left(1+q^{2}\right)\left(s_{0}q+pt_{0}-qs_{0}\right)-pq\cdot{}qt_{0}\right]=\frac{pt_{0}}{W^{2}}.
+\Gamma^{1}{}_{22}=\frac{1}{2}g^{11}(2\partial_{2}g_{21}-\partial_{1}g_{22})+\frac{1}{2}g^{12}\partial_{2}g_{22}
+=\frac{1}{W^{2}}[(1+q^{2})(s_{0}q+pt_{0}-qs_{0})-pq\cdot{}qt_{0}]=\frac{pt_{0}}{W^{2}}.
 $$
 
 $\gamma=2$, $\alpha=\beta=1$:
 
 $$
-\Gamma^{2}{}_{11}=\frac{1}{2}g^{21}\partial_{1}g_{11}+\frac{1}{2}g^{22}\left(2\partial_{1}g_{12}-\partial_{2}g_{11}\right)
-=\frac{1}{W^{2}}\left[-pq\cdot{}pr_{0}+\left(1+p^{2}\right)\left(r_{0}q+ps_{0}-ps_{0}\right)\right]=\frac{qr_{0}}{W^{2}}.
+\Gamma^{2}{}_{11}=\frac{1}{2}g^{21}\partial_{1}g_{11}+\frac{1}{2}g^{22}(2\partial_{1}g_{12}-\partial_{2}g_{11})
+=\frac{1}{W^{2}}[-pq\cdot{}pr_{0}+(1+p^{2})(r_{0}q+ps_{0}-ps_{0})]=\frac{qr_{0}}{W^{2}}.
 $$
 
 $\gamma=2$, $\alpha=1$, $\beta=2$ (对称地 $\Gamma^{2}{}_{21}=\Gamma^{2}{}_{12}$):
 
 $$
-\Gamma^{2}{}_{12}=\frac{1}{2}g^{21}\left(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12}\right)+\frac{1}{2}g^{22}\partial_{1}g_{22}
-=\frac{1}{W^{2}}\left[-pq\cdot{}ps_{0}+\left(1+p^{2}\right)qs_{0}\right]=\frac{qs_{0}}{W^{2}}.
+\Gamma^{2}{}_{12}=\frac{1}{2}g^{21}(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12})+\frac{1}{2}g^{22}\partial_{1}g_{22}
+=\frac{1}{W^{2}}[-pq\cdot{}ps_{0}+(1+p^{2})qs_{0}]=\frac{qs_{0}}{W^{2}}.
 $$
 
 $\gamma=2$, $\alpha=\beta=2$:
 
 $$
-\Gamma^{2}{}_{22}=\frac{1}{2}g^{21}\left(2\partial_{2}g_{21}-\partial_{1}g_{22}\right)+\frac{1}{2}g^{22}\partial_{2}g_{22}
-=\frac{1}{W^{2}}\left[-pq\left(s_{0}q+pt_{0}-qs_{0}\right)+\left(1+p^{2}\right)qt_{0}\right]=\frac{qt_{0}}{W^{2}}.
+\Gamma^{2}{}_{22}=\frac{1}{2}g^{21}(2\partial_{2}g_{21}-\partial_{1}g_{22})+\frac{1}{2}g^{22}\partial_{2}g_{22}
+=\frac{1}{W^{2}}[-pq(s_{0}q+pt_{0}-qs_{0})+(1+p^{2})qt_{0}]=\frac{qt_{0}}{W^{2}}.
 $$
 
 $\blacksquare$
@@ -406,11 +406,11 @@ $$
 其中第二式的两个 $\Gamma^{\sigma}{}_{\beta\alpha}b^{\xi}{}_{\sigma}$ 与 $\Gamma^{\sigma}{}_{\alpha\beta}b^{\xi}{}_{\sigma}$ 相消, 而 $b^{\sigma}{}_{\alpha}=b_{\alpha\tau}g^{\tau\sigma}$ 与 $b^{\sigma}{}_{\beta}=b_{\beta\tau}g^{\tau\sigma}$. 由于哑指标改名不改变求和, 上两式的右端分别就是 (I) 与 (II) 的左端, 故
 
 $$
-\left(\mathrm{I}\right)\text{对一切}\alpha,\beta,\gamma\text{成立}\Leftrightarrow\nabla_{\gamma}b_{\alpha\beta}\text{关于}\gamma,\beta\text{对称},
+(\mathrm{I})\text{对一切}\alpha,\beta,\gamma\text{成立}rightarrow\nabla_{\gamma}b_{\alpha\beta}\text{关于}\gamma,\beta\text{对称},
 $$
 
 $$
-\left(\mathrm{II}\right)\text{对一切}\alpha,\beta,\xi\text{成立}\Leftrightarrow\nabla_{\beta}b^{\xi}{}_{\alpha}\text{关于}\alpha,\beta\text{对称}.
+(\mathrm{II})\text{对一切}\alpha,\beta,\xi\text{成立}rightarrow\nabla_{\beta}b^{\xi}{}_{\alpha}\text{关于}\alpha,\beta\text{对称}.
 $$
 
 再证 $\nabla{}b$ 本来就关于 $b$ 的两个下标对称. 由 $b_{\alpha\beta}=b_{\beta\alpha}$ 与 $\Gamma^{\sigma}{}_{\beta\gamma}=\Gamma^{\sigma}{}_{\gamma\beta}$, 在 $\nabla_{\gamma}b_{\alpha\beta}$ 的定义中交换 $\alpha,\beta$ 得
@@ -421,7 +421,7 @@ $$
 =\nabla_{\gamma}b_{\beta\alpha}.
 $$
 
-因此 $\left(\mathrm{I}\right)$ 等价于说 $\nabla{}b$ 三个下标两两对称, 即 $\nabla_{\gamma}b_{\alpha\beta}$ 关于全部下标对称.
+因此 $(\mathrm{I})$ 等价于说 $\nabla{}b$ 三个下标两两对称, 即 $\nabla_{\gamma}b_{\alpha\beta}$ 关于全部下标对称.
 
 最后证提升指标不改变对称性. 由 $\nabla_{\gamma}g^{\xi\sigma}=0$, 其中 $\nabla_{\gamma}g^{\xi\sigma}:=\partial_{\gamma}g^{\xi\sigma}+\Gamma^{\xi}{}_{\tau\gamma}g^{\tau\sigma}+\Gamma^{\sigma}{}_{\tau\gamma}g^{\xi\tau}$. 事实上对 $g_{\alpha\tau}g^{\tau\sigma}=\delta^{\sigma}{}_{\alpha}$ 求导得
 
@@ -432,13 +432,13 @@ $$
 代入 $\partial_{\gamma}g_{\mu\nu}=\Gamma_{\mu\gamma\nu}+\Gamma_{\nu\gamma\mu}$ (**推导 2.7.1 (Christoffel 符号由第一基本形式确定)**) 得
 
 $$
-\partial_{\gamma}g^{\tau\sigma}=-g^{\tau\mu}g^{\sigma\nu}\left(\Gamma_{\mu\gamma\nu}+\Gamma_{\nu\gamma\mu}\right)=-\Gamma^{\sigma}{}_{\gamma\mu}g^{\tau\mu}-\Gamma^{\tau}{}_{\gamma\nu}g^{\sigma\nu},
+\partial_{\gamma}g^{\tau\sigma}=-g^{\tau\mu}g^{\sigma\nu}(\Gamma_{\mu\gamma\nu}+\Gamma_{\nu\gamma\mu})=-\Gamma^{\sigma}{}_{\gamma\mu}g^{\tau\mu}-\Gamma^{\tau}{}_{\gamma\nu}g^{\sigma\nu},
 $$
 
 即 $\nabla_{\gamma}g^{\tau\sigma}=0$. 于是由乘积法则
 
 $$
-\nabla_{\gamma}b^{\xi}{}_{\alpha}=\nabla_{\gamma}\left(b_{\alpha\sigma}g^{\sigma\xi}\right)=g^{\sigma\xi}\nabla_{\gamma}b_{\alpha\sigma}+b_{\alpha\sigma}\nabla_{\gamma}g^{\sigma\xi}=g^{\sigma\xi}\nabla_{\gamma}b_{\alpha\sigma}.\quad\left(\mathrm{B}\right)
+\nabla_{\gamma}b^{\xi}{}_{\alpha}=\nabla_{\gamma}(b_{\alpha\sigma}g^{\sigma\xi})=g^{\sigma\xi}\nabla_{\gamma}b_{\alpha\sigma}+b_{\alpha\sigma}\nabla_{\gamma}g^{\sigma\xi}=g^{\sigma\xi}\nabla_{\gamma}b_{\alpha\sigma}.\quad(\mathrm{B})
 $$
 
 若 $\nabla{}b$ 全对称, 则 $\nabla_{\beta}b_{\alpha\sigma}=\nabla_{\alpha}b_{\beta\sigma}$; 用 (B),
