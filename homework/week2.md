@@ -57,37 +57,10 @@
 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 以弧长为参数, $P_0=\boldsymbol{r}(0)$, $P=\boldsymbol{r}(s)$, $s\to0$; $l$ 是过 $P_0$, 方向为 $\boldsymbol{t}(0)$ 的直线. 点到直线的距离为
 
 $$
-d(P,l)=|(\boldsymbol{r}(s)-\boldsymbol{r}(0))\wedge\boldsymbol{t}(0)|.
+d(P,l)=|(\boldsymbol{r}(s)-\boldsymbol{r}(0))\wedge\boldsymbol{t}(0)|.\tag{1.16-1}
 $$
 
-由 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ (**定义 1.5.3 (曲率与主法向量)**, **定义 1.5.6 (空间 Frenet 方程)**) 作 Taylor 展开,
-
-$$
-\boldsymbol{r}(s)=\boldsymbol{r}(0)+s\boldsymbol{t}(0)+\frac{s^{2}}{2}\kappa(0)\boldsymbol{n}(0)+O(s^{3}).
-$$
-
-代入上式, 用 $\boldsymbol{t}\wedge\boldsymbol{t}=\boldsymbol0$ 与 $\boldsymbol{n}\wedge\boldsymbol{t}=-\boldsymbol{b}$ (**定义 1.5.5 (副法向量与 Frenet 标架)**),
-
-$$
-(\boldsymbol{r}(s)-\boldsymbol{r}(0))\wedge\boldsymbol{t}(0)
-=\frac{s^{2}}{2}\kappa(0)(-\boldsymbol{b}(0))+O(s^{3}),
-$$
-
-由 $|\boldsymbol{b}|=1$ 得 $d(P,l)=\frac{s^{2}}{2}\kappa(0)+O(s^{3})$. 又 $|\boldsymbol{t}|=1$, 故
-
-$$
-d(P_0,P)=|\boldsymbol{r}(s)-\boldsymbol{r}(0)|=|s\boldsymbol{t}(0)+O(s^{2})|=s+O(s^{2}),
-$$
-
-即 $d^{2}(P_0,P)=s^{2}+O(s^{3})$. 于是
-
-$$
-\frac{2d(P,l)}{d^{2}(P_0,P)}
-=\frac{s^{2}\kappa(0)+O(s^{3})}{s^{2}+O(s^{3})}
-=\kappa(0)(1+O(s))\longrightarrow\kappa(0)=\kappa(P_0).
-$$
-
-$\blacksquare$
+由**定义 1.5.6 (空间 Frenet 方程)** 有 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$. 作 Taylor 展开, $\boldsymbol{r}(s)=\boldsymbol{r}(0)+s\boldsymbol{t}(0)+\frac{s^{2}}{2}\kappa(0)\boldsymbol{n}(0)+O(s^{3})$. 代入式 (1.16-1), 依据**定义 1.5.5 (副法向量与 Frenet 标架)**, 有 $\boldsymbol{t}\wedge\boldsymbol{t}=\boldsymbol0$ 与 $\boldsymbol{n}\wedge\boldsymbol{t}=-\boldsymbol{b}$. 则 $(\boldsymbol{r}(s)-\boldsymbol{r}(0))\wedge\boldsymbol{t}(0)=\frac{s^{2}}{2}\kappa(0)(-\boldsymbol{b}(0))+O(s^{3})$, 由 $|\boldsymbol{b}|=1$ 得 $d(P,l)=\frac{s^{2}}{2}\kappa(0)+O(s^{3})$. 又 $|\boldsymbol{t}|=1$, 故 $d(P_0,P)=|\boldsymbol{r}(s)-\boldsymbol{r}(0)|=|s\boldsymbol{t}(0)+O(s^{2})|=s+O(s^{2})$, 即 $d^{2}(P_0,P)=s^{2}+O(s^{3})$. 于是 $\frac{2d(P,l)}{d^{2}(P_0,P)}=\frac{s^{2}\kappa(0)+O(s^{3})}{s^{2}+O(s^{3})}=\kappa(0)(1+O(s))\longrightarrow\kappa(0)=\kappa(P_0)$. $\blacksquare$
 
 ## 1.17 (满足 $\tau=c\kappa$ 的一般螺旋线)
 
@@ -95,41 +68,7 @@ $\blacksquare$
 
 ### 解答 1.17
 
-设 $\{\boldsymbol{t},\boldsymbol{n},\boldsymbol{b}\}$ 为 Frenet 标架 (**定义 1.5.5 (副法向量与 Frenet 标架)**), $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$ (**定义 1.5.6 (空间 Frenet 方程)**). 令
-
-$$
-\boldsymbol{v}:=\frac{c\boldsymbol{t}+\boldsymbol{b}}{\sqrt{1+c^{2}}},
-$$
-
-它是单位向量. 沿弧长求导, 代入 $\tau=c\kappa$,
-
-$$
-\dot{\boldsymbol{v}}=\frac{c\kappa\boldsymbol{n}-\tau\boldsymbol{n}}{\sqrt{1+c^{2}}}
-=\frac{(c\kappa-\tau)\boldsymbol{n}}{\sqrt{1+c^{2}}}=\boldsymbol0,
-$$
-
-故 $\boldsymbol{v}$ 是常向量. 又
-
-$$
-\lang\boldsymbol{t},\boldsymbol{v}\rang
-=\frac{c\lang\boldsymbol{t},\boldsymbol{t}\rang+\lang\boldsymbol{t},\boldsymbol{b}\rang}{\sqrt{1+c^{2}}}
-=\frac{c}{\sqrt{1+c^{2}}},
-$$
-
-即切向量 $\boldsymbol{t}$ 与固定方向 $\boldsymbol{v}$ 的夹角恒定.
-
-反之, 设 $\boldsymbol{t}$ 与某个定常单位向量 $\boldsymbol{v}$ 的夹角 $\alpha$ 恒定. 由 $\lang\boldsymbol{t},\boldsymbol{v}\rang\equiv\cos\alpha$ 求导得 $\lang\kappa\boldsymbol{n},\boldsymbol{v}\rang=0$, 即 $\boldsymbol{v}\perp\boldsymbol{n}$, 故 $\boldsymbol{v}$ 落在 $\mathrm{span}\{\boldsymbol{t},\boldsymbol{b}\}$ 内, 可写为 $\boldsymbol{v}=\lambda\boldsymbol{t}+\mu\boldsymbol{b}$, $\lambda$, $\mu$ 为常数. 求导并用 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$,
-
-$$
-\boldsymbol0=\dot{\boldsymbol{v}}=\lambda\kappa\boldsymbol{n}-\mu\tau\boldsymbol{n}
-=(\lambda\kappa-\mu\tau)\boldsymbol{n},
-$$
-
-由 $\boldsymbol{n}\ne\boldsymbol0$ 得 $\lambda\kappa=\mu\tau$. 若 $\mu\ne0$, 则 $\tau=\frac{\lambda}{\mu}\kappa$, 即 $\frac{\tau}{\kappa}$ 为常数 $c=\frac{\lambda}{\mu}$; 若 $\mu=0$, 则 $\lambda\ne0$ 且 $\kappa\equiv0$, 与 $\kappa>0$ 矛盾.
-
-故满足 $\tau=c\kappa$ 的曲线恰为切向量与固定方向成定角的一般螺旋线, 常数 $c=\frac{\tau}{\kappa}$.
-
-$\blacksquare$
+已知满足 $\tau=c\kappa$ ($c$ 为常数, $\kappa>0$) 的曲线为一般螺旋线, 故只需证明曲线的切向量 $\boldsymbol{t}$ 与一个固定方向 $\boldsymbol{v}$ 的夹角恒定. 令 $\boldsymbol{v}=c\boldsymbol{t}+\boldsymbol{b}$. 沿弧长求导, 代入 $\tau=c\kappa$: $\dot{\boldsymbol{v}}=c\kappa\boldsymbol{n}-\tau\boldsymbol{n}=\boldsymbol0$, 故 $\boldsymbol{v}$ 是常向量. 又 $\lang\boldsymbol{t},\boldsymbol{v}\rang=c\lang\boldsymbol{t},\boldsymbol{t}\rang+\lang\boldsymbol{t},\boldsymbol{b}\rang=c$, 即切向量 $\boldsymbol{t}$ 与固定方向 $\boldsymbol{v}$ 的夹角恒定. $\blacksquare$
 
 ## 1.19 (旋转向量)
 
@@ -137,37 +76,7 @@ $\blacksquare$
 
 ### 解答 1.19
 
-设 $\{\boldsymbol{t},\boldsymbol{n},\boldsymbol{b}\}$ 为 Frenet 标架 (**定义 1.5.5 (副法向量与 Frenet 标架)**), $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$ (**定义 1.5.6 (空间 Frenet 方程)**). 断言
-
-$$
-\boldsymbol{v}(s)=\tau(s)\boldsymbol{t}(s)+\kappa(s)\boldsymbol{b}(s).
-$$
-
-逐式验证. 用 $\boldsymbol{t}\wedge\boldsymbol{t}=\boldsymbol0$, $\boldsymbol{b}\wedge\boldsymbol{t}=\boldsymbol{n}$, $\boldsymbol{t}\wedge\boldsymbol{b}=-\boldsymbol{n}$, $\boldsymbol{b}\wedge\boldsymbol{n}=-\boldsymbol{t}$:
-
-$$
-\boldsymbol{v}\wedge\boldsymbol{t}=(\tau\boldsymbol{t}+\kappa\boldsymbol{b})\wedge\boldsymbol{t}=\kappa(\boldsymbol{b}\wedge\boldsymbol{t})=\kappa\boldsymbol{n}=\dot{\boldsymbol{t}},
-$$
-
-$$
-\boldsymbol{v}\wedge\boldsymbol{n}=\tau(\boldsymbol{t}\wedge\boldsymbol{n})+\kappa(\boldsymbol{b}\wedge\boldsymbol{n})=\tau\boldsymbol{b}-\kappa\boldsymbol{t}=\dot{\boldsymbol{n}},
-$$
-
-$$
-\boldsymbol{v}\wedge\boldsymbol{b}=\tau(\boldsymbol{t}\wedge\boldsymbol{b})=\tau(-\boldsymbol{n})=-\tau\boldsymbol{n}=\dot{\boldsymbol{b}}.
-$$
-
-三式全部成立.
-
-唯一性. 设 $\boldsymbol{v}=\alpha\boldsymbol{t}+\beta\boldsymbol{n}+\gamma\boldsymbol{b}$ 也满足三式. 由 $\boldsymbol{v}\wedge\boldsymbol{t}=\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$ 与 $\boldsymbol{t}\wedge\boldsymbol{t}=\boldsymbol0$, $\boldsymbol{n}\wedge\boldsymbol{t}=-\boldsymbol{b}$, $\boldsymbol{b}\wedge\boldsymbol{t}=\boldsymbol{n}$,
-
-$$
-\boldsymbol{v}\wedge\boldsymbol{t}=\alpha\boldsymbol0+\beta(-\boldsymbol{b})+\gamma\boldsymbol{n}=-\beta\boldsymbol{b}+\gamma\boldsymbol{n}=\kappa\boldsymbol{n},
-$$
-
-故 $\beta=0$, $\gamma=\kappa$. 再由 $\boldsymbol{v}\wedge\boldsymbol{b}=\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$ 与 $\boldsymbol{t}\wedge\boldsymbol{b}=-\boldsymbol{n}$ 得 $-\alpha\boldsymbol{n}=-\tau\boldsymbol{n}$, 故 $\alpha=\tau$. 于是 $\boldsymbol{v}=\tau\boldsymbol{t}+\kappa\boldsymbol{b}$, 唯一.
-
-$\blacksquare$
+设 $\boldsymbol{v}=\alpha\boldsymbol{t}+\beta\boldsymbol{n}+\gamma\boldsymbol{b}$ 满足三式. 由**定义 1.5.6 (空间 Frenet 方程)** 有 $\boldsymbol{v}\wedge\boldsymbol{t}=\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, 则 $\boldsymbol{v}\wedge\boldsymbol{t}=\alpha\boldsymbol0+\beta(-\boldsymbol{b})+\gamma\boldsymbol{n}=-\beta\boldsymbol{b}+\gamma\boldsymbol{n}=\kappa\boldsymbol{n}$, 故 $\beta=0$, $\gamma=\kappa$. 再由 $\boldsymbol{v}\wedge\boldsymbol{b}=\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$ 得 $-\alpha\boldsymbol{n}=-\tau\boldsymbol{n}$, 故 $\alpha=\tau$. 于是 $\boldsymbol{v}=\tau\boldsymbol{t}+\kappa\boldsymbol{b}$. $\blacksquare$
 
 ## 1.20 (两条曲线合同的判定)
 
@@ -175,7 +84,7 @@ $\blacksquare$
 
 ### 解答 1.20
 
-两曲线合同即相差 $E^{3}$ 的一个等距变换. 由**定理 1.5.9 (空间曲线基本定理)**, 只需二者有相同的曲率与挠率; 曲率与挠率按**命题 1.5.10 (一般参数下的曲率与挠率公式)** 计算. 曲线 $\boldsymbol{r}$. 求导: $\boldsymbol{r}'=(1+\sqrt3\cos{}t,-2\sin{}t,\sqrt3-\cos{}t)$, $\boldsymbol{r}''=(-\sqrt3\sin{}t,-2\cos{}t,\sin{}t)$, $\boldsymbol{r}'''=(-\sqrt3\cos{}t,2\sin{}t,\cos{}t)$. 于是 $v^{2}=(1+\sqrt3\cos{}t)^{2}+4\sin^{2}t+(\sqrt3-\cos{}t)^{2}=8$, $v=2\sqrt2$, $\boldsymbol{r}'\wedge\boldsymbol{r}''=(-2+2\sqrt3\cos{}t,-4\sin{}t,-2\cos{}t-2\sqrt3)$, $w^{2}=(-2+2\sqrt3\cos{}t)^{2}+16\sin^{2}t+(-2\cos{}t-2\sqrt3)^{2}=32$, $w=4\sqrt2$, $(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')=\det\begin{bmatrix}1+\sqrt3\cos{}t&-2\sin{}t&\sqrt3-\cos{}t\\-\sqrt3\sin{}t&-2\cos{}t&\sin{}t\\-\sqrt3\cos{}t&2\sin{}t&\cos{}t\end{bmatrix}=-8$. 故 $\kappa=\frac{w}{v^{3}}=\frac{4\sqrt2}{16\sqrt2}=\frac{1}{4}$, $\tau=\frac{(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')}{w^{2}}=\frac{-8}{32}=-\frac{1}{4}$. $\blacksquare$ 曲线 $\widetilde{\boldsymbol{r}}$. 求导: $\widetilde{\boldsymbol{r}}'=(-\sin\frac{t}{2},\cos\frac{t}{2},-1)$, $\widetilde{\boldsymbol{r}}''=(-\frac{1}{2}\cos\frac{t}{2},-\frac{1}{2}\sin\frac{t}{2},0)$, $\widetilde{\boldsymbol{r}}'''=(\frac{1}{4}\sin\frac{t}{2},-\frac{1}{4}\cos\frac{t}{2},0)$. 于是 $\widetilde{v}^{2}=\sin^{2}\frac{t}{2}+\cos^{2}\frac{t}{2}+1=2$, $\widetilde{v}=\sqrt2$, $\widetilde{\boldsymbol{r}}'\wedge\widetilde{\boldsymbol{r}}''=(-\frac{1}{2}\sin\frac{t}{2},\frac{1}{2}\cos\frac{t}{2},\frac{1}{2})$, $\widetilde{w}^{2}=\frac{1}{4}(\sin^{2}\frac{t}{2}+\cos^{2}\frac{t}{2})+\frac{1}{4}=\frac{1}{2}$, $\widetilde{w}=\frac{1}{\sqrt2}$, $(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}''')=\lang\widetilde{\boldsymbol{r}}'\wedge\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}'''\rang=-\frac{1}{8}$. 故 $\widetilde{\kappa}=\frac{\widetilde{w}}{\widetilde{v}^{3}}=\frac{1/\sqrt2}{2\sqrt2}=\frac{1}{4}$, $\widetilde{\tau}=\frac{-1/8}{1/2}=-\frac{1}{4}$. $\blacksquare$
+两曲线合同即相差 $E^{3}$ 的一个等距变换. 由**定理 1.5.9 (空间曲线基本定理)**, 只需二者有相同的曲率与挠率; 曲率与挠率按**命题 1.5.10 (一般参数下的曲率与挠率公式)** 计算. 曲线 $\boldsymbol{r}$. 求导: $\boldsymbol{r}'=(1+\sqrt3\cos{}t,-2\sin{}t,\sqrt3-\cos{}t)$, $\boldsymbol{r}''=(-\sqrt3\sin{}t,-2\cos{}t,\sin{}t)$, $\boldsymbol{r}'''=(-\sqrt3\cos{}t,2\sin{}t,\cos{}t)$. 于是 $v^{2}=8$, $v=2\sqrt2$, $\boldsymbol{r}'\wedge\boldsymbol{r}''=(-2+2\sqrt3\cos{}t,-4\sin{}t,-2\cos{}t-2\sqrt3)$, $w^{2}=32$, $w=4\sqrt2$, $(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')=-8$. 故 $\kappa=\frac{w}{v^{3}}=\frac{1}{4}$, $\tau=\frac{(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')}{w^{2}}=-\frac{1}{4}$. $\blacksquare$ 曲线 $\widetilde{\boldsymbol{r}}$. 求导: $\widetilde{\boldsymbol{r}}'=(-\sin\frac{t}{2},\cos\frac{t}{2},-1)$, $\widetilde{\boldsymbol{r}}''=(-\frac{1}{2}\cos\frac{t}{2},-\frac{1}{2}\sin\frac{t}{2},0)$, $\widetilde{\boldsymbol{r}}'''=(\frac{1}{4}\sin\frac{t}{2},-\frac{1}{4}\cos\frac{t}{2},0)$. 于是 $\widetilde{v}^{2}=2$, $\widetilde{v}=\sqrt2$, $\widetilde{\boldsymbol{r}}'\wedge\widetilde{\boldsymbol{r}}''=(-\frac{1}{2}\sin\frac{t}{2},\frac{1}{2}\cos\frac{t}{2},\frac{1}{2})$, $\widetilde{w}^{2}=\frac{1}{2}$, $\widetilde{w}=\frac{1}{\sqrt2}$, $(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}''')=-\frac{1}{8}$. 故 $\widetilde{\kappa}=\frac{\widetilde{w}}{\widetilde{v}^{3}}=\frac{1/\sqrt2}{2\sqrt2}=\frac{1}{4}$, $\widetilde{\tau}=\frac{(\widetilde{\boldsymbol{r}}',\widetilde{\boldsymbol{r}}'',\widetilde{\boldsymbol{r}}''')}{\widetilde{w}^{2}}=-\frac{1}{4}$. $\blacksquare$
 
 ## 2 (非平凡纽结全曲率的下确界)
 
