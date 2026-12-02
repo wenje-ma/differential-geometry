@@ -354,7 +354,7 @@ z=-\frac{1}{c}\ln\lvert\cos(cx+\alpha)\rvert+\frac{1}{c}\ln\lvert\cos(cy-\beta)\
 =\frac{1}{c}\ln\frac{\cos(cy-\beta)}{\cos(cx+\alpha)}+C,
 $$
 
-其中 $C=C_{1}+C_{2}$. 作自变量平移 $\overline{x}=x+\frac{\alpha}{c}$, $\overline{y}=y-\frac{\beta}{c}$, 则上式成为 $\frac{1}{c}\ln\frac{\cos{c\overline{y}}}{\cos{c\overline{x}}}+C$, 即除相差常数 $C$ 外具形式 $\frac{1}{a}\ln\frac{\cos{}ay}{\cos{}ax}$ ($a=c$); 常数 $c=0$ 时 $f,g$ 均为线性函数, 曲面是平面, 是极小曲面的退化情形.
+其中 $C=C_{1}+C_{2}$. 作自变量平移 $\bar{x}=x+\frac{\alpha}{c}$, $\bar{y}=y-\frac{\beta}{c}$, 则上式成为 $\frac{1}{c}\ln\frac{\cos{c\bar{y}}}{\cos{c\bar{x}}}+C$, 即除相差常数 $C$ 外具形式 $\frac{1}{a}\ln\frac{\cos{}ay}{\cos{}ax}$ ($a=c$); 常数 $c=0$ 时 $f,g$ 均为线性函数, 曲面是平面, 是极小曲面的退化情形.
 
 $\blacksquare$
 
@@ -396,13 +396,13 @@ $\blacksquare$
 
 (ii) 直纹极小曲面是平面或正螺面.
 
-设直纹面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$, $\lvert\boldsymbol{l}\rvert\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$. 记 $a:=\lang\boldsymbol{c}',\boldsymbol{l}\rang$, 取 $f(t):=\int{}a\,\mathrm{d}t$, $\widetilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$,
+设直纹面 $\boldsymbol{r}(t,u)=\boldsymbol{c}(t)+u\,\boldsymbol{l}(t)$, $\lvert\boldsymbol{l}\rvert\equiv1$, $\boldsymbol{c}'$ 与 $\boldsymbol{l}$ 线性无关 (**定义 5.4.1 (直纹面)**). 极小指由**定义 3.6.1 (平均曲率与总曲率)** 的 $H\equiv0$. 先归一化 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$. 记 $a:=\lang\boldsymbol{c}',\boldsymbol{l}\rang$, 取 $f(t):=\int{}a\,\mathrm{d}t$, $\tilde{\boldsymbol{c}}:=\boldsymbol{c}-f\boldsymbol{l}$. 由 $\lang\boldsymbol{l},\boldsymbol{l}'\rang=0$,
 
 $$
-\lang\widetilde{\boldsymbol{c}}',\boldsymbol{l}\rang=\lang\boldsymbol{c}',\boldsymbol{l}\rang-f'-f\lang\boldsymbol{l}',\boldsymbol{l}\rang=a-a=0.
+\lang\tilde{\boldsymbol{c}}',\boldsymbol{l}\rang=\lang\boldsymbol{c}',\boldsymbol{l}\rang-f'-f\lang\boldsymbol{l}',\boldsymbol{l}\rang=a-a=0.
 $$
 
-又 $\boldsymbol{r}=\widetilde{\boldsymbol{c}}+(f+u)\boldsymbol{l}$, 而 $f+u$ 与 $u$ 取遍同一范围, 直母线族不变, 故可设 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$.
+又 $\boldsymbol{r}=\tilde{\boldsymbol{c}}+(f+u)\boldsymbol{l}$, 而 $f+u$ 与 $u$ 取遍同一范围, 直母线族不变, 故可设 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$.
 
 柱面情形 $\boldsymbol{l}'\equiv\boldsymbol0$. 此时 $\boldsymbol{l}$ 为常向量, 由**例 5.4.2 (直纹面的特殊类型)** (1), 曲面是柱面; 且 $\lang\boldsymbol{c}',\boldsymbol{l}\rang=0$ 给出 $g_{12}=0$, $g_{22}=1$, $g_{11}=\lvert\boldsymbol{c}'\rvert^{2}$, 而 $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{l}'=\boldsymbol0$ 给出 $b_{22}=0$, $b_{12}=0$. 由**命题 3.6.2 (特征方程与 $H,K$)**,
 
@@ -530,10 +530,10 @@ $\blacksquare$
 
 (a) 定义参数曲面片 $S$ 的面积为 $\mathrm{Area}(S):=\int_{D}\lvert\boldsymbol{r}_u\times\boldsymbol{r}_v\rvert\mathrm{d}u\,\mathrm{d}v=\int_{D}\sqrt{g_{11}g_{22}-g_{12}^{2}}\,\mathrm{d}u\,\mathrm{d}v$. 试证明面积的定义与参数选取无关.
 
-(b) 设 $p_0=\boldsymbol{r}(u_0,v_0)$ 是参数曲面片上的一点, 且 Gauss 曲率 $K(p_0)>0$. 考虑参数区域 $D$ 中 $(u_0,v_0)$ 的球形开邻域 $B_{\delta}(u_0,v_0):=\{(u,v)\mid\sqrt{(u-u_0)^{2}+(v-v_0)^{2}}<\delta\}$. 试证明当 $\delta$ 充分小时, $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}:B_{\delta}(u_0,v_0)\to\mathbb{R}^{3}$, $(u,v)\mapsto\boldsymbol{n}(u,v)$ 是参数曲面片, 即单位球面 $S^{2}(1)$ 在点 $\boldsymbol{n}(u_0,v_0)$ 附近的参数化, 其中 $g$ 和 $\boldsymbol{n}$ 分别是参数曲面片 $S$ 的 Gauss 映射和单位法向量. 进一步证明
+(b) 设 $p_0=\boldsymbol{r}(u_0,v_0)$ 是参数曲面片上的一点, 且 Gauss 曲率 $K(p_0)>0$. 考虑参数区域 $D$ 中 $(u_0,v_0)$ 的球形开邻域 $B_{\delta}(u_0,v_0):=\{(u,v)\mid\sqrt{(u-u_0)^{2}+(v-v_0)^{2}}<\delta\}$. 试证明当 $\delta$ 充分小时, $\tilde{\boldsymbol{r}}=g\circ\boldsymbol{r}:B_{\delta}(u_0,v_0)\to\mathbb{R}^{3}$, $(u,v)\mapsto\boldsymbol{n}(u,v)$ 是参数曲面片, 即单位球面 $S^{2}(1)$ 在点 $\boldsymbol{n}(u_0,v_0)$ 附近的参数化, 其中 $g$ 和 $\boldsymbol{n}$ 分别是参数曲面片 $S$ 的 Gauss 映射和单位法向量. 进一步证明
 
 $$
-K(p_0)=\lim_{\delta\to0}\frac{\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}(u_0,v_0)))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}(u_0,v_0)))}.
+K(p_0)=\lim_{\delta\to0}\frac{\mathrm{Area}(\tilde{\boldsymbol{r}}(B_{\delta}(u_0,v_0)))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}(u_0,v_0)))}.
 $$
 
 ### 解答 5
@@ -544,17 +544,17 @@ $$
 \lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert^{2}=\lvert\boldsymbol{r}_{u}\rvert^{2}\lvert\boldsymbol{r}_{v}\rvert^{2}-\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\rang^{2}=g_{11}g_{22}-g_{12}^{2}=\det(g_{\alpha\beta}),
 $$
 
-故 $\mathrm{Area}(S)=\int_{D}\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v$ (面积微元的来处即参数小矩形经 $\boldsymbol{r}$ 的像为以 $\boldsymbol{r}_{u}\mathrm{d}u$, $\boldsymbol{r}_{v}\mathrm{d}v$ 为邻边的平行四边形, 其面积为 $\lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert\mathrm{d}u\,\mathrm{d}v$). 设 $(\widetilde{u},\widetilde{v})$ 是另一组参数, 由链式法则 $\widetilde{\boldsymbol{r}}_{\alpha}=\boldsymbol{r}_{\varepsilon}\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}$, 故由**命题 2.3.2 (第一基本形式与参数选取无关)**,
+故 $\mathrm{Area}(S)=\int_{D}\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v$ (面积微元的来处即参数小矩形经 $\boldsymbol{r}$ 的像为以 $\boldsymbol{r}_{u}\mathrm{d}u$, $\boldsymbol{r}_{v}\mathrm{d}v$ 为邻边的平行四边形, 其面积为 $\lvert\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}\rvert\mathrm{d}u\,\mathrm{d}v$). 设 $(\tilde{u},\tilde{v})$ 是另一组参数, 由链式法则 $\tilde{\boldsymbol{r}}_{\alpha}=\boldsymbol{r}_{\varepsilon}\frac{\partial{}u^{\varepsilon}}{\partial\tilde{u}^{\alpha}}$, 故由**命题 2.3.2 (第一基本形式与参数选取无关)**,
 
 $$
-\widetilde{\mathrm{I}}=\mathrm{I},\quad\text{即}\quad(\widetilde{g}_{\alpha\beta})=\boldsymbol{J}^{\top}(g_{\varepsilon\tau})\boldsymbol{J},\quad
-\boldsymbol{J}:=(\frac{\partial{}u^{\varepsilon}}{\partial\widetilde{u}^{\alpha}}).
+\tilde{\mathrm{I}}=\mathrm{I},\quad\text{即}\quad(\tilde{g}_{\alpha\beta})=\boldsymbol{J}^{\top}(g_{\varepsilon\tau})\boldsymbol{J},\quad
+\boldsymbol{J}:=(\frac{\partial{}u^{\varepsilon}}{\partial\tilde{u}^{\alpha}}).
 $$
 
-取行列式得 $\det(\widetilde{g}_{\alpha\beta})=(\det\boldsymbol{J})^{2}\det(g_{\alpha\beta})$, 而换元公式 $\mathrm{d}u\,\mathrm{d}v=\lvert\det\boldsymbol{J}\rvert\mathrm{d}\widetilde{u}\,\mathrm{d}\widetilde{v}$, 故
+取行列式得 $\det(\tilde{g}_{\alpha\beta})=(\det\boldsymbol{J})^{2}\det(g_{\alpha\beta})$, 而换元公式 $\mathrm{d}u\,\mathrm{d}v=\lvert\det\boldsymbol{J}\rvert\mathrm{d}\tilde{u}\,\mathrm{d}\tilde{v}$, 故
 
 $$
-\sqrt{\det(\widetilde{g}_{\alpha\beta})}\,\mathrm{d}\widetilde{u}\,\mathrm{d}\widetilde{v}
+\sqrt{\det(\tilde{g}_{\alpha\beta})}\,\mathrm{d}\tilde{u}\,\mathrm{d}\tilde{v}
 =\lvert\det\boldsymbol{J}\rvert\sqrt{\det(g_{\alpha\beta})}\cdot\frac{1}{\lvert\det\boldsymbol{J}\rvert}\,\mathrm{d}u\,\mathrm{d}v
 =\sqrt{\det(g_{\alpha\beta})}\,\mathrm{d}u\,\mathrm{d}v,
 $$
@@ -563,7 +563,7 @@ $$
 
 $\blacksquare$
 
-(b) $\widetilde{\boldsymbol{r}}=g\circ\boldsymbol{r}$ 是参数曲面片及极限公式. 先证正则性. 由**定义 2.6.1 (Weingarten 变换/形状算子)**, $\boldsymbol{n}_{\alpha}=\partial_{\alpha}\boldsymbol{n}=-\mathrm{d}\boldsymbol{n}(\boldsymbol{r}_{\alpha})=-W(\boldsymbol{r}_{\alpha})=-b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$, 故 $\boldsymbol{n}_{\alpha}$ 在基 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 下的系数矩阵为 $(-b^{\beta}{}_{\alpha})$, 得
+(b) $\tilde{\boldsymbol{r}}=g\circ\boldsymbol{r}$ 是参数曲面片及极限公式. 先证正则性. 由**定义 2.6.1 (Weingarten 变换/形状算子)**, $\boldsymbol{n}_{\alpha}=\partial_{\alpha}\boldsymbol{n}=-\mathrm{d}\boldsymbol{n}(\boldsymbol{r}_{\alpha})=-W(\boldsymbol{r}_{\alpha})=-b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$, 故 $\boldsymbol{n}_{\alpha}$ 在基 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 下的系数矩阵为 $(-b^{\beta}{}_{\alpha})$, 得
 
 $$
 \boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=(b^{1}{}_{1}b^{2}{}_{2}-b^{2}{}_{1}b^{1}{}_{2})\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}
@@ -576,26 +576,26 @@ $$
 \boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=K\,\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}.
 $$
 
-在 $(u_{0},v_{0})$ 处 $K(p_{0})>0$, 而 $K$ 连续, 故存在 $\delta_{0}>0$ 使 $K>0$ 于 $B_{\delta_{0}}(u_{0},v_{0})$. 在该邻域内 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$ 且 $K\ne0$, 故 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\ne\boldsymbol0$, 即 $\boldsymbol{n}_{1},\boldsymbol{n}_{2}$ 线性无关; 由**定义 2.1.1 (参数曲面)**, $\widetilde{\boldsymbol{r}}:(u,v)\mapsto\boldsymbol{n}(u,v)$ 是正则参数曲面片. 又 $\lvert\boldsymbol{n}\rvert=1$, 故 $\widetilde{\boldsymbol{r}}$ 取值于 $S^{2}(1)$, 是单位球面在 $\boldsymbol{n}(u_{0},v_{0})$ 附近的参数化.
+在 $(u_{0},v_{0})$ 处 $K(p_{0})>0$, 而 $K$ 连续, 故存在 $\delta_{0}>0$ 使 $K>0$ 于 $B_{\delta_{0}}(u_{0},v_{0})$. 在该邻域内 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$ 且 $K\ne0$, 故 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\ne\boldsymbol0$, 即 $\boldsymbol{n}_{1},\boldsymbol{n}_{2}$ 线性无关; 由**定义 2.1.1 (参数曲面)**, $\tilde{\boldsymbol{r}}:(u,v)\mapsto\boldsymbol{n}(u,v)$ 是正则参数曲面片. 又 $\lvert\boldsymbol{n}\rvert=1$, 故 $\tilde{\boldsymbol{r}}$ 取值于 $S^{2}(1)$, 是单位球面在 $\boldsymbol{n}(u_{0},v_{0})$ 附近的参数化.
 
-再证极限公式. 由 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=K\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}$ 与 (a) 中面积微元, 像 $\widetilde{\boldsymbol{r}}(B_{\delta})$ 的面积为
+再证极限公式. 由 $\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}=K\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}$ 与 (a) 中面积微元, 像 $\tilde{\boldsymbol{r}}(B_{\delta})$ 的面积为
 
 $$
-\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}))=\int_{B_{\delta}}\lvert\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\rvert\mathrm{d}u\,\mathrm{d}v
+\mathrm{Area}(\tilde{\boldsymbol{r}}(B_{\delta}))=\int_{B_{\delta}}\lvert\boldsymbol{n}_{1}\wedge\boldsymbol{n}_{2}\rvert\mathrm{d}u\,\mathrm{d}v
 =\int_{B_{\delta}}K\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v,
 $$
 
 其中 $K>0$ 于 $B_{\delta}$ 已取 $\delta<\delta_{0}$. 原像的面积为 $\mathrm{Area}(\boldsymbol{r}(B_{\delta}))=\int_{B_{\delta}}\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v$, 故
 
 $$
-\frac{\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}))}
+\frac{\mathrm{Area}(\tilde{\boldsymbol{r}}(B_{\delta}))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}))}
 =\frac{\int_{B_{\delta}}K\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v}{\int_{B_{\delta}}\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v}.
 $$
 
 右端是以 $\lvert\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\rvert\mathrm{d}u\,\mathrm{d}v$ 为权的 $K$ 在 $B_{\delta}$ 上的加权平均; 权函数连续且正, $K$ 连续, 而 $B_{\delta}$ 收缩到 $(u_{0},v_{0})$, 故该加权平均当 $\delta\to0$ 时趋于 $K(u_{0},v_{0})=K(p_{0})$, 即
 
 $$
-K(p_{0})=\lim_{\delta\to0}\frac{\mathrm{Area}(\widetilde{\boldsymbol{r}}(B_{\delta}(u_0,v_0)))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}(u_0,v_0)))}.
+K(p_{0})=\lim_{\delta\to0}\frac{\mathrm{Area}(\tilde{\boldsymbol{r}}(B_{\delta}(u_0,v_0)))}{\mathrm{Area}(\boldsymbol{r}(B_{\delta}(u_0,v_0)))}.
 $$
 
 $\blacksquare$

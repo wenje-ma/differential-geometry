@@ -100,114 +100,114 @@ $\blacksquare$
 
 ## 1.2 (参数变换下第一, 第二基本形式与 Christoffel 符号的变换规律)
 
-设曲面 $S:\boldsymbol{r}(u^{1},u^{2})$ 有参数变换 $u^{\alpha}=u^{\alpha}(\widetilde{u}^{1},\widetilde{u}^{2})$, $\alpha=1,2$. 记
+设曲面 $S:\boldsymbol{r}(u^{1},u^{2})$ 有参数变换 $u^{\alpha}=u^{\alpha}(\tilde{u}^{1},\tilde{u}^{2})$, $\alpha=1,2$. 记
 
 $$
-a^{\alpha}_{i}=\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}},\quad\widetilde{a}^{i}_{\alpha}=\frac{\partial\widetilde{u}^{i}}{\partial{}u^{\alpha}}\quad(1\le\alpha,i\le2),
+a^{\alpha}_{i}=\frac{\partial{}u^{\alpha}}{\partial\tilde{u}^{i}},\quad\tilde{a}^{i}_{\alpha}=\frac{\partial\tilde{u}^{i}}{\partial{}u^{\alpha}}\quad(1\le\alpha,i\le2),
 $$
 
-$S$ 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下的第一, 第二基本形式的系数为 $\widetilde{g}_{ij}$, $\widetilde{b}_{ij}$, 证明:
+$S$ 在参数 $(\tilde{u}^{1},\tilde{u}^{2})$ 下的第一, 第二基本形式的系数为 $\tilde{g}_{ij}$, $\tilde{b}_{ij}$, 证明:
 
-(1) $\widetilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $\widetilde{b}_{ij}=b_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $g^{\alpha\beta}=\widetilde{g}^{ij}a^{\alpha}_{i}a^{\beta}_{j}$;
+(1) $\tilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $\tilde{b}_{ij}=b_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$, $g^{\alpha\beta}=\tilde{g}^{ij}a^{\alpha}_{i}a^{\beta}_{j}$;
 
-(2) $\widetilde\Gamma^{k}_{ij}=\Gamma^{\gamma}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\widetilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\alpha}_{i}}{\partial\widetilde{u}^{j}}\widetilde{a}^{k}_{\alpha}$.
+(2) $\tilde\Gamma^{k}_{ij}=\Gamma^{\gamma}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\tilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\alpha}_{i}}{\partial\tilde{u}^{j}}\tilde{a}^{k}_{\alpha}$.
 
 ### 解答 1.2
 
 (1) 由链式法则与**定义 2.7.2 (自然标架的运动方程)** 的第一式 $\partial_{\alpha}\boldsymbol{r}=\boldsymbol{r}_{\alpha}$,
 
 $$
-\boldsymbol{r}_{\widetilde{u}^{i}}=\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}}\boldsymbol{r}_{\alpha}=a^{\alpha}_{i}\boldsymbol{r}_{\alpha}.
+\boldsymbol{r}_{\tilde{u}^{i}}=\frac{\partial{}u^{\alpha}}{\partial\tilde{u}^{i}}\boldsymbol{r}_{\alpha}=a^{\alpha}_{i}\boldsymbol{r}_{\alpha}.
 $$
 
 由**定义 2.3.1 (第一基本形式)** 中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$,
 
 $$
-\widetilde{g}_{ij}=\lang\boldsymbol{r}_{\widetilde{u}^{i}},\boldsymbol{r}_{\widetilde{u}^{j}}\rang=a^{\alpha}_{i}a^{\beta}_{j}\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}.
+\tilde{g}_{ij}=\lang\boldsymbol{r}_{\tilde{u}^{i}},\boldsymbol{r}_{\tilde{u}^{j}}\rang=a^{\alpha}_{i}a^{\beta}_{j}\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}.
 $$
 
-再对 $\widetilde{u}^{j}$ 求偏导, 用乘积法则与链式法则:
+再对 $\tilde{u}^{j}$ 求偏导, 用乘积法则与链式法则:
 
 $$
-\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=\frac{\partial}{\partial\widetilde{u}^{j}}(a^{\alpha}_{i}\boldsymbol{r}_{\alpha})=\frac{\partial{}a^{\alpha}_{i}}{\partial\widetilde{u}^{j}}\boldsymbol{r}_{\alpha}+a^{\alpha}_{i}a^{\beta}_{j}\partial_{\beta}\boldsymbol{r}_{\alpha},
+\boldsymbol{r}_{\tilde{u}^{i}\tilde{u}^{j}}=\frac{\partial}{\partial\tilde{u}^{j}}(a^{\alpha}_{i}\boldsymbol{r}_{\alpha})=\frac{\partial{}a^{\alpha}_{i}}{\partial\tilde{u}^{j}}\boldsymbol{r}_{\alpha}+a^{\alpha}_{i}a^{\beta}_{j}\partial_{\beta}\boldsymbol{r}_{\alpha},
 $$
 
 代入**定义 2.7.2 (自然标架的运动方程)** 的第二式 $\partial_{\beta}\boldsymbol{r}_{\alpha}=\Gamma^{\gamma}{}_{\alpha\beta}\boldsymbol{r}_{\gamma}+b_{\alpha\beta}\boldsymbol{n}$:
 
 $$
-\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}}=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})\boldsymbol{r}_{\gamma}+a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}\boldsymbol{n}.\quad(\mathrm{A})
+\boldsymbol{r}_{\tilde{u}^{i}\tilde{u}^{j}}=(\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})\boldsymbol{r}_{\gamma}+a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}\boldsymbol{n}.\quad(\mathrm{A})
 $$
 
-因 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{n}\rang=0$, 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下用同一个单位法向 $\boldsymbol{n}$ 计算第二基本形式 (**定义 2.5.2 (第二基本形式)**) 得
+因 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{n}\rang=0$, 在参数 $(\tilde{u}^{1},\tilde{u}^{2})$ 下用同一个单位法向 $\boldsymbol{n}$ 计算第二基本形式 (**定义 2.5.2 (第二基本形式)**) 得
 
 $$
-\widetilde{b}_{ij}=\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{n}\rang=a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}.
+\tilde{b}_{ij}=\lang\boldsymbol{r}_{\tilde{u}^{i}\tilde{u}^{j}},\boldsymbol{n}\rang=a^{\alpha}_{i}a^{\beta}_{j}b_{\alpha\beta}.
 $$
 
-最后算 $g^{\alpha\beta}$. 由 $\frac{\partial{}u^{\alpha}}{\partial\widetilde{u}^{i}}\frac{\partial\widetilde{u}^{i}}{\partial{}u^{\beta}}=\delta^{\alpha}{}_{\beta}$ 得
+最后算 $g^{\alpha\beta}$. 由 $\frac{\partial{}u^{\alpha}}{\partial\tilde{u}^{i}}\frac{\partial\tilde{u}^{i}}{\partial{}u^{\beta}}=\delta^{\alpha}{}_{\beta}$ 得
 
 $$
-a^{\alpha}_{i}\widetilde{a}^{i}_{\beta}=\delta^{\alpha}{}_{\beta},\quad\widetilde{a}^{i}_{\alpha}a^{\alpha}_{j}=\delta^{i}{}_{j},
+a^{\alpha}_{i}\tilde{a}^{i}_{\beta}=\delta^{\alpha}{}_{\beta},\quad\tilde{a}^{i}_{\alpha}a^{\alpha}_{j}=\delta^{i}{}_{j},
 $$
 
-即 $A\widetilde{A}=I_{2}$ 与 $\widetilde{A}A=I_{2}$, 其中 $A=(a^{\alpha}_{i})$, $\widetilde{A}=(\widetilde{a}^{i}_{\alpha})$; 故 $\widetilde{A}=A^{-1}$. 已证的 $\widetilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$ 即矩阵等式 $\widetilde{G}=A^{\top}GA$, 于是
+即 $A\tilde{A}=I_{2}$ 与 $\tilde{A}A=I_{2}$, 其中 $A=(a^{\alpha}_{i})$, $\tilde{A}=(\tilde{a}^{i}_{\alpha})$; 故 $\tilde{A}=A^{-1}$. 已证的 $\tilde{g}_{ij}=g_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}$ 即矩阵等式 $\tilde{G}=A^{\top}GA$, 于是
 
 $$
-\widetilde{G}^{-1}=\widetilde{A}G^{-1}\widetilde{A}^{\top},\quad\text{即}\quad\widetilde{g}^{ij}=g^{\alpha\beta}\widetilde{a}^{i}_{\alpha}\widetilde{a}^{j}_{\beta}.
+\tilde{G}^{-1}=\tilde{A}G^{-1}\tilde{A}^{\top},\quad\text{即}\quad\tilde{g}^{ij}=g^{\alpha\beta}\tilde{a}^{i}_{\alpha}\tilde{a}^{j}_{\beta}.
 $$
 
-两边左乘 $A$ 右乘 $A^{\top}$ 并用 $A\widetilde{A}=I_{2}$ 得 $G^{-1}=A\widetilde{G}^{-1}A^{\top}$, 即
+两边左乘 $A$ 右乘 $A^{\top}$ 并用 $A\tilde{A}=I_{2}$ 得 $G^{-1}=A\tilde{G}^{-1}A^{\top}$, 即
 
 $$
-g^{\alpha\beta}=\widetilde{g}^{ij}a^{\alpha}_{i}a^{\beta}_{j}.
+g^{\alpha\beta}=\tilde{g}^{ij}a^{\alpha}_{i}a^{\beta}_{j}.
 $$
 
 $\blacksquare$
 
-(2) 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 中 $\Gamma^{\gamma}{}_{\alpha\beta}g_{\gamma\tau}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\rang$, 在参数 $(\widetilde{u}^{1},\widetilde{u}^{2})$ 下
+(2) 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 中 $\Gamma^{\gamma}{}_{\alpha\beta}g_{\gamma\tau}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}_{\tau}\rang$, 在参数 $(\tilde{u}^{1},\tilde{u}^{2})$ 下
 
 $$
-\widetilde\Gamma^{k}_{ij}\widetilde{g}_{k\ell}=\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\rang.
+\tilde\Gamma^{k}_{ij}\tilde{g}_{k\ell}=\lang\boldsymbol{r}_{\tilde{u}^{i}\tilde{u}^{j}},\boldsymbol{r}_{\tilde{u}^{\ell}}\rang.
 $$
 
-把 (A) 与 $\boldsymbol{r}_{\widetilde{u}^{\ell}}=a^{\sigma}_{\ell}\boldsymbol{r}_{\sigma}$ 代入右端, 用 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{r}_{\sigma}\rang=g_{\gamma\sigma}$:
+把 (A) 与 $\boldsymbol{r}_{\tilde{u}^{\ell}}=a^{\sigma}_{\ell}\boldsymbol{r}_{\sigma}$ 代入右端, 用 $\lang\boldsymbol{r}_{\gamma},\boldsymbol{r}_{\sigma}\rang=g_{\gamma\sigma}$:
 
 $$
-\lang\boldsymbol{r}_{\widetilde{u}^{i}\widetilde{u}^{j}},\boldsymbol{r}_{\widetilde{u}^{\ell}}\rang=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})a^{\sigma}_{\ell}g_{\gamma\sigma}.
+\lang\boldsymbol{r}_{\tilde{u}^{i}\tilde{u}^{j}},\boldsymbol{r}_{\tilde{u}^{\ell}}\rang=(\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})a^{\sigma}_{\ell}g_{\gamma\sigma}.
 $$
 
-又由 (1) $\widetilde{g}_{k\ell}=g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}$, 故
+又由 (1) $\tilde{g}_{k\ell}=g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}$, 故
 
 $$
-\widetilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}
-=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\sigma}a^{\sigma}_{\ell}.
+\tilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}a^{\beta}_{\ell}
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\sigma}a^{\sigma}_{\ell}.
 $$
 
-两边乘 $\widetilde{a}^{\ell}_{\theta}$ 并对 $\ell$ 求和, 用 $a^{\beta}_{\ell}\widetilde{a}^{\ell}_{\theta}=\delta^{\beta}{}_{\theta}$ 与 $a^{\sigma}_{\ell}\widetilde{a}^{\ell}_{\theta}=\delta^{\sigma}{}_{\theta}$:
+两边乘 $\tilde{a}^{\ell}_{\theta}$ 并对 $\ell$ 求和, 用 $a^{\beta}_{\ell}\tilde{a}^{\ell}_{\theta}=\delta^{\beta}{}_{\theta}$ 与 $a^{\sigma}_{\ell}\tilde{a}^{\ell}_{\theta}=\delta^{\sigma}{}_{\theta}$:
 
 $$
-\widetilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}\delta^{\beta}{}_{\theta}
-=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta},
+\tilde\Gamma^{k}_{ij}g_{\alpha\beta}a^{\alpha}_{k}\delta^{\beta}{}_{\theta}
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta},
 $$
 
 即
 
 $$
-g_{\alpha\theta}(a^{\alpha}_{k}\widetilde\Gamma^{k}_{ij})
-=(\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta}.
+g_{\alpha\theta}(a^{\alpha}_{k}\tilde\Gamma^{k}_{ij})
+=(\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\gamma}{}_{\alpha\beta})g_{\gamma\theta}.
 $$
 
 两边乘 $g^{\theta\rho}$ 并对 $\theta$ 求和, 用 $g_{\alpha\theta}g^{\theta\rho}=\delta^{\rho}{}_{\alpha}$, $g_{\gamma\theta}g^{\theta\rho}=\delta^{\rho}{}_{\gamma}$:
 
 $$
-a^{\rho}_{k}\widetilde\Gamma^{k}_{ij}=\frac{\partial{}a^{\rho}_{i}}{\partial\widetilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\rho}{}_{\alpha\beta}.
+a^{\rho}_{k}\tilde\Gamma^{k}_{ij}=\frac{\partial{}a^{\rho}_{i}}{\partial\tilde{u}^{j}}+a^{\alpha}_{i}a^{\beta}_{j}\Gamma^{\rho}{}_{\alpha\beta}.
 $$
 
-两边再乘 $\widetilde{a}^{m}_{\rho}$ 并对 $\rho$ 求和, 用 $\widetilde{a}^{m}_{\rho}a^{\rho}_{k}=\delta^{m}{}_{k}$, 并把哑指标 $m,\rho$ 改记为 $k,\gamma$:
+两边再乘 $\tilde{a}^{m}_{\rho}$ 并对 $\rho$ 求和, 用 $\tilde{a}^{m}_{\rho}a^{\rho}_{k}=\delta^{m}{}_{k}$, 并把哑指标 $m,\rho$ 改记为 $k,\gamma$:
 
 $$
-\widetilde\Gamma^{k}_{ij}=\Gamma^{\gamma}{}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\widetilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\gamma}_{i}}{\partial\widetilde{u}^{j}}\widetilde{a}^{k}_{\gamma}
-=\Gamma^{\gamma}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\widetilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\alpha}_{i}}{\partial\widetilde{u}^{j}}\widetilde{a}^{k}_{\alpha}.
+\tilde\Gamma^{k}_{ij}=\Gamma^{\gamma}{}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\tilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\gamma}_{i}}{\partial\tilde{u}^{j}}\tilde{a}^{k}_{\gamma}
+=\Gamma^{\gamma}_{\alpha\beta}a^{\alpha}_{i}a^{\beta}_{j}\tilde{a}^{k}_{\gamma}+\frac{\partial{}a^{\alpha}_{i}}{\partial\tilde{u}^{j}}\tilde{a}^{k}_{\alpha}.
 $$
 
 $\blacksquare$

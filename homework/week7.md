@@ -225,40 +225,40 @@ $$
 接着看换参数使 $g_{11}=g_{22}$. 由 (C), $\varepsilon{}g_{11}$ 与 $v$ 无关, 记 $\varepsilon{}g_{11}=\varphi(u)$; 由 (D), $\varepsilon{}g_{22}$ 与 $u$ 无关, 记 $\varepsilon{}g_{22}=\psi(v)$. 因 $\varepsilon>0$ 且 $g_{\alpha\alpha}>0$, 有 $\varphi>0$, $\psi>0$. 取新参数
 
 $$
-\widetilde{u}:=\int\sqrt{\varphi(u)}\,\mathrm{d}u,\quad\widetilde{v}:=\int\sqrt{\psi(v)}\,\mathrm{d}v,
+\tilde{u}:=\int\sqrt{\varphi(u)}\,\mathrm{d}u,\quad\tilde{v}:=\int\sqrt{\psi(v)}\,\mathrm{d}v,
 $$
 
-则 $\frac{\mathrm{d}u}{\mathrm{d}\widetilde{u}}=\frac{1}{\sqrt{\varphi}}$, $\frac{\mathrm{d}v}{\mathrm{d}\widetilde{v}}=\frac{1}{\sqrt{\psi}}$. 由 $\boldsymbol{r}_{\widetilde{u}}=\boldsymbol{r}_{1}\frac{\mathrm{d}u}{\mathrm{d}\widetilde{u}}$, $\boldsymbol{r}_{\widetilde{v}}=\boldsymbol{r}_{2}\frac{\mathrm{d}v}{\mathrm{d}\widetilde{v}}$ 与内积的双线性,
+则 $\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}}=\frac{1}{\sqrt{\varphi}}$, $\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}}=\frac{1}{\sqrt{\psi}}$. 由 $\boldsymbol{r}_{\tilde{u}}=\boldsymbol{r}_{1}\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}}$, $\boldsymbol{r}_{\tilde{v}}=\boldsymbol{r}_{2}\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}}$ 与内积的双线性,
 
 $$
-\widetilde{g}_{11}=g_{11}(\frac{\mathrm{d}u}{\mathrm{d}\widetilde{u}})^{2}=\frac{g_{11}}{\varphi}=\frac{1}{\varepsilon},\quad
-\widetilde{g}_{22}=g_{22}(\frac{\mathrm{d}v}{\mathrm{d}\widetilde{v}})^{2}=\frac{g_{22}}{\psi}=\frac{1}{\varepsilon},\quad
-\widetilde{g}_{12}=0.\tag{E}
+\tilde{g}_{11}=g_{11}(\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}})^{2}=\frac{g_{11}}{\varphi}=\frac{1}{\varepsilon},\quad
+\tilde{g}_{22}=g_{22}(\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}})^{2}=\frac{g_{22}}{\psi}=\frac{1}{\varepsilon},\quad
+\tilde{g}_{12}=0.\tag{E}
 $$
 
 接着证的结论: 记 $\lambda:=\frac{1}{\varepsilon}>0$, 由 (E) 得
 
 $$
-\mathrm{I}=\lambda(\mathrm{d}\widetilde{u}^{2}+\mathrm{d}\widetilde{v}^{2}).\tag{F}
+\mathrm{I}=\lambda(\mathrm{d}\tilde{u}^{2}+\mathrm{d}\tilde{v}^{2}).\tag{F}
 $$
 
 $\blacksquare$
 
-然后算第二基本形式. 第二基本形式的系数按二次微分式的同一换元变化, 且 $\widetilde{k}_{\alpha}$ 不变 (主曲率是几何量):
+然后算第二基本形式. 第二基本形式的系数按二次微分式的同一换元变化, 且 $\tilde{k}_{\alpha}$ 不变 (主曲率是几何量):
 
 $$
-\widetilde{b}_{11}=\frac{b_{11}}{\varphi}=\frac{(H+\varepsilon)g_{11}}{\varepsilon{}g_{11}}=\frac{H+\varepsilon}{\varepsilon}=1+\frac{H}{\varepsilon}=1+\lambda{}H,
+\tilde{b}_{11}=\frac{b_{11}}{\varphi}=\frac{(H+\varepsilon)g_{11}}{\varepsilon{}g_{11}}=\frac{H+\varepsilon}{\varepsilon}=1+\frac{H}{\varepsilon}=1+\lambda{}H,
 $$
 
 $$
-\widetilde{b}_{22}=\frac{b_{22}}{\psi}=\frac{(H-\varepsilon)g_{22}}{\varepsilon{}g_{22}}=\frac{H-\varepsilon}{\varepsilon}=\frac{H}{\varepsilon}-1=-(1-\lambda{}H),\quad
-\widetilde{b}_{12}=0,
+\tilde{b}_{22}=\frac{b_{22}}{\psi}=\frac{(H-\varepsilon)g_{22}}{\varepsilon{}g_{22}}=\frac{H-\varepsilon}{\varepsilon}=\frac{H}{\varepsilon}-1=-(1-\lambda{}H),\quad
+\tilde{b}_{12}=0,
 $$
 
 故
 
 $$
-\mathrm{II}=(1+\lambda{}H)\mathrm{d}\widetilde{u}^{2}-(1-\lambda{}H)\mathrm{d}\widetilde{v}^{2}.\tag{G}
+\mathrm{II}=(1+\lambda{}H)\mathrm{d}\tilde{u}^{2}-(1-\lambda{}H)\mathrm{d}\tilde{v}^{2}.\tag{G}
 $$
 
 $\blacksquare$
@@ -323,21 +323,21 @@ $$
 \boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\,\boldsymbol{\xi},\quad\boldsymbol{c}(v):=\boldsymbol{r}(0,v).\tag{G}
 $$
 
-把 $\boldsymbol{\xi}$ 换成单位向量 $\boldsymbol{l}:=\frac{\boldsymbol{\xi}}{\lvert\boldsymbol{\xi}\rvert}$ (直母线方向), 则 (G) 即 $\boldsymbol{r}=\boldsymbol{c}(v)+\widetilde{u}\,\boldsymbol{l}$ ($\widetilde{u}=u\lvert\boldsymbol{\xi}\rvert$), 其中 $\lvert\boldsymbol{l}\rvert=1$ 为常向量, $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{l}=\boldsymbol{r}_{1}$ 线性无关 (参数表示正则). 由**定义 5.4.1 (直纹面)**, $S$ 是直纹面; 由**例 5.4.2 (直纹面的特殊类型)** (1), $\boldsymbol{l}$ 常向量时直母线互相平行, $S$ 是柱面.
+把 $\boldsymbol{\xi}$ 换成单位向量 $\boldsymbol{l}:=\frac{\boldsymbol{\xi}}{\lvert\boldsymbol{\xi}\rvert}$ (直母线方向), 则 (G) 即 $\boldsymbol{r}=\boldsymbol{c}(v)+\tilde{u}\,\boldsymbol{l}$ ($\tilde{u}=u\lvert\boldsymbol{\xi}\rvert$), 其中 $\lvert\boldsymbol{l}\rvert=1$ 为常向量, $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{l}=\boldsymbol{r}_{1}$ 线性无关 (参数表示正则). 由**定义 5.4.1 (直纹面)**, $S$ 是直纹面; 由**例 5.4.2 (直纹面的特殊类型)** (1), $\boldsymbol{l}$ 常向量时直母线互相平行, $S$ 是柱面.
 
 $\blacksquare$
 
 然后看把准线改为与直母线正交, 再证它是圆. 取 $\lvert\boldsymbol{\xi}\rvert=1$ 并把 (G) 写成 $\boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\boldsymbol{\xi}$; 记 $\rho:=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang$, 则 $g_{12}=\lang\boldsymbol{r}_{1},\boldsymbol{r}_{2}\rang=\lang\boldsymbol{\xi},\boldsymbol{c}'\rang=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令
 
 $$
-\widetilde{\boldsymbol{c}}(v):=\boldsymbol{c}(v)-\rho\,v\,\boldsymbol{\xi},\quad{}w:=u+\rho\,v,
+\tilde{\boldsymbol{c}}(v):=\boldsymbol{c}(v)-\rho\,v\,\boldsymbol{\xi},\quad{}w:=u+\rho\,v,
 $$
 
-则由 $\boldsymbol{\xi}$ 为常向量, $\widetilde{\boldsymbol{c}}'=\boldsymbol{c}'-\rho\boldsymbol{\xi}$ 与 $\partial_{1}$ 无关, 且
+则由 $\boldsymbol{\xi}$ 为常向量, $\tilde{\boldsymbol{c}}'=\boldsymbol{c}'-\rho\boldsymbol{\xi}$ 与 $\partial_{1}$ 无关, 且
 
 $$
-\boldsymbol{r}=\boldsymbol{c}(v)+u\boldsymbol{\xi}=\widetilde{\boldsymbol{c}}(v)+(u+\rho{}v)\boldsymbol{\xi}=\widetilde{\boldsymbol{c}}(v)+w\,\boldsymbol{\xi},\quad
-\lang\widetilde{\boldsymbol{c}}',\boldsymbol{\xi}\rang=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang-\rho=0.
+\boldsymbol{r}=\boldsymbol{c}(v)+u\boldsymbol{\xi}=\tilde{\boldsymbol{c}}(v)+(u+\rho{}v)\boldsymbol{\xi}=\tilde{\boldsymbol{c}}(v)+w\,\boldsymbol{\xi},\quad
+\lang\tilde{\boldsymbol{c}}',\boldsymbol{\xi}\rang=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang-\rho=0.
 $$
 
 (这是常系数的线性换元, 故 $g_{\alpha\beta},b_{\alpha\beta}$ 仍为常数, 曲面不变.) 于是以下可设

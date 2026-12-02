@@ -26,15 +26,15 @@
 
 > **推导 7.1.2 (切映射及其系数矩阵)**
 > 
-> 设 $\sigma:S\to\widetilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\widetilde{\boldsymbol{r}}(\widetilde{u},\widetilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=\left.\frac{\mathrm{d}}{\mathrm{d}t}\sigma(\boldsymbol{r}(u(t),v(t)))\right|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\widetilde{\boldsymbol{r}}_{\widetilde{u}},\widetilde{\boldsymbol{r}}_{\widetilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\widetilde{u}_u&\widetilde{v}_u\\\widetilde{u}_v&\widetilde{v}_v\end{bmatrix}$.
+> 设 $\sigma:S\to\tilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\tilde{\boldsymbol{r}}(\tilde{u},\tilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=\left.\frac{\mathrm{d}}{\mathrm{d}t}\sigma(\boldsymbol{r}(u(t),v(t)))\right|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\tilde{\boldsymbol{r}}_{\tilde{u}},\tilde{\boldsymbol{r}}_{\tilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\tilde{u}_u&\tilde{v}_u\\\tilde{u}_v&\tilde{v}_v\end{bmatrix}$.
 
 > **定义 7.1.4 (拉回)**
 > 
-> 设 $\sigma:S\to\widetilde{S}$ 是一一对应, 其参数表示为 $\widetilde{u}=\widetilde{u}(u,v)$, $\widetilde{v}=\widetilde{v}(u,v)$. 称 $D$ 上的二次微分式 $\sigma^*\widetilde{\mathrm{I}}:=[\mathrm{d}u,\mathrm{d}v]J_\sigma\begin{bmatrix}\widetilde{E}&\widetilde{F}\\\widetilde{F}&\widetilde{G}\end{bmatrix}J_\sigma^{T}\begin{bmatrix}\mathrm{d}u\\\mathrm{d}v\end{bmatrix}$ 为第一基本形式 $\widetilde{\mathrm{I}}$ 经 $\sigma$ 的拉回.
+> 设 $\sigma:S\to\tilde{S}$ 是一一对应, 其参数表示为 $\tilde{u}=\tilde{u}(u,v)$, $\tilde{v}=\tilde{v}(u,v)$. 称 $D$ 上的二次微分式 $\sigma^*\tilde{\mathrm{I}}:=[\mathrm{d}u,\mathrm{d}v]J_\sigma\begin{bmatrix}\tilde{E}&\tilde{F}\\\tilde{F}&\tilde{G}\end{bmatrix}J_\sigma^{T}\begin{bmatrix}\mathrm{d}u\\\mathrm{d}v\end{bmatrix}$ 为第一基本形式 $\tilde{\mathrm{I}}$ 经 $\sigma$ 的拉回.
 
 > **命题 7.1.5 (等距变换的判别)**
 > 
-> $\sigma:S\to\widetilde{S}$ 是等距变换, 当且仅当 $\sigma^*\widetilde{\mathrm{I}}=\mathrm{I}$; 用矩阵写出即 $\begin{bmatrix}E&F\\F&G\end{bmatrix}=J_\sigma\begin{bmatrix}\widetilde{E}&\widetilde{F}\\\widetilde{F}&\widetilde{G}\end{bmatrix}J_\sigma^{T}$.
+> $\sigma:S\to\tilde{S}$ 是等距变换, 当且仅当 $\sigma^*\tilde{\mathrm{I}}=\mathrm{I}$; 用矩阵写出即 $\begin{bmatrix}E&F\\F&G\end{bmatrix}=J_\sigma\begin{bmatrix}\tilde{E}&\tilde{F}\\\tilde{F}&\tilde{G}\end{bmatrix}J_\sigma^{T}$.
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
@@ -90,18 +90,18 @@ $$
 \mathrm{d}\varphi_p(\boldsymbol{v}):=(\varphi\circ\alpha)'(0).
 $$
 
-再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\widetilde{u}^\alpha$, $\varphi$ 的参数表示为 $\widetilde{u}^\alpha=\widetilde{u}^\alpha(u^1,u^2)$, 并记 $\widetilde{u}^\gamma(t):=\widetilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\varphi(\alpha(t))=\widetilde{\boldsymbol{r}}(\widetilde{u}^\gamma(t))$, 由链式法则
+再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\tilde{u}^\alpha$, $\varphi$ 的参数表示为 $\tilde{u}^\alpha=\tilde{u}^\alpha(u^1,u^2)$, 并记 $\tilde{u}^\gamma(t):=\tilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\varphi(\alpha(t))=\tilde{\boldsymbol{r}}(\tilde{u}^\gamma(t))$, 由链式法则
 
 $$
-(\varphi\circ\alpha)'(0)=(\widetilde{u}^\gamma)'(0)\widetilde{\boldsymbol{r}}_{\widetilde{u}^\gamma}=\frac{\partial\widetilde{u}^\gamma}{\partial{}u^\beta}a^\beta\widetilde{\boldsymbol{r}}_{\widetilde{u}^\gamma},
+(\varphi\circ\alpha)'(0)=(\tilde{u}^\gamma)'(0)\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}=\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}a^\beta\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma},
 $$
 
-右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $\mathrm{d}\varphi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\widetilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\varphi:=(\partial\widetilde{u}^\gamma/\partial{}u^\beta)$.
+右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $\mathrm{d}\varphi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\tilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\varphi:=(\partial\tilde{u}^\gamma/\partial{}u^\beta)$.
 
-接着看复合的参数表示: 设 $S''$ 的参数为 $\widehat{u}^\alpha$, $\psi$ 的参数表示为 $\widehat{u}^\alpha=\widehat{u}^\alpha(\widetilde{u})$. 则 $\psi\circ\varphi$ 的参数表示为 $\widehat{u}^\alpha=\widehat{u}^\alpha(\widetilde{u}(u))$, 由普通多元函数的链式法则,
+接着看复合的参数表示: 设 $S''$ 的参数为 $\hat{u}^\alpha$, $\psi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u})$. 则 $\psi\circ\varphi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u}(u))$, 由普通多元函数的链式法则,
 
 $$
-\frac{\partial\widehat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\widehat{u}^\alpha}{\partial\widetilde{u}^\gamma}\frac{\partial\widetilde{u}^\gamma}{\partial{}u^\beta}.
+\frac{\partial\hat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\hat{u}^\alpha}{\partial\tilde{u}^\gamma}\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}.
 $$
 
 上式中右端的两个因子依次是 $\mathrm{d}\psi_{\varphi(p)}$ 与 $\mathrm{d}\varphi_p$ 的矩阵元素 (见上), 左端是 $\mathrm{d}(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明
@@ -205,16 +205,16 @@ $\blacksquare$
 最后看情形 (4): 此时 $g_{12}=\cos\theta\ne0$ (设 $\sin\theta\ne0$, 否则所给 $\mathrm{I}$ 退化), (A) 不适用. 取参数变换
 
 $$
-\widetilde{u}=u\sin\theta,\quad{}w=v+u\cos\theta,
+\tilde{u}=u\sin\theta,\quad{}w=v+u\cos\theta,
 $$
 
-则 $\mathrm{d}\widetilde{u}=\sin\theta\,\mathrm{d}u$, $\mathrm{d}w=\mathrm{d}v+\cos\theta\,\mathrm{d}u$, 即 $\mathrm{d}v=\mathrm{d}w-\cos\theta\,\mathrm{d}u$. 代入所给 $\mathrm{I}$:
+则 $\mathrm{d}\tilde{u}=\sin\theta\,\mathrm{d}u$, $\mathrm{d}w=\mathrm{d}v+\cos\theta\,\mathrm{d}u$, 即 $\mathrm{d}v=\mathrm{d}w-\cos\theta\,\mathrm{d}u$. 代入所给 $\mathrm{I}$:
 
 $$
 \mathrm{d}u^{2}+2\cos\theta\,\mathrm{d}u(\mathrm{d}w-\cos\theta\,\mathrm{d}u)+(\mathrm{d}w-\cos\theta\,\mathrm{d}u)^{2}=(1-2\cos^{2}\theta+\cos^{2}\theta)\mathrm{d}u^{2}+\mathrm{d}w^{2}.
 $$
 
-由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=\mathrm{d}\widetilde{u}^{2}+\mathrm{d}w^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的 Gauss 曲率为零; 由**定理 4.2.2 (Gauss 绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $(\widetilde{u},w)$ 下算出的 $K$ 与平面的 $K$ 相等, 故
+由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=\mathrm{d}\tilde{u}^{2}+\mathrm{d}w^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的 Gauss 曲率为零; 由**定理 4.2.2 (Gauss 绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $(\tilde{u},w)$ 下算出的 $K$ 与平面的 $K$ 相等, 故
 
 $$
 K=0.
@@ -226,23 +226,23 @@ re$
 
 ## 2.2 (第一基本形式成比例的两个曲面)
 
-设两个曲面 $S$ 和 $\widetilde{S}$ 的第一基本形式满足 $\mathrm{I}=\lambda\widetilde{\mathrm{I}}$ ($\lambda>0$, 常数), 证明: $K=\frac{1}{\lambda}\widetilde{K}$.
+设两个曲面 $S$ 和 $\tilde{S}$ 的第一基本形式满足 $\mathrm{I}=\lambda\tilde{\mathrm{I}}$ ($\lambda>0$, 常数), 证明: $K=\frac{1}{\lambda}\tilde{K}$.
 
 ### 解答 2.2
 
-先在对应参数下 $\mathrm{I}=\lambda\widetilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\widetilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\widetilde{S}$ 在同一组参数下的系数记为 $\widetilde{g}_{\alpha\beta}$. 再看 Christoffel 符号不变: 由**定义 8.3.1 (Christoffel 符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的 Christoffel 符号为
+先在对应参数下 $\mathrm{I}=\lambda\tilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\tilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\tilde{S}$ 在同一组参数下的系数记为 $\tilde{g}_{\alpha\beta}$. 再看 Christoffel 符号不变: 由**定义 8.3.1 (Christoffel 符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的 Christoffel 符号为
 
 $$
-\Gamma^\varepsilon{}_{\alpha\beta}=\frac{1}{2}(\lambda\widetilde{g})^{\varepsilon\tau}(\lambda\partial_\alpha\widetilde{g}_{\beta\tau}+\lambda\partial_\beta\widetilde{g}_{\alpha\tau}-\lambda\partial_\tau\widetilde{g}_{\alpha\beta}),
+\Gamma^\varepsilon{}_{\alpha\beta}=\frac{1}{2}(\lambda\tilde{g})^{\varepsilon\tau}(\lambda\partial_\alpha\tilde{g}_{\beta\tau}+\lambda\partial_\beta\tilde{g}_{\alpha\tau}-\lambda\partial_\tau\tilde{g}_{\alpha\beta}),
 $$
 
-而 $(\lambda\widetilde{g})^{-1}=\lambda^{-1}\widetilde{g}^{-1}$, 即 $(\lambda\widetilde{g})^{\varepsilon\tau}=\lambda^{-1}\widetilde{g}^{\varepsilon\tau}$; 于是分子中的 $\lambda$ 与逆矩阵中的 $\lambda^{-1}$ 相消,
+而 $(\lambda\tilde{g})^{-1}=\lambda^{-1}\tilde{g}^{-1}$, 即 $(\lambda\tilde{g})^{\varepsilon\tau}=\lambda^{-1}\tilde{g}^{\varepsilon\tau}$; 于是分子中的 $\lambda$ 与逆矩阵中的 $\lambda^{-1}$ 相消,
 
 $$
-\Gamma^\varepsilon{}_{\alpha\beta}(\lambda\widetilde{g})=\frac{1}{2}\widetilde{g}^{\varepsilon\tau}(\partial_\alpha\widetilde{g}_{\beta\tau}+\partial_\beta\widetilde{g}_{\alpha\tau}-\partial_\tau\widetilde{g}_{\alpha\beta})=\Gamma^\varepsilon{}_{\alpha\beta}(\widetilde{g}).
+\Gamma^\varepsilon{}_{\alpha\beta}(\lambda\tilde{g})=\frac{1}{2}\tilde{g}^{\varepsilon\tau}(\partial_\alpha\tilde{g}_{\beta\tau}+\partial_\beta\tilde{g}_{\alpha\tau}-\partial_\tau\tilde{g}_{\alpha\beta})=\Gamma^\varepsilon{}_{\alpha\beta}(\tilde{g}).
 $$
 
-即 $S$ 与 $\widetilde{S}$ 在对应参数下有相同的 Christoffel 符号.
+即 $S$ 与 $\tilde{S}$ 在对应参数下有相同的 Christoffel 符号.
 
 最后看 Riemann 记号按 $\lambda$ 一次放大: 由**推导 4.2.1 (Gauss 方程的低指标形式)**,
 
@@ -250,33 +250,33 @@ $$
 R_{1212}=g_{1\varepsilon}(\partial_2\Gamma^\varepsilon{}_{21}-\partial_1\Gamma^\varepsilon{}_{22}+\Gamma^\tau{}_{21}\Gamma^\varepsilon{}_{\tau2}-\Gamma^\tau{}_{22}\Gamma^\varepsilon{}_{\tau1}).
 $$
 
-由上面的论证, 右端括号内只含 $\Gamma$ 及其一阶偏导, 对 $S$ 与 $\widetilde{S}$ 是同一个数; 而 $g_{1\varepsilon}=\lambda\widetilde{g}_{1\varepsilon}$, 故
+由上面的论证, 右端括号内只含 $\Gamma$ 及其一阶偏导, 对 $S$ 与 $\tilde{S}$ 是同一个数; 而 $g_{1\varepsilon}=\lambda\tilde{g}_{1\varepsilon}$, 故
 
 $$
-R_{1212}(\lambda\widetilde{g})=\lambda{}R_{1212}(\widetilde{g}).
+R_{1212}(\lambda\tilde{g})=\lambda{}R_{1212}(\tilde{g}).
 $$
 
-又 $\det(\lambda\widetilde{g})=\lambda^{2}\det(\widetilde{g})$. 最后由**定理 4.2.2 (Gauss 绝妙定理)**,
+又 $\det(\lambda\tilde{g})=\lambda^{2}\det(\tilde{g})$. 最后由**定理 4.2.2 (Gauss 绝妙定理)**,
 
 $$
-K=-\frac{R_{1212}(\lambda\widetilde{g})}{\det(\lambda\widetilde{g})}=-\frac{\lambda{}R_{1212}(\widetilde{g})}{\lambda^{2}\det(\widetilde{g})}=\frac{1}{\lambda}(-\frac{R_{1212}(\widetilde{g})}{\det(\widetilde{g})})=\frac{1}{\lambda}\widetilde{K}.
+K=-\frac{R_{1212}(\lambda\tilde{g})}{\det(\lambda\tilde{g})}=-\frac{\lambda{}R_{1212}(\tilde{g})}{\lambda^{2}\det(\tilde{g})}=\frac{1}{\lambda}(-\frac{R_{1212}(\tilde{g})}{\det(\tilde{g})})=\frac{1}{\lambda}\tilde{K}.
 $$
 
 $\blacksquare$
 
 ## 2.3 (两张抛物面的 Gauss 曲率与等距)
 
-设曲面 $S:\boldsymbol{r}(u,v)=(au,bv,\frac{au^{2}+bv^{2}}{2})$ 与 $\widetilde{S}:\widetilde{\boldsymbol{r}}(\widetilde{u},\widetilde{v})=(\widetilde{a}\widetilde{u},\widetilde{b}\widetilde{v},\frac{\widetilde{a}\widetilde{u}^{2}+\widetilde{b}\widetilde{v}^{2}}{2})$.
+设曲面 $S:\boldsymbol{r}(u,v)=(au,bv,\frac{au^{2}+bv^{2}}{2})$ 与 $\tilde{S}:\tilde{\boldsymbol{r}}(\tilde{u},\tilde{v})=(\tilde{a}\tilde{u},\tilde{b}\tilde{v},\frac{\tilde{a}\tilde{u}^{2}+\tilde{b}\tilde{v}^{2}}{2})$.
 
-(1) 证明: 当 $ab=\widetilde{a}\widetilde{b}$ 时, 在对应 $(u,v)=(\widetilde{u},\widetilde{v})$ 下, $S$ 与 $\widetilde{S}$ 的 Gauss 曲率相等;
+(1) 证明: 当 $ab=\tilde{a}\tilde{b}$ 时, 在对应 $(u,v)=(\tilde{u},\tilde{v})$ 下, $S$ 与 $\tilde{S}$ 的 Gauss 曲率相等;
 
-(2) $(a,b)$ 与 $(\widetilde{a},\widetilde{b})$ 满足什么关系时, $S$ 与 $\widetilde{S}$ 有等距变换?
+(2) $(a,b)$ 与 $(\tilde{a},\tilde{b})$ 满足什么关系时, $S$ 与 $\tilde{S}$ 有等距变换?
 
 ### 解答 2.3
 
 (1)
 
-以下设 $a,b,\widetilde{a},\widetilde{b}>0$. 直接求导得
+以下设 $a,b,\tilde{a},\tilde{b}>0$. 直接求导得
 
 $$
 \boldsymbol{r}_u=(a,0,au),\quad\boldsymbol{r}_v=(0,b,bv),\quad\boldsymbol{r}_{uu}=(0,0,a),\quad\boldsymbol{r}_{uv}=\boldsymbol0,\quad\boldsymbol{r}_{vv}=(0,0,b),
@@ -312,23 +312,23 @@ $$
 K=\frac{\det(b_{\alpha\beta})}{\det(g_{\alpha\beta})}=\frac{ab/W^{2}}{a^{2}b^{2}W^{2}}=\frac{1}{ab(1+u^{2}+v^{2})^{2}}.\tag{D}
 $$
 
-最后把 $(a,b)$ 换成 $(\widetilde{a},\widetilde{b})$ 重复上面的做法, 得
+最后把 $(a,b)$ 换成 $(\tilde{a},\tilde{b})$ 重复上面的做法, 得
 
 $$
-\widetilde{K}=\frac{1}{\widetilde{a}\widetilde{b}(1+\widetilde{u}^{2}+\widetilde{v}^{2})^{2}}.\tag{E}
+\tilde{K}=\frac{1}{\tilde{a}\tilde{b}(1+\tilde{u}^{2}+\tilde{v}^{2})^{2}}.\tag{E}
 $$
 
-在 $(u,v)=(\widetilde{u},\widetilde{v})$ 下 (D) 与 (E) 中的 $(1+u^{2}+v^{2})^{2}$ 相同, 故 $ab=\widetilde{a}\widetilde{b}$ 时 $K=\widetilde{K}$.
+在 $(u,v)=(\tilde{u},\tilde{v})$ 下 (D) 与 (E) 中的 $(1+u^{2}+v^{2})^{2}$ 相同, 故 $ab=\tilde{a}\tilde{b}$ 时 $K=\tilde{K}$.
 
 $\blacksquare$
 
 (2)
 
-先看充分性, 情形之一: 若 $a=\widetilde{a}$, $b=\widetilde{b}$, 则两曲面的参数表示逐项相同, 恒等映射的参数表示是 $J=\begin{bmatrix}1&0\\0&1\end{bmatrix}$, 代入**命题 7.1.5 (等距变换的判别)** 的矩阵等式显然成立, 故恒等映射是等距变换.
+先看充分性, 情形之一: 若 $a=\tilde{a}$, $b=\tilde{b}$, 则两曲面的参数表示逐项相同, 恒等映射的参数表示是 $J=\begin{bmatrix}1&0\\0&1\end{bmatrix}$, 代入**命题 7.1.5 (等距变换的判别)** 的矩阵等式显然成立, 故恒等映射是等距变换.
 
 $\blacksquare$
 
-再看充分性, 情形之二: 若 $a=\widetilde{b}$, $b=\widetilde{a}$, 取 $E^3$ 的刚体运动
+再看充分性, 情形之二: 若 $a=\tilde{b}$, $b=\tilde{a}$, 取 $E^3$ 的刚体运动
 
 $$
 \tau(x,y,z)=(y,x,z).
@@ -337,17 +337,17 @@ $$
 则
 
 $$
-\tau(\boldsymbol{r}(u,v))=(bv,au,\frac{au^{2}+bv^{2}}{2})=\widetilde{\boldsymbol{r}}(v,u),
+\tau(\boldsymbol{r}(u,v))=(bv,au,\frac{au^{2}+bv^{2}}{2})=\tilde{\boldsymbol{r}}(v,u),
 $$
 
-即 $\tau(S)=\widetilde{S}$; 刚体运动保持空间中每条曲线的长度, 其限制 $\tau:S\to\widetilde{S}$ 是等距变换. (也可直接用**命题 7.1.5 (等距变换的判别)** 验证: 在对应 $(\widetilde{u},\widetilde{v})=(v,u)$ 下, $\widetilde{g}_{11}=\widetilde{b}^{2}(1+v^{2})=G$, $\widetilde{g}_{22}=\widetilde{a}^{2}(1+u^{2})=E$, $\widetilde{g}_{12}=\widetilde{a}\widetilde{b}uv=F$, 故按**定义 7.1.4 (拉回)** 的拉回有 $\sigma^*\widetilde{\mathrm{I}}=\mathrm{I}$.)
+即 $\tau(S)=\tilde{S}$; 刚体运动保持空间中每条曲线的长度, 其限制 $\tau:S\to\tilde{S}$ 是等距变换. (也可直接用**命题 7.1.5 (等距变换的判别)** 验证: 在对应 $(\tilde{u},\tilde{v})=(v,u)$ 下, $\tilde{g}_{11}=\tilde{b}^{2}(1+v^{2})=G$, $\tilde{g}_{22}=\tilde{a}^{2}(1+u^{2})=E$, $\tilde{g}_{12}=\tilde{a}\tilde{b}uv=F$, 故按**定义 7.1.4 (拉回)** 的拉回有 $\sigma^*\tilde{\mathrm{I}}=\mathrm{I}$.)
 
 $\blacksquare$
 
-接着看必要性, 曲率的最大值: 设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 由 (D), $K=\frac{1}{abW^{4}}\le\frac{1}{ab}$, 等号只在顶点 $(u,v)=(0,0)$ 成立 ($W\ge1$ 且只在顶点取等号); $\widetilde{K}$ 同法以 $\frac{1}{\widetilde{a}\widetilde{b}}$ 为最大值. 等距是一一对应且保持 $K$, 故 $K$ 与 $\widetilde{K}$ 的值域相同, 于是
+接着看必要性, 曲率的最大值: 设 $\sigma:S\to\tilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下 $g_{\alpha\beta}=\tilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\tilde{K}$. 由 (D), $K=\frac{1}{abW^{4}}\le\frac{1}{ab}$, 等号只在顶点 $(u,v)=(0,0)$ 成立 ($W\ge1$ 且只在顶点取等号); $\tilde{K}$ 同法以 $\frac{1}{\tilde{a}\tilde{b}}$ 为最大值. 等距是一一对应且保持 $K$, 故 $K$ 与 $\tilde{K}$ 的值域相同, 于是
 
 $$
-ab=\widetilde{a}\widetilde{b}.\tag{F}
+ab=\tilde{a}\tilde{b}.\tag{F}
 $$
 
 然后看 $K$ 的等值线: 由 (D), $K$ 只依赖 $W^{2}=1+u^{2}+v^{2}$, 而在 $\left[1,+\infty\right)$ 上 $\frac{1}{abW^{4}}$ 严格单调递减, 故 $S$ 上 $K=c$ $(0<{}c\le\frac{1}{ab})$ 的等值线恰是参数圆
@@ -356,10 +356,10 @@ $$
 C_\rho:\quad{}u^{2}+v^{2}=\rho^{2},\quad\rho:=\sqrt{\frac{1}{\sqrt{abc}}-1}>0.\tag{G}
 $$
 
-$\widetilde{S}$ 上同理. $\sigma$ 保持 $K$, 故把 $K$ 的等值线送到 $K$ 的等值线; 又等距保持曲线长度, 故对每个 $c$ 有
+$\tilde{S}$ 上同理. $\sigma$ 保持 $K$, 故把 $K$ 的等值线送到 $K$ 的等值线; 又等距保持曲线长度, 故对每个 $c$ 有
 
 $$
-L(\rho)=\widetilde{L}(\rho),\tag{H}
+L(\rho)=\tilde{L}(\rho),\tag{H}
 $$
 
 其中 $L(\rho)$ 是 $C_\rho$ 的长度.
@@ -388,22 +388,22 @@ $$
 \lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert\mathrm{d}\theta=2\lvert{}a-b\rvert.\tag{J}
 $$
 
-对 $\widetilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限,
+对 $\tilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限,
 
 $$
-\lvert{}a-b\rvert=\lvert\widetilde{a}-\widetilde{b}\rvert.\tag{K}
+\lvert{}a-b\rvert=\lvert\tilde{a}-\tilde{b}\rvert.\tag{K}
 $$
 
-然后由 (F) 与 (K), $a,b$ 与 $\widetilde{a},\widetilde{b}$ 的和也相同:
+然后由 (F) 与 (K), $a,b$ 与 $\tilde{a},\tilde{b}$ 的和也相同:
 
 $$
-a+b=\sqrt{(a-b)^{2}+4ab}=\sqrt{(\widetilde{a}-\widetilde{b})^{2}+4\widetilde{a}\widetilde{b}}=\widetilde{a}+\widetilde{b}.\tag{L}
+a+b=\sqrt{(a-b)^{2}+4ab}=\sqrt{(\tilde{a}-\tilde{b})^{2}+4\tilde{a}\tilde{b}}=\tilde{a}+\tilde{b}.\tag{L}
 $$
 
-最后证 $a,b$ 是 $X^{2}-(a+b)X+ab=0$ 的两根, $\widetilde{a},\widetilde{b}$ 是 $X^{2}-(\widetilde{a}+\widetilde{b})X+\widetilde{a}\widetilde{b}=0$ 的两根; 由 (F) 与 (L), 这两个方程相同, 故两根的集合相同:
+最后证 $a,b$ 是 $X^{2}-(a+b)X+ab=0$ 的两根, $\tilde{a},\tilde{b}$ 是 $X^{2}-(\tilde{a}+\tilde{b})X+\tilde{a}\tilde{b}=0$ 的两根; 由 (F) 与 (L), 这两个方程相同, 故两根的集合相同:
 
 $$
-\{a,b\}=\{\widetilde{a},\widetilde{b}\}.
+\{a,b\}=\{\tilde{a},\tilde{b}\}.
 $$
 
 $\blacksquare$
@@ -537,7 +537,7 @@ $\blacksquare$
 
 ### 解答 3.1
 
-设 $\sigma:S\to\widetilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下两组系数满足 $g_{\alpha\beta}=\widetilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\widetilde{K}$. 等距变换限制在参数区域的任意一块上仍是等距变换, 故只需比较三张曲面的 $K$ 的取值范围.
+设 $\sigma:S\to\tilde{S}$ 是等距变换. 由**命题 7.1.5 (等距变换的判别)**, 在对应参数下两组系数满足 $g_{\alpha\beta}=\tilde{g}_{\alpha\beta}$; 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 只依赖 $g_{\alpha\beta}$, 故对应点处 $K=\tilde{K}$. 等距变换限制在参数区域的任意一块上仍是等距变换, 故只需比较三张曲面的 $K$ 的取值范围.
 
 (1) 把单位球面写成旋转面, 取**例 5.2.1 (旋转面及其主曲率)** 的母线 $x^2=\sin{}t$, $x^3=\cos{}t$ $(0<{}t<\pi)$, 则 $(x^2)'=\cos{}t$, $(x^3)'=-\sin{}t$, $(x^2)''=-\sin{}t$, $(x^3)''=-\cos{}t$, $A=\cos^{2}t+\sin^{2}t=1$. 由**例 5.2.1 (旋转面及其主曲率)**
 
