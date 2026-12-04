@@ -76,23 +76,13 @@
 
 由**例 5.7.2 (悬链面 catenoid)**, 极小曲面指平均曲率恒为零的曲面, 即 $H\equiv0$. 反设 $\mathbf{R}^{3}$ 中存在紧致的极小正则曲面 $S$. 由**定义 10.4.1 (紧致曲面)**, $S$ 是 $\mathbf{R}^{3}$ 中无边的有界闭集, 因而是 $\mathbf{R}^{3}$ 中的紧致曲面, 由**定理 10.5.1 (紧致曲面上 Gauss 曲率取正的点)**, 存在 $P_0\in{}S$ 使 $K(P_0)>0$.
 
-另一方面, 由**定义 3.6.1 (平均曲率与总曲率)**, 在 $P_0$ 处 $H(P_0)=\frac{k_{1}+k_{2}}{2}=0$, 故 $k_{2}=-k_{1}$, 于是
-
-$$
-K(P_0)=k_{1}k_{2}=-k_{1}^{2}\le0,
-$$
-
-与 $K(P_0)>0$ 矛盾. 故这样的曲面不存在.
+另一方面, 由**定义 3.6.1 (平均曲率与总曲率)**, 在 $P_0$ 处 $H(P_0)=\frac{k_{1}+k_{2}}{2}=0$, 故 $k_{2}=-k_{1}$, 于是 $K(P_0)=k_{1}k_{2}=-k_{1}^{2}\le0$, 与 $K(P_0)>0$ 矛盾. 故这样的曲面不存在.
 
 $\blacksquare$
 
 ## 2 (距离函数的最大值点是椭圆点)
 
-设 $S\subset\mathbf{R}^{3}$ 是紧致无边界的正则曲面, 固定 $p_{0}\in\mathbf{R}^{3}\setminus{}S$, 定义光滑函数
-
-$$
-d(q)=\frac12\|q-p_{0}\|^{2},\quad{}q\in{}S.
-$$
+设 $S\subset\mathbf{R}^{3}$ 是紧致无边界的正则曲面, 固定 $p_{0}\in\mathbf{R}^{3}\setminus{}S$, 定义光滑函数 $d(q)=\frac12\|q-p_{0}\|^{2}$, $q\in{}S$.
 
 由 $S$ 的紧致性, 存在 $q_{0}\in{}S$, 使对任意 $q\in{}S$ 都有 $d(q_{0})\ge{}d(q)$. 证明: $q_{0}$ 是 $S$ 的椭圆点, 即 $S$ 在 $q_{0}$ 处的 Gauss 曲率满足 $K(q_{0})>0$.
 
@@ -100,37 +90,11 @@ $$
 
 $S$ 紧致而 $d$ 连续, 最大值点 $q_{0}$ 存在. 记 $f:=d$, 它在 $q_{0}$ 处取到 $S$ 上的最大值.
 
-先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点,
+先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点, $\mathrm{d}(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rang\mathrm{d}u^{\alpha}=0$, 即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使 $q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0})$.
 
-$$
-\mathrm{d}(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rang\mathrm{d}u^{\alpha}=0,
-$$
+再证每个切方向的法曲率都与 $\lambda$ 反号. 取 $S$ 上过 $q_{0}$ 的弧长参数曲线 $\gamma(s)$, $\gamma(0)=q_{0}$, 记 $\boldsymbol{v}:=\dot\gamma(0)$. 因 $0$ 是 $s\mapsto{}f(\gamma(s))$ 的极大值点, 而 $\frac{\mathrm{d}^{2}}{\mathrm{d}s^{2}}f(\gamma(s))(0)=\lang\ddot\gamma(0),q_{0}-p_{0}\rang+|\dot\gamma(0)|^{2}=\lambda{}k_{n}(\boldsymbol{v})+1$, 其中中间一步由 $f(\gamma(s))=\frac12|\gamma(s)-p_{0}|^{2}$ 与 $|\dot\gamma|=1$ 得, 末一步由**推导 6.1.1 (曲面上曲线的二阶分解)** 的法向部分 $k_{n}\boldsymbol{n}$ 得 $k_{n}(\boldsymbol{v})=\lang\ddot\gamma(0),\boldsymbol{n}(q_{0})\rang$. 故 $0\ge\lambda{}k_{n}(\boldsymbol{v})+1$, 即 $\lambda{}k_{n}(\boldsymbol{v})\le-1$, 对 $q_{0}$ 处的每个单位切向量 $\boldsymbol{v}$ 成立.
 
-即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使
-
-$$
-q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0}).
-$$
-
-再证每个切方向的法曲率都与 $\lambda$ 反号. 取 $S$ 上过 $q_{0}$ 的弧长参数曲线 $\gamma(s)$, $\gamma(0)=q_{0}$, 记 $\boldsymbol{v}:=\dot\gamma(0)$. 因 $0$ 是 $s\mapsto{}f(\gamma(s))$ 的极大值点, 而
-
-$$
-\frac{\mathrm{d}^{2}}{\mathrm{d}s^{2}}f(\gamma(s))(0)=\lang\ddot\gamma(0),q_{0}-p_{0}\rang+|\dot\gamma(0)|^{2}=\lambda{}k_{n}(\boldsymbol{v})+1,
-$$
-
-其中中间一步由 $f(\gamma(s))=\frac12|\gamma(s)-p_{0}|^{2}$ 与 $|\dot\gamma|=1$ 得, 末一步由**推导 6.1.1 (曲面上曲线的二阶分解)** 的法向部分 $k_{n}\boldsymbol{n}$ 得 $k_{n}(\boldsymbol{v})=\lang\ddot\gamma(0),\boldsymbol{n}(q_{0})\rang$. 故
-
-$$
-0\ge\lambda{}k_{n}(\boldsymbol{v})+1,\quad\text{即}\quad\lambda{}k_{n}(\boldsymbol{v})\le-1
-$$
-
-对 $q_{0}$ 处的每个单位切向量 $\boldsymbol{v}$ 成立.
-
-取 $\boldsymbol{v}$ 为 $q_{0}$ 处的两个单位主方向, 由**命题 3.3.3 (Euler 公式)** ($\theta=0$ 与 $\theta=\frac{\pi}{2}$), 相应的法曲率就是主曲率 $k_{1},k_{2}$, 故 $\lambda{}k_{1}\le-1$, $\lambda{}k_{2}\le-1$. 这两式说明 $k_{1},k_{2}$ 都与 $\lambda$ 反号, 从而互相同号, 并且 $|k_{\alpha}|\ge\frac{1}{|\lambda|}$ ($\alpha=1,2$). 由**定义 3.6.1 (平均曲率与总曲率)**,
-
-$$
-K(q_{0})=k_{1}k_{2}=|k_{1}k_{2}|\ge\frac{1}{\lambda^{2}}>0.
-$$
+取 $\boldsymbol{v}$ 为 $q_{0}$ 处的两个单位主方向, 由**命题 3.3.3 (Euler 公式)** ($\theta=0$ 与 $\theta=\frac{\pi}{2}$), 相应的法曲率就是主曲率 $k_{1},k_{2}$, 故 $\lambda{}k_{1}\le-1$, $\lambda{}k_{2}\le-1$. 这两式说明 $k_{1},k_{2}$ 都与 $\lambda$ 反号, 从而互相同号, 并且 $|k_{\alpha}|\ge\frac{1}{|\lambda|}$ ($\alpha=1,2$). 由**定义 3.6.1 (平均曲率与总曲率)**, $K(q_{0})=k_{1}k_{2}=|k_{1}k_{2}|\ge\frac{1}{\lambda^{2}}>0$.
 
 由**定义 3.8.2 (椭圆点, 双曲点, 抛物点与平点)**, $q_{0}$ 是 $S$ 的椭圆点.
 
@@ -162,23 +126,13 @@ $\blacksquare$
 
 ### 解答 4
 
-记 $\chi(S)$ 为 $S$ 的 Euler 示性数 (**说明 10.7.1 (Euler 示性数)**), $g$ 为 $S$ 的亏格. 由**说明 10.8.3 (Euler 示性数与亏格)**, 紧致可定向曲面的 $\chi$ 与亏格满足 $\chi=2(1-g)$, 且这类曲面按亏格分类, 球面的亏格为 $0$; 因 $S$ 不同胚于球面, $g\ge1$, 故
-
-$$
-\chi(S)=2(1-g)\le0.
-$$
+记 $\chi(S)$ 为 $S$ 的 Euler 示性数 (**说明 10.7.1 (Euler 示性数)**), $g$ 为 $S$ 的亏格. 由**说明 10.8.3 (Euler 示性数与亏格)**, 紧致可定向曲面的 $\chi$ 与亏格满足 $\chi=2(1-g)$, 且这类曲面按亏格分类, 球面的亏格为 $0$; 因 $S$ 不同胚于球面, $g\ge1$, 故 $\chi(S)=2(1-g)\le0$.
 
 先看 $K>0$ 的点. $S$ 紧致, 由**定理 10.5.1 (紧致曲面上 Gauss 曲率取正的点)**, 存在 $P_{1}\in{}S$ 使 $K(P_{1})>0$.
 
 $\blacksquare$
 
-再看 $K=0$ 的点. 反设 $K$ 在 $S$ 上处处不为零. 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 是 $(g_{\alpha\beta})$ 的光滑函数, 特别地连续; 又 $S$ 连通, 故 $K$ 在 $S$ 上不变号. 上面已有一点使 $K>0$, 故 $K>0$ 处处成立. 于是被积函数 $K\,\mathrm{d}A$ 在 $S$ 上处处为正, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)**,
-
-$$
-\int_{S}K\,\mathrm{d}A=2\pi\chi(S)\le0,
-$$
-
-而左端是正函数在正测度集上的积分, 必为正, 矛盾. 故存在 $P_{2}\in{}S$ 使 $K(P_{2})=0$.
+再看 $K=0$ 的点. 反设 $K$ 在 $S$ 上处处不为零. 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 是 $(g_{\alpha\beta})$ 的光滑函数, 特别地连续; 又 $S$ 连通, 故 $K$ 在 $S$ 上不变号. 上面已有一点使 $K>0$, 故 $K>0$ 处处成立. 于是被积函数 $K\,\mathrm{d}A$ 在 $S$ 上处处为正, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)**, $\int_{S}K\,\mathrm{d}A=2\pi\chi(S)\le0$, 而左端是正函数在正测度集上的积分, 必为正, 矛盾. 故存在 $P_{2}\in{}S$ 使 $K(P_{2})=0$.
 
 $\blacksquare$
 
@@ -194,107 +148,28 @@ $\blacksquare$
 
 反设存在这样的 $p$. 由**定义 3.5.2 (脐点)**, $S$ 上没有脐点即 $k_{1}\ne{}k_{2}$ 处处成立; 由 $K=k_{1}k_{2}>0$ 知二者同号, 再由 $H>0$ 知二者同为正, 以下约定 $k_{1}<{}k_{2}$.
 
-先证 $p$ 处两个主曲率的梯度都为零. 由**定义 3.6.1 (平均曲率与总曲率)**, $H=\frac{k_{1}+k_{2}}{2}$, $K=k_{1}k_{2}$. $H$ 在 $p$ 取最大值, $K$ 在 $p$ 取最小值, 故对每个切向量 $\boldsymbol{X}$,
-
-$$
-\mathrm{d}K(\boldsymbol{X})=k_{2}\,\mathrm{d}k_{1}(\boldsymbol{X})+k_{1}\,\mathrm{d}k_{2}(\boldsymbol{X})=0,\quad\mathrm{d}H(\boldsymbol{X})=\frac{\mathrm{d}k_{1}(\boldsymbol{X})+\mathrm{d}k_{2}(\boldsymbol{X})}{2}=0.
-$$
+先证 $p$ 处两个主曲率的梯度都为零. 由**定义 3.6.1 (平均曲率与总曲率)**, $H=\frac{k_{1}+k_{2}}{2}$, $K=k_{1}k_{2}$. $H$ 在 $p$ 取最大值, $K$ 在 $p$ 取最小值, 故对每个切向量 $\boldsymbol{X}$, $\mathrm{d}K(\boldsymbol{X})=k_{2}\,\mathrm{d}k_{1}(\boldsymbol{X})+k_{1}\,\mathrm{d}k_{2}(\boldsymbol{X})=0$, $\mathrm{d}H(\boldsymbol{X})=\frac{\mathrm{d}k_{1}(\boldsymbol{X})+\mathrm{d}k_{2}(\boldsymbol{X})}{2}=0$.
 
 第二式给 $\mathrm{d}k_{2}(\boldsymbol{X})=-\mathrm{d}k_{1}(\boldsymbol{X})$, 代入第一式得 $(k_{2}-k_{1})\mathrm{d}k_{1}(\boldsymbol{X})=0$; 因 $k_{2}\ne{}k_{1}$, 得 $\mathrm{d}k_{1}(\boldsymbol{X})=0$, 从而 $\mathrm{d}k_{2}(\boldsymbol{X})=0$. 由 $\boldsymbol{X}$ 的任意性, $\nabla{}k_{1}(p)=\nabla{}k_{2}(p)=0$.
 
-再取 $p$ 邻域上的曲率线网参数. 由**定理 3.5.7 (曲率线网参数)**, 可设
+再取 $p$ 邻域上的曲率线网参数. 由**定理 3.5.7 (曲率线网参数)**, 可设 $\mathrm{I}=E(\mathrm{d}u^{1})^{2}+G(\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}E(\mathrm{d}u^{1})^{2}+k_{2}G(\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{11}=k_{1}E$, $b_{22}=k_{2}G$. 记 $\partial_{\alpha}=\partial/\partial{}u^{\alpha}$. 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $(\alpha,\beta,\gamma)=(1,1,2)$, 并用正交网下的 Christoffel 符号 $\Gamma^{2}{}_{11}=-\frac{\partial_{2}E}{2G}$, $\Gamma^{1}{}_{12}=\frac{\partial_{2}E}{2E}$: $\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=\partial_{2}(k_{1}E)-\frac{\partial_{2}E}{2G}\cdot{}k_{2}G-\frac{\partial_{2}E}{2E}\cdot{}k_{1}E=(\partial_{2}k_{1})E+\frac{k_{1}-k_{2}}{2}\partial_{2}E=0$, 即 $(\partial_{2}k_{1})E=\frac{k_{2}-k_{1}}{2}\partial_{2}E$ (A).
 
-$$
-\mathrm{I}=E(\mathrm{d}u^{1})^{2}+G(\mathrm{d}u^{2})^{2},\quad\mathrm{II}=k_{1}E(\mathrm{d}u^{1})^{2}+k_{2}G(\mathrm{d}u^{2})^{2},
-$$
-
-即 $g_{12}=0$, $b_{12}=0$, $b_{11}=k_{1}E$, $b_{22}=k_{2}G$. 记 $\partial_{\alpha}=\partial/\partial{}u^{\alpha}$. 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $(\alpha,\beta,\gamma)=(1,1,2)$, 并用正交网下的 Christoffel 符号 $\Gamma^{2}{}_{11}=-\frac{\partial_{2}E}{2G}$, $\Gamma^{1}{}_{12}=\frac{\partial_{2}E}{2E}$:
-
-$$
-\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=\partial_{2}(k_{1}E)-\frac{\partial_{2}E}{2G}\cdot{}k_{2}G-\frac{\partial_{2}E}{2E}\cdot{}k_{1}E
-=(\partial_{2}k_{1})E+\frac{k_{1}-k_{2}}{2}\partial_{2}E=0,
-$$
-
-即
-
-$$
-(\partial_{2}k_{1})E=\frac{k_{2}-k_{1}}{2}\partial_{2}E.\tag{A}
-$$
-
-同法取 $(\alpha,\beta,\gamma)=(2,2,1)$, 用 $\Gamma^{1}{}_{22}=-\frac{\partial_{1}G}{2E}$, $\Gamma^{2}{}_{21}=\frac{\partial_{1}G}{2G}$, 得
-
-$$
-\partial_{1}b_{22}+\Gamma^{1}{}_{22}b_{11}-\Gamma^{2}{}_{21}b_{22}=(\partial_{1}k_{2})G+\frac{k_{2}-k_{1}}{2}\partial_{1}G=0,
-$$
-
-即
-
-$$
-(\partial_{1}k_{2})G=\frac{k_{1}-k_{2}}{2}\partial_{1}G.\tag{B}
-$$
+同法取 $(\alpha,\beta,\gamma)=(2,2,1)$, 用 $\Gamma^{1}{}_{22}=-\frac{\partial_{1}G}{2E}$, $\Gamma^{2}{}_{21}=\frac{\partial_{1}G}{2G}$, 得 $\partial_{1}b_{22}+\Gamma^{1}{}_{22}b_{11}-\Gamma^{2}{}_{21}b_{22}=(\partial_{1}k_{2})G+\frac{k_{2}-k_{1}}{2}\partial_{1}G=0$, 即 $(\partial_{1}k_{2})G=\frac{k_{1}-k_{2}}{2}\partial_{1}G$ (B).
 
 由 $\nabla{}k_{1}(p)=\nabla{}k_{2}(p)=0$ 与 (A)(B), 在 $p$ 处 $\partial_{2}E=\partial_{1}G=0$. $u^{1}$ 与 $u^{2}$ 可分别作单变量重参数化, 曲率线网与正交性不变, 故不妨设 $p$ 处 $E=G=1$ 且 $\partial_{1}E=\partial_{1}G=\partial_{2}E=\partial_{2}G=0$, 于是 $p$ 处 $g_{\alpha\beta}=\delta_{\alpha\beta}$.
 
-把 (A) 关于 $u^{2}$ 再求导, (B) 关于 $u^{1}$ 再求导, 在 $p$ 处用 $\partial_{2}E=\partial_{1}G=0$ 与 $E=G=1$:
+把 (A) 关于 $u^{2}$ 再求导, (B) 关于 $u^{1}$ 再求导, 在 $p$ 处用 $\partial_{2}E=\partial_{1}G=0$ 与 $E=G=1$: $\partial_{2}^{2}k_{1}=\frac{k_{2}-k_{1}}{2}\partial_{2}^{2}E$ (C), $\partial_{1}^{2}k_{2}=\frac{k_{1}-k_{2}}{2}\partial_{1}^{2}G$ (D).
 
-$$
-\partial_{2}^{2}k_{1}=\frac{k_{2}-k_{1}}{2}\partial_{2}^{2}E,\tag{C}
-$$
+由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)** 并在 $p$ 处取 $\sqrt{g_{11}g_{22}}=1$, $\partial_{2}\sqrt{g_{11}}=\partial_{1}\sqrt{g_{22}}=0$, 得 $K=-(\partial_{2}^{2}\sqrt{g_{11}}+\partial_{1}^{2}\sqrt{g_{22}})=-\frac{\partial_{2}^{2}E+\partial_{1}^{2}G}{2}$, 即 $\partial_{1}^{2}G=-2K-\partial_{2}^{2}E$. 代入 (D) 并与 (C) 比较: $\partial_{1}^{2}k_{2}=\frac{k_{2}-k_{1}}{2}(2K+\partial_{2}^{2}E)=\partial_{2}^{2}k_{1}+(k_{2}-k_{1})K$ (E).
 
-$$
-\partial_{1}^{2}k_{2}=\frac{k_{1}-k_{2}}{2}\partial_{1}^{2}G.\tag{D}
-$$
+最后比较两个 Hessian. 记 $\boldsymbol{A}:=(\partial_{\alpha}\partial_{\beta}k_{1})(p)$, $\boldsymbol{B}:=(\partial_{\alpha}\partial_{\beta}k_{2})(p)$; 因 $p$ 处梯度为零且 $g_{\alpha\beta}=\delta_{\alpha\beta}$, 协变 Hessian 与该二阶偏导矩阵相同. $H$ 在 $p$ 取最大值, 故 Hessian 半负定; $K$ 在 $p$ 取最小值, 故 Hessian 半正定. 由 $\partial_{\alpha}\partial_{\beta}K=k_{2}\partial_{\alpha}\partial_{\beta}k_{1}+k_{1}\partial_{\alpha}\partial_{\beta}k_{2}$ (一次项为零), 即得 $\boldsymbol{S}:=\boldsymbol{A}+\boldsymbol{B}\preceq0$, $\boldsymbol{T}:=k_{2}\boldsymbol{A}+k_{1}\boldsymbol{B}\succeq0$, 其中 $\preceq0$ 表半负定, $\succeq0$ 表半正定.
 
-由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)** 并在 $p$ 处取 $\sqrt{g_{11}g_{22}}=1$, $\partial_{2}\sqrt{g_{11}}=\partial_{1}\sqrt{g_{22}}=0$, 得
+(E) 的 $(1,1)$ 元就是 $\boldsymbol{B}_{11}=\boldsymbol{A}_{22}+(k_{2}-k_{1})K$. 令 $\boldsymbol{D}:=\boldsymbol{B}-\boldsymbol{A}$, $D_{0}:=\frac{k_{2}-k_{1}}{2}>0$, 则 $\boldsymbol{A}=\frac{\boldsymbol{S}-\boldsymbol{D}}{2}$, $\boldsymbol{B}=\frac{\boldsymbol{S}+\boldsymbol{D}}{2}$, 从而 $\boldsymbol{T}=k_{2}\frac{\boldsymbol{S}-\boldsymbol{D}}{2}+k_{1}\frac{\boldsymbol{S}+\boldsymbol{D}}{2}=H\boldsymbol{S}-D_{0}\boldsymbol{D}$.
 
-$$
-K=-(\partial_{2}^{2}\sqrt{g_{11}}+\partial_{1}^{2}\sqrt{g_{22}})=-\frac{\partial_{2}^{2}E+\partial_{1}^{2}G}{2},
-$$
+由 $\boldsymbol{T}\succeq0$ 得 $D_{0}\boldsymbol{D}\preceq{}H\boldsymbol{S}$; 由 $\boldsymbol{S}\preceq0$ 得 $\boldsymbol{S}_{11}\le0$, $\boldsymbol{S}_{22}\le0$; 于是 $\boldsymbol{D}_{11}\le\frac{H}{D_{0}}\boldsymbol{S}_{11}$, $\boldsymbol{D}_{22}\le\frac{H}{D_{0}}\boldsymbol{S}_{22}$.
 
-即 $\partial_{1}^{2}G=-2K-\partial_{2}^{2}E$. 代入 (D) 并与 (C) 比较:
+把 $\boldsymbol{B}_{11}=\boldsymbol{A}_{22}+(k_{2}-k_{1})K$ 用 $\boldsymbol{S},\boldsymbol{D}$ 写出: $\boldsymbol{S}_{11}+\boldsymbol{D}_{11}=\boldsymbol{S}_{22}-\boldsymbol{D}_{22}+2(k_{2}-k_{1})K$ (F).
 
-$$
-\partial_{1}^{2}k_{2}=\frac{k_{2}-k_{1}}{2}(2K+\partial_{2}^{2}E)=\partial_{2}^{2}k_{1}+(k_{2}-k_{1})K.\tag{E}
-$$
-
-最后比较两个 Hessian. 记 $\boldsymbol{A}:=(\partial_{\alpha}\partial_{\beta}k_{1})(p)$, $\boldsymbol{B}:=(\partial_{\alpha}\partial_{\beta}k_{2})(p)$; 因 $p$ 处梯度为零且 $g_{\alpha\beta}=\delta_{\alpha\beta}$, 协变 Hessian 与该二阶偏导矩阵相同. $H$ 在 $p$ 取最大值, 故 Hessian 半负定; $K$ 在 $p$ 取最小值, 故 Hessian 半正定. 由 $\partial_{\alpha}\partial_{\beta}K=k_{2}\partial_{\alpha}\partial_{\beta}k_{1}+k_{1}\partial_{\alpha}\partial_{\beta}k_{2}$ (一次项为零), 即得
-
-$$
-\boldsymbol{S}:=\boldsymbol{A}+\boldsymbol{B}\preceq0,\quad\boldsymbol{T}:=k_{2}\boldsymbol{A}+k_{1}\boldsymbol{B}\succeq0,
-$$
-
-其中 $\preceq0$ 表半负定, $\succeq0$ 表半正定.
-
-(E) 的 $(1,1)$ 元就是 $\boldsymbol{B}_{11}=\boldsymbol{A}_{22}+(k_{2}-k_{1})K$. 令 $\boldsymbol{D}:=\boldsymbol{B}-\boldsymbol{A}$, $D_{0}:=\frac{k_{2}-k_{1}}{2}>0$, 则 $\boldsymbol{A}=\frac{\boldsymbol{S}-\boldsymbol{D}}{2}$, $\boldsymbol{B}=\frac{\boldsymbol{S}+\boldsymbol{D}}{2}$, 从而
-
-$$
-\boldsymbol{T}=k_{2}\frac{\boldsymbol{S}-\boldsymbol{D}}{2}+k_{1}\frac{\boldsymbol{S}+\boldsymbol{D}}{2}=H\boldsymbol{S}-D_{0}\boldsymbol{D}.
-$$
-
-由 $\boldsymbol{T}\succeq0$ 得 $D_{0}\boldsymbol{D}\preceq{}H\boldsymbol{S}$; 由 $\boldsymbol{S}\preceq0$ 得 $\boldsymbol{S}_{11}\le0$, $\boldsymbol{S}_{22}\le0$; 于是
-
-$$
-\boldsymbol{D}_{11}\le\frac{H}{D_{0}}\boldsymbol{S}_{11},\quad\boldsymbol{D}_{22}\le\frac{H}{D_{0}}\boldsymbol{S}_{22}.
-$$
-
-把 $\boldsymbol{B}_{11}=\boldsymbol{A}_{22}+(k_{2}-k_{1})K$ 用 $\boldsymbol{S},\boldsymbol{D}$ 写出:
-
-$$
-\boldsymbol{S}_{11}+\boldsymbol{D}_{11}=\boldsymbol{S}_{22}-\boldsymbol{D}_{22}+2(k_{2}-k_{1})K.\tag{F}
-$$
-
-左端
-
-$$
-\boldsymbol{S}_{11}+\boldsymbol{D}_{11}\le(1+\frac{H}{D_{0}})\boldsymbol{S}_{11}=\frac{2k_{2}}{k_{2}-k_{1}}\boldsymbol{S}_{11}\le0,
-$$
-
-右端
-
-$$
-\boldsymbol{S}_{22}-\boldsymbol{D}_{22}+2(k_{2}-k_{1})K\ge(1-\frac{H}{D_{0}})\boldsymbol{S}_{22}+2(k_{2}-k_{1})K=-\frac{2k_{1}}{k_{2}-k_{1}}\boldsymbol{S}_{22}+2(k_{2}-k_{1})K>0,
-$$
-
-其中第一式用了 $\boldsymbol{S}_{11}\le0$ 与 $\frac{2k_{2}}{k_{2}-k_{1}}>0$, 第二式用了 $\boldsymbol{S}_{22}\le0$, $\frac{2k_{1}}{k_{2}-k_{1}}>0$ 与 $K>0$. 两式与 (F) 矛盾, 故不存在这样的 $p$.
+左端 $\boldsymbol{S}_{11}+\boldsymbol{D}_{11}\le(1+\frac{H}{D_{0}})\boldsymbol{S}_{11}=\frac{2k_{2}}{k_{2}-k_{1}}\boldsymbol{S}_{11}\le0$, 右端 $\boldsymbol{S}_{22}-\boldsymbol{D}_{22}+2(k_{2}-k_{1})K\ge(1-\frac{H}{D_{0}})\boldsymbol{S}_{22}+2(k_{2}-k_{1})K=-\frac{2k_{1}}{k_{2}-k_{1}}\boldsymbol{S}_{22}+2(k_{2}-k_{1})K>0$, 其中第一式用了 $\boldsymbol{S}_{11}\le0$ 与 $\frac{2k_{2}}{k_{2}-k_{1}}>0$, 第二式用了 $\boldsymbol{S}_{22}\le0$, $\frac{2k_{1}}{k_{2}-k_{1}}>0$ 与 $K>0$. 两式与 (F) 矛盾, 故不存在这样的 $p$.
 
 $\blacksquare$
