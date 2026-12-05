@@ -42,13 +42,9 @@
 
 ### 解答 1.1
 
-(1) 由**定义 2.6.1 (Weingarten 变换/形状算子)** 中的约定 $(g^{\alpha\beta})=(g_{\alpha\beta})^{-1}$, 有 $g^{\alpha\beta}g_{\beta\gamma}=\delta^{\alpha}{}_{\gamma}$. 故 $g^{\alpha\beta}g_{\alpha\beta}=\delta^{\alpha}{}_{\alpha}=\delta^{1}{}_{1}+\delta^{2}{}_{2}=1+1=2$.
+(1) $g^{\alpha\beta}g_{\alpha\beta}=\sum_{\alpha=1,2}\sum_{\beta=1,2}g^{\alpha\beta}g_{\alpha\beta}=2$. $\blacksquare$
 
-$\blacksquare$
-
-(2) 由 $g=\det(g_{\alpha\beta})=g_{11}g_{22}-g_{12}^{2}>0$ 与 $\ln\sqrt{g}=\frac{1}{2}\ln{}g$, $\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\frac{1}{2g}\frac{\partial{}g}{\partial{}u^{\alpha}}$.
-
-对 $g$ 求偏导: $\frac{\partial{}g}{\partial{}u^{\alpha}}=g_{22}\partial_{\alpha}g_{11}-2g_{12}\partial_{\alpha}g_{12}+g_{11}\partial_{\alpha}g_{22}$.
+(2) 已知 $g=\det(g_{\alpha\beta})=g_{11}g_{22}-g_{12}^{2}>0$ 与 $\ln\sqrt{g}=\frac{1}{2}\ln{}g$, $\frac{\partial\ln\sqrt{g}}{\partial{}u^{\alpha}}=\frac{1}{2g}\frac{\partial{}g}{\partial{}u^{\alpha}}$, 则对 $g$ 求偏导: $\frac{\partial{}g}{\partial{}u^{\alpha}}=g_{22}\partial_{\alpha}g_{11}-2g_{12}\partial_{\alpha}g_{12}+g_{11}\partial_{\alpha}g_{22}$.
 
 又 $(g^{\alpha\beta})$ 是 $(g_{\alpha\beta})$ 的逆矩阵, 对 $2\times2$ 情形 $g^{11}=\frac{g_{22}}{g}$, $g^{12}=-\frac{g_{12}}{g}$, $g^{22}=\frac{g_{11}}{g}$, 故 $\frac{1}{2}g^{\xi\beta}\partial_{\alpha}g_{\xi\beta}=\frac{1}{2}(g^{11}\partial_{\alpha}g_{11}+2g^{12}\partial_{\alpha}g_{12}+g^{22}\partial_{\alpha}g_{22})=\frac{g_{22}\partial_{\alpha}g_{11}-2g_{12}\partial_{\alpha}g_{12}+g_{11}\partial_{\alpha}g_{22}}{2g}=\frac{1}{2g}\frac{\partial{}g}{\partial{}u^{\alpha}}$.
 
