@@ -30,7 +30,7 @@
 
 > **定理 3.5.7 (曲率线网参数)**
 > 
-> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u)(\mathrm{d}u^{1})^{2}+g_{22}(u)(\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u)(\mathrm{d}u^{1})^{2}+k_{2}(u)g_{22}(u)(\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
+> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u) (\mathrm{d}u^{1})^{2}+g_{22}(u) (\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u) (\mathrm{d}u^{1})^{2}+k_{2}(u)g_{22}(u) (\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -74,35 +74,48 @@
 
 ## 1.6 (正交曲率线网下 Codazzi 方程的化简)
 
-证明: 当 $(u,v)$ 是曲面的正交曲率线网时, Codazzi 方程可简化为 $L_{v}=HE_{v}$, $N_{u}=HG_{u}$, 其中 $L_{v}=\frac{\partial{}L}{\partial{}v}$, $N_{u}=\frac{\partial{}N}{\partial{}u}$, $E_{v}=\frac{\partial{}E}{\partial{}v}$, $G_{u}=\frac{\partial{}G}{\partial{}u}$.
+证明: 当 $(u,v)$ 是曲面的正交曲率线网时, Codazzi 方程可简化为 $\partial_2b_{11}=H\partial_2g_{11}$, $\partial_1b_{22}=H\partial_1g_{22}$.
 
 ### 解答 1.6
 
-题中的 $E,F,G$ 与 $L,M,N$ 就是 $g_{11},g_{12},g_{22}$ 与 $b_{11},b_{12},b_{22}$; 下面按讲义记号写, 并记 $\partial_{1}=\frac{\partial}{\partial{}u}$, $\partial_{2}=\frac{\partial}{\partial{}v}$. 先看曲率线网给出的对角形. 由**定义 3.5.1 (曲率线)**, 正交曲率线网就是坐标曲线都是曲率线且互相正交的参数; 由**定理 3.5.7 (曲率线网参数)**, 这样的参数正是曲率线网参数, 故 $g_{12}=0$, $b_{12}=0$, $b_{11}=k_{1}g_{11}$, $b_{22}=k_{2}g_{22}$ (A).
+由**定理 3.5.7 (曲率线网参数)**,
 
-由 $(g_{\alpha\beta})$ 对角, 其逆矩阵也对角: $g^{11}=\frac{1}{g_{11}}$, $g^{22}=\frac{1}{g_{22}}$, $g^{12}=0$.
+$$
+g_{12}=0,\quad{}b_{12}=0,\quad{}b_{11}=k_{1}g_{11},\quad{}b_{22}=k_{2}g_{22}.\tag{1.6-1}
+$$
 
-再算出用到的 Christoffel 符号. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式, 并注意 $\partial_{1}g_{12}=\partial_{2}g_{12}=0$ 与 $\partial_{1}g_{11}$, $\partial_{2}g_{11}$ 只需保留真正出现者: $\Gamma^{1}{}_{12}=\Gamma^{1}{}_{21}=\frac{1}{2}g^{11}(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12})=\frac{\partial_{2}g_{11}}{2g_{11}}$ (B), $\Gamma^{2}{}_{11}=\frac{1}{2}g^{22}(2\partial_{1}g_{12}-\partial_{2}g_{11})=-\frac{\partial_{2}g_{11}}{2g_{22}}$ (C), $\Gamma^{1}{}_{22}=\frac{1}{2}g^{11}(2\partial_{2}g_{21}-\partial_{1}g_{22})=-\frac{\partial_{1}g_{22}}{2g_{11}}$ (D), $\Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}=\frac{1}{2}g^{22}(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12})=\frac{\partial_{1}g_{22}}{2g_{22}}$ (E).
+由 $(g_{\alpha\beta})$ 对角, 其逆矩阵也对角: $g^{11}=\frac{1}{g_{11}}$, $g^{22}=\frac{1}{g_{22}}$, $g^{12}=0$. 再算出用到的 Christoffel 符号. 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式, 并注意 $\partial_{1}g_{12}=\partial_{2}g_{12}=0$ 与 $\partial_{1}g_{11}$, $\partial_{2}g_{11}$ 只需保留真正出现者:
+
+$$
+\begin{align*}
+\Gamma^{1}{}_{12}=\Gamma^{1}{}_{21}&=\frac{1}{2}g^{11}(\partial_{1}g_{21}+\partial_{2}g_{11}-\partial_{1}g_{12})=\frac{\partial_{2}g_{11}}{2g_{11}},\tag{1.6-2}\\
+\Gamma^{2}{}_{11}&=\frac{1}{2}g^{22}(2\partial_{1}g_{12}-\partial_{2}g_{11})=-\frac{\partial_{2}g_{11}}{2g_{22}},\tag{1.6-3}\\
+\Gamma^{1}{}_{22}&=\frac{1}{2}g^{11}(2\partial_{2}g_{21}-\partial_{1}g_{22})=-\frac{\partial_{1}g_{22}}{2g_{11}},\tag{1.6-4}\\
+\Gamma^{2}{}_{12}=\Gamma^{2}{}_{21}&=\frac{1}{2}g^{22}(\partial_{1}g_{22}+\partial_{2}g_{12}-\partial_{2}g_{12})=\frac{\partial_{1}g_{22}}{2g_{22}}.\tag{1.6-5}
+\end{align*}
+$$
 
 接着看 Codazzi 方程的 $(1,1,2)$ 分量. 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $\alpha=1$, $\beta=1$, $\gamma=2$: $\partial_{2}b_{11}-\partial_{1}b_{12}+\Gamma^{\varepsilon}{}_{11}b_{\varepsilon2}-\Gamma^{\varepsilon}{}_{12}b_{\varepsilon1}=0$.
 
-由 (A) 中 $b_{12}=0$, 上式第一组 $\Gamma$ 项只剩 $\varepsilon=2$, 第二组只剩 $\varepsilon=1$: $\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=0$ (F).
+由 (1.6-1) 中 $b_{12}=0$, 上式第一组 $\Gamma$ 项只剩 $\varepsilon=2$, 第二组只剩 $\varepsilon=1$:
 
-把 (B)(C)(A) 代入 (F): $\partial_{2}(k_{1}g_{11})-\frac{\partial_{2}g_{11}}{2g_{22}}\cdot{}k_{2}g_{22}-\frac{\partial_{2}g_{11}}{2g_{11}}\cdot{}k_{1}g_{11}=(\partial_{2}k_{1})g_{11}+k_{1}\partial_{2}g_{11}-\frac{k_{2}}{2}\partial_{2}g_{11}-\frac{k_{1}}{2}\partial_{2}g_{11}=0$, 即 $(\partial_{2}k_{1})g_{11}=\frac{k_{2}-k_{1}}{2}\partial_{2}g_{11}$ (G).
+$$
+\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=0.\tag{1.6-6}
+$$
 
-由 (G) 与 $\partial_{2}b_{11}=(\partial_{2}k_{1})g_{11}+k_{1}\partial_{2}g_{11}$, $\partial_{2}b_{11}=\frac{k_{2}-k_{1}}{2}\partial_{2}g_{11}+k_{1}\partial_{2}g_{11}=\frac{k_{1}+k_{2}}{2}\partial_{2}g_{11}=H\partial_{2}g_{11}$, 最后一步用了**定义 3.6.1 (平均曲率与总曲率)** ($H=\frac{k_{1}+k_{2}}{2}$). 即 $L_{v}=HE_{v}$.
+把 (1.6-1) (1.6-2) (1.6-3) 代入 (1.6-6): $\partial_{2}(k_{1}g_{11})-\frac{\partial_{2}g_{11}}{2g_{22}}\cdot{}k_{2}g_{22}-\frac{\partial_{2}g_{11}}{2g_{11}}\cdot{}k_{1}g_{11}=(\partial_{2}k_{1})g_{11}+k_{1}\partial_{2}g_{11}-\frac{k_{2}}{2}\partial_{2}g_{11}-\frac{k_{1}}{2}\partial_{2}g_{11}=0$, 即
 
-$\blacksquare$
+$$
+(\partial_{2}k_{1})g_{11}=\frac{k_{2}-k_{1}}{2}\partial_{2}g_{11}.\tag{1.6-7}
+$$
 
-最后看 Codazzi 方程的 $(2,2,1)$ 分量. 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$: $\partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0$, 由 $b_{12}=0$ 化为 $\partial_{1}b_{22}+\Gamma^{1}{}_{22}b_{11}-\Gamma^{2}{}_{21}b_{22}=0$.
+由 (1.6-7) 与 $\partial_{2}b_{11}=(\partial_{2}k_{1})g_{11}+k_{1}\partial_{2}g_{11}$, $\partial_{2}b_{11}=\frac{k_{2}-k_{1}}{2}\partial_{2}g_{11}+k_{1}\partial_{2}g_{11}=\frac{k_{1}+k_{2}}{2}\partial_{2}g_{11}=H\partial_{2}g_{11}$, 最后一步用了**定义 3.6.1 (平均曲率与总曲率)**. $\blacksquare$
 
-把 (D)(E)(A) 代入: $\partial_{1}(k_{2}g_{22})-\frac{\partial_{1}g_{22}}{2g_{11}}\cdot{}k_{1}g_{11}-\frac{\partial_{1}g_{22}}{2g_{22}}\cdot{}k_{2}g_{22}=(\partial_{1}k_{2})g_{22}+k_{2}\partial_{1}g_{22}-\frac{k_{1}}{2}\partial_{1}g_{22}-\frac{k_{2}}{2}\partial_{1}g_{22}=0$, 即 $(\partial_{1}k_{2})g_{22}=\frac{k_{1}-k_{2}}{2}\partial_{1}g_{22}$, 于是 $\partial_{1}b_{22}=(\partial_{1}k_{2})g_{22}+k_{2}\partial_{1}g_{22}=\frac{k_{1}+k_{2}}{2}\partial_{1}g_{22}=H\partial_{1}g_{22}$, 即 $N_{u}=HG_{u}$.
-
-$\blacksquare$
+最后看 Codazzi 方程的 $(2,2,1)$ 分量. 同法取 $\alpha=2$, $\beta=2$, $\gamma=1$: $\partial_{1}b_{22}-\partial_{2}b_{21}+\Gamma^{\varepsilon}{}_{22}b_{\varepsilon1}-\Gamma^{\varepsilon}{}_{21}b_{\varepsilon2}=0$, 由 $b_{12}=0$ 化为 $\partial_{1}b_{22}+\Gamma^{1}{}_{22}b_{11}-\Gamma^{2}{}_{21}b_{22}=0$. 把 (1.6-1) (1.6-4) (1.6-5) 代入: $\partial_{1}(k_{2}g_{22})-\frac{\partial_{1}g_{22}}{2g_{11}}\cdot{}k_{1}g_{11}-\frac{\partial_{1}g_{22}}{2g_{22}}\cdot{}k_{2}g_{22}=(\partial_{1}k_{2})g_{22}+k_{2}\partial_{1}g_{22}-\frac{k_{1}}{2}\partial_{1}g_{22}-\frac{k_{2}}{2}\partial_{1}g_{22}=0$, 即 $(\partial_{1}k_{2})g_{22}=\frac{k_{1}-k_{2}}{2}\partial_{1}g_{22}$, 于是 $\partial_{1}b_{22}=(\partial_{1}k_{2})g_{22}+k_{2}\partial_{1}g_{22}=\frac{k_{1}+k_{2}}{2}\partial_{1}g_{22}=H\partial_{1}g_{22}$. $\blacksquare$
 
 ## 1.7 (常平均曲率曲面的两种可能)
 
-证明: 平均曲率为常数的曲面, 或是全脐点曲面, 或者它的第一, 第二基本形式可以表示为 $\mathrm{I}=\lambda(u,v)(\mathrm{d}u^{2}+\mathrm{d}v^{2})\,(\lambda>0)$, $\mathrm{II}=(1+\lambda{}H)\mathrm{d}u^{2}-(1-\lambda{}H)\mathrm{d}v^{2}$.
+证明: 平均曲率为常数的曲面, 或是全脐点曲面, 或者它的第一, 第二基本形式可以表示为 $\mathrm{I}=\lambda(u,v) (\mathrm{d}u^{2}+\mathrm{d}v^{2})\,(\lambda>0)$, $\mathrm{II}=(1+\lambda{}H)\mathrm{d}u^{2}-(1-\lambda{}H)\mathrm{d}v^{2}$.
 
 ### 解答 1.7
 
@@ -128,7 +141,7 @@ $\blacksquare$
 
 ## 1.8 (第一, 第二基本形式系数全为常数的曲面)
 
-证明: 第一, 第二基本形式的系数 $E,F,G,L,M,N$ 均为常数的曲面是平面或圆柱面.
+证明: 第一, 第二基本形式的系数 $g_{11},g_{12},g_{22},b_{11},b_{12},b_{12}$ 均为常数的曲面是平面或圆柱面.
 
 ### 解答 1.8
 
@@ -148,7 +161,7 @@ $\blacksquare$
 
 以下作常值线性参数变换使 $(a^{1},a^{2})=(1,0)$: 这样的变换把 $g_{\alpha\beta},b_{\alpha\beta}$ 变为仍然为常数的矩阵, 且不改变曲面, 故可设 $b_{1\beta}=0$, $(\beta=1,2)$, 即 $b_{11}=b_{12}=b_{21}=0$ (F).
 
-然后看 $\boldsymbol{r}_{1}$ 是常向量. 由**定义 2.7.2 (自然标架的运动方程)** 的运动方程第二式与 (A)(F): $\partial_{\beta}\boldsymbol{r}_{1}=\Gamma^{\gamma}{}_{1\beta}\boldsymbol{r}_{\gamma}+b_{1\beta}\boldsymbol{n}=0$, $(\beta=1,2)$, 故 $\boldsymbol{r}_{1}\equiv\boldsymbol{\xi}$ 是常向量; 因参数表示正则, $\boldsymbol{\xi}=\boldsymbol{r}_{1}\ne0$.
+然后看 $\boldsymbol{r}_{1}$ 是常向量. 由**定义 2.7.2 (自然标架的运动方程)** 的运动方程第二式与 (A) (F): $\partial_{\beta}\boldsymbol{r}_{1}=\Gamma^{\gamma}{}_{1\beta}\boldsymbol{r}_{\gamma}+b_{1\beta}\boldsymbol{n}=0$, $(\beta=1,2)$, 故 $\boldsymbol{r}_{1}\equiv\boldsymbol{\xi}$ 是常向量; 因参数表示正则, $\boldsymbol{\xi}=\boldsymbol{r}_{1}\ne0$.
 
 然后看曲面是柱面. 由 $\partial_{1}\boldsymbol{r}=\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 对 $u$ 积分, 得 $\boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\,\boldsymbol{\xi}$, $\boldsymbol{c}(v):=\boldsymbol{r}(0,v)$ (G).
 
@@ -158,7 +171,7 @@ $\blacksquare$
 
 然后看把准线改为与直母线正交, 再证它是圆. 取 $\lvert\boldsymbol{\xi}\rvert=1$ 并把 (G) 写成 $\boldsymbol{r}(u,v)=\boldsymbol{c}(v)+u\boldsymbol{\xi}$; 记 $\rho:=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang$, 则 $g_{12}=\lang\boldsymbol{r}_{1},\boldsymbol{r}_{2}\rang=\lang\boldsymbol{\xi},\boldsymbol{c}'\rang=\rho$, 且 $\rho$ 为常数 (因 $g_{12}$ 为常数). 令 $\tilde{\boldsymbol{c}}(v):=\boldsymbol{c}(v)-\rho\,v\,\boldsymbol{\xi}$, $w:=u+\rho\,v$, 则由 $\boldsymbol{\xi}$ 为常向量, $\tilde{\boldsymbol{c}}'=\boldsymbol{c}'-\rho\boldsymbol{\xi}$ 与 $\partial_{1}$ 无关, 且 $\boldsymbol{r}=\boldsymbol{c}(v)+u\boldsymbol{\xi}=\tilde{\boldsymbol{c}}(v)+(u+\rho{}v)\boldsymbol{\xi}=\tilde{\boldsymbol{c}}(v)+w\,\boldsymbol{\xi}$, $\lang\tilde{\boldsymbol{c}}',\boldsymbol{\xi}\rang=\lang\boldsymbol{c}',\boldsymbol{\xi}\rang-\rho=0$.
 
-(这是常系数的线性换元, 故 $g_{\alpha\beta},b_{\alpha\beta}$ 仍为常数, 曲面不变.) 于是以下可设 $g_{11}=1$, $g_{12}=0$, $g_{22}=\lvert\boldsymbol{c}'\rvert^{2}=:\Lambda>0\,(\text{常数})$, $b_{11}=b_{12}=0$, $b_{22}\ne0\,(\text{常数})$ (H), 其中 $b_{11}=\lang\partial_{1}\boldsymbol{r}_{1},\boldsymbol{n}\rang=0$ 因 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 为常向量, $\Lambda>0$ 因 $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 正交且非零, $b_{12}=0$ 与 $b_{22}\ne0$ 由 (C)(F).
+(这是常系数的线性换元, 故 $g_{\alpha\beta},b_{\alpha\beta}$ 仍为常数, 曲面不变.) 于是以下可设 $g_{11}=1$, $g_{12}=0$, $g_{22}=\lvert\boldsymbol{c}'\rvert^{2}=:\Lambda>0\,(\text{常数})$, $b_{11}=b_{12}=0$, $b_{22}\ne0\,(\text{常数})$ (H), 其中 $b_{11}=\lang\partial_{1}\boldsymbol{r}_{1},\boldsymbol{n}\rang=0$ 因 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 为常向量, $\Lambda>0$ 因 $\boldsymbol{c}'=\boldsymbol{r}_{2}$ 与 $\boldsymbol{r}_{1}=\boldsymbol{\xi}$ 正交且非零, $b_{12}=0$ 与 $b_{22}\ne0$ 由 (C) (F).
 
 由于 $\mathrm{II}$ 的 $b_{22}$ 就是 $\lang\boldsymbol{c}'',\boldsymbol{n}\rang$, 故 $\lang\boldsymbol{c}'',\boldsymbol{c}'\rang=\frac{1}{2}\partial_{2}\lang\boldsymbol{c}',\boldsymbol{c}'\rang=\frac{1}{2}\partial_{2}g_{22}=0$, $\lang\boldsymbol{c}'',\boldsymbol{\xi}\rang=\partial_{2}\lang\boldsymbol{c}',\boldsymbol{\xi}\rang=0$, $\lang\boldsymbol{c}'',\boldsymbol{n}\rang=b_{22}$.
 
@@ -214,11 +227,11 @@ $\blacksquare$
 
 把 (C) 代入并通分: $r=-\frac{F_{xx}F_{z}^{2}-2F_{xz}F_{x}F_{z}+F_{zz}F_{x}^{2}}{F_{z}^{3}}$, $t=-\frac{F_{yy}F_{z}^{2}-2F_{yz}F_{y}F_{z}+F_{zz}F_{y}^{2}}{F_{z}^{3}}$, $s=-\frac{F_{xy}F_{z}^{2}-F_{xz}F_{y}F_{z}-F_{yz}F_{x}F_{z}+F_{zz}F_{x}F_{y}}{F_{z}^{3}}$ (D).
 
-最后看总曲率. 由**定理 4.2.2 (Gauss 绝妙定理)** 与 (A)(B), $K=\frac{b_{11}b_{22}-b_{12}^{2}}{g_{11}g_{22}-g_{12}^{2}}=\frac{rt-s^{2}}{W^{4}}$ (E).
+最后看总曲率. 由**定理 4.2.2 (Gauss 绝妙定理)** 与 (A) (B), $K=\frac{b_{11}b_{22}-b_{12}^{2}}{g_{11}g_{22}-g_{12}^{2}}=\frac{rt-s^{2}}{W^{4}}$ (E).
 
 又由 (C) 与 $W^{2}=1+p^{2}+q^{2}$, $W^{2}=1+\frac{F_{x}^{2}+F_{y}^{2}}{F_{z}^{2}}=\frac{F_{x}^{2}+F_{y}^{2}+F_{z}^{2}}{F_{z}^{2}}$, 即 $W^{4}=\frac{\lvert\nabla{}F\rvert^{4}}{F_{z}^{4}}$ (F).
 
-把 (D)(F) 代入 (E). 记 $\Omega:=F_{x}^{2}(F_{yy}F_{zz}-F_{yz}^{2})+F_{y}^{2}(F_{xx}F_{zz}-F_{xz}^{2})+F_{z}^{2}(F_{xx}F_{yy}-F_{xy}^{2})+2F_{x}F_{y}(F_{xz}F_{yz}-F_{xy}F_{zz})+2F_{y}F_{z}(F_{xy}F_{xz}-F_{yz}F_{xx})+2F_{x}F_{z}(F_{xy}F_{yz}-F_{xz}F_{yy})$, 则逐项展开并合并同类项得 $rt-s^{2}=\frac{\Omega}{F_{z}^{4}}$, 故 $K=\frac{\Omega}{F_{z}^{4}}\cdot\frac{F_{z}^{4}}{\lvert\nabla{}F\rvert^{4}}=\frac{\Omega}{\lvert\nabla{}F\rvert^{4}}$.
+把 (D) (F) 代入 (E). 记 $\Omega:=F_{x}^{2}(F_{yy}F_{zz}-F_{yz}^{2})+F_{y}^{2}(F_{xx}F_{zz}-F_{xz}^{2})+F_{z}^{2}(F_{xx}F_{yy}-F_{xy}^{2})+2F_{x}F_{y}(F_{xz}F_{yz}-F_{xy}F_{zz})+2F_{y}F_{z}(F_{xy}F_{xz}-F_{yz}F_{xx})+2F_{x}F_{z}(F_{xy}F_{yz}-F_{xz}F_{yy})$, 则逐项展开并合并同类项得 $rt-s^{2}=\frac{\Omega}{F_{z}^{4}}$, 故 $K=\frac{\Omega}{F_{z}^{4}}\cdot\frac{F_{z}^{4}}{\lvert\nabla{}F\rvert^{4}}=\frac{\Omega}{\lvert\nabla{}F\rvert^{4}}$.
 
 即 $K=\frac{F_{x}^{2}(F_{yy}F_{zz}-F_{yz}^{2})+F_{y}^{2}(F_{xx}F_{zz}-F_{xz}^{2})+F_{z}^{2}(F_{xx}F_{yy}-F_{xy}^{2})+2F_{x}F_{y}(F_{xz}F_{yz}-F_{xy}F_{zz})+2F_{y}F_{z}(F_{xy}F_{xz}-F_{yz}F_{xx})+2F_{x}F_{z}(F_{xy}F_{yz}-F_{xz}F_{yy})}{(F_{x}^{2}+F_{y}^{2}+F_{z}^{2})^{2}}$.
 
@@ -236,9 +249,9 @@ $\blacksquare$
 
 由**例 5.2.1 (旋转面及其主曲率)**, $(x^{2})'=1$, $(x^{2})''=0$, $(x^{3})'=\varphi'$, $(x^{3})''=\varphi''$, 故 $A=(x^{2})'^{2}+(x^{3})'^{2}=1+\varphi'^{2}$, $g_{11}=1+\varphi'^{2}$, $g_{22}=u^{2}$, $b_{11}=\frac{(x^{2})'(x^{3})''-(x^{2})''(x^{3})'}{\sqrt{A}}=\frac{\varphi''}{\sqrt{1+\varphi'^{2}}}$, $b_{22}=\frac{x^{2}(x^{3})'}{\sqrt{A}}=\frac{u\varphi'}{\sqrt{1+\varphi'^{2}}}$ (B).
 
-接着看解出母线. 由 (A)(B), $g_{11}=1+u^{2}$ 要求 $\varphi'^{2}=u^{2}$, 取 $\varphi'=u$; 又 $b_{22}=u^{2}/\sqrt{1+u^{2}}$ 要求 $\frac{u\varphi'}{\sqrt{1+\varphi'^{2}}}=\frac{u^{2}}{\sqrt{1+u^{2}}}$, 以 $\varphi'=u$ 代入左端得 $\frac{u^{2}}{\sqrt{1+u^{2}}}$, 与右端相同, 故此式自动满足. 再由 $b_{11}$: $\frac{\varphi''}{\sqrt{1+\varphi'^{2}}}=\frac{1}{\sqrt{1+u^{2}}}$, 以 $\varphi'=u$, $\varphi''=1$ 代入左端得 $\frac{1}{\sqrt{1+u^{2}}}$, 亦满足. 故 $\varphi'=u$, 积分得 $\varphi(u)=\frac{u^{2}}{2}$ (常数项对应沿轴平移).
+接着看解出母线. 由 (A) (B), $g_{11}=1+u^{2}$ 要求 $\varphi'^{2}=u^{2}$, 取 $\varphi'=u$; 又 $b_{22}=u^{2}/\sqrt{1+u^{2}}$ 要求 $\frac{u\varphi'}{\sqrt{1+\varphi'^{2}}}=\frac{u^{2}}{\sqrt{1+u^{2}}}$, 以 $\varphi'=u$ 代入左端得 $\frac{u^{2}}{\sqrt{1+u^{2}}}$, 与右端相同, 故此式自动满足. 再由 $b_{11}$: $\frac{\varphi''}{\sqrt{1+\varphi'^{2}}}=\frac{1}{\sqrt{1+u^{2}}}$, 以 $\varphi'=u$, $\varphi''=1$ 代入左端得 $\frac{1}{\sqrt{1+u^{2}}}$, 亦满足. 故 $\varphi'=u$, 积分得 $\varphi(u)=\frac{u^{2}}{2}$ (常数项对应沿轴平移).
 
-最后看结论与唯一性. 于是所求曲面可取为旋转抛物面 $\boldsymbol{r}(u,v)=(u\cos{}v,u\sin{}v,\frac{u^{2}}{2})$, 且由 (A)(B) 的验算, 它的第一, 第二基本形式正是题给的两个二次微分式. 由**定理 4.1.3 (曲面的基本定理)**, 以给定 $\varphi,\psi$ 为第一, 第二基本形式的曲面在 $E^{3}$ 的刚体运动意义下唯一 (初始法向的取反只把 $\mathrm{II}$ 变号, 与题给 $\mathrm{II}$ 的符号相符, 故解在刚体运动与定向的意义下唯一).
+最后看结论与唯一性. 于是所求曲面可取为旋转抛物面 $\boldsymbol{r}(u,v)=(u\cos{}v,u\sin{}v,\frac{u^{2}}{2})$, 且由 (A) (B) 的验算, 它的第一, 第二基本形式正是题给的两个二次微分式. 由**定理 4.1.3 (曲面的基本定理)**, 以给定 $\varphi,\psi$ 为第一, 第二基本形式的曲面在 $E^{3}$ 的刚体运动意义下唯一 (初始法向的取反只把 $\mathrm{II}$ 变号, 与题给 $\mathrm{II}$ 的符号相符, 故解在刚体运动与定向的意义下唯一).
 
 $\blacksquare$
 
@@ -260,7 +273,7 @@ $\blacksquare$
 
 取 Codazzi 方程 (**推导 4.1.2 (Gauss 方程与 Codazzi 方程)**) 的 $(1,1,2)$ 分量 $\alpha=\beta=1$, $\gamma=2$: $\partial_{2}b_{11}-\partial_{1}b_{12}+\Gamma^{\varepsilon}{}_{11}b_{\varepsilon2}-\Gamma^{\varepsilon}{}_{12}b_{\varepsilon1}=0\,\Longrightarrow\,\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=0$.
 
-把 (A)(B) 代入: $\partial_{2}(\lambda{}E)-\frac{\partial_{2}E}{2G}\cdot\lambda{}G-\frac{\partial_{2}E}{2E}\cdot\lambda{}E=(\partial_{2}\lambda)E+\lambda\partial_{2}E-\frac{\lambda}{2}\partial_{2}E-\frac{\lambda}{2}\partial_{2}E=(\partial_{2}\lambda)E=0$.
+把 (A) (B) 代入: $\partial_{2}(\lambda{}E)-\frac{\partial_{2}E}{2G}\cdot\lambda{}G-\frac{\partial_{2}E}{2E}\cdot\lambda{}E=(\partial_{2}\lambda)E+\lambda\partial_{2}E-\frac{\lambda}{2}\partial_{2}E-\frac{\lambda}{2}\partial_{2}E=(\partial_{2}\lambda)E=0$.
 
 因 $E>0$, 得 $\partial_{2}\lambda=0$. 同法取 $\alpha=\beta=2$, $\gamma=1$ 的分量并用 $\Gamma^{1}{}_{22}$, $\Gamma^{2}{}_{21}$ 得 $(\partial_{1}\lambda)G=0$, 即 $\partial_{1}\lambda=0$. 故 $\lambda\equiv\text{常数}$ (C).
 
