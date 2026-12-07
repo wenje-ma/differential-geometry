@@ -2,11 +2,11 @@
 
 > **定义 1.2.5 (弧长参数化)**
 > 
-> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}|\boldsymbol{r}'(u)|\,\mathrm{d}u=\mathrm{len}(.\boldsymbol{r}|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
+> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}|\boldsymbol{r}'(u)|\,du=\mathrm{len}(.\boldsymbol{r}|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
 
 > **命题 1.2.7 (弧长参数的判别)**
 > 
-> 设 $\boldsymbol{r}=\boldsymbol{r}(t)$ 是正则 $C^{k}$ 曲线, 则 $t$ 是弧长参数当且仅当 $|\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}|\equiv1$.
+> 设 $\boldsymbol{r}=\boldsymbol{r}(t)$ 是正则 $C^{k}$ 曲线, 则 $t$ 是弧长参数当且仅当 $|\frac{d\boldsymbol{r}}{dt}|\equiv1$.
 
 > **定义 1.5.3 (曲率与主法向量)**
 > 
@@ -18,7 +18,7 @@
 
 > **定义 1.5.6 (空间 Frenet 方程)**
 > 
-> $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}=\begin{bmatrix}0&\kappa&0\\-\kappa&0&\tau\\0&-\tau&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}$, 即 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$.
+> $\frac{d}{ds}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}=\begin{bmatrix}0&\kappa&0\\-\kappa&0&\tau\\0&-\tau&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}$, 即 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$.
 
 > **定理 1.5.9 (空间曲线基本定理)**
 > 
@@ -30,11 +30,11 @@
 
 > **例 1.8.1 (切线像)**
 > 
-> 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 是以弧长 $s$ 为参数的正则曲线, 且 $\kappa(s)>0$ 对一切 $s$ 成立, Frenet 标架为 $\{\boldsymbol{t},\boldsymbol{n},\boldsymbol{b}\}$. 单位切向量 $\boldsymbol{t}(s)$ 可视作单位球面 $S^{2}(1)$ 上的一条曲线 $\tilde{\boldsymbol{r}}(s):=\boldsymbol{t}(s)$, 称为 $\boldsymbol{r}$ 的切线像. 以 $\sigma$ 记切线像的弧长参数, 则 $\mathrm{d}\sigma=\kappa\,\mathrm{d}s$, 且切线像的曲率与挠率为 $\kappa=\sqrt{1+(\frac{\tau}{\kappa})^{2}}$, $\tau=\frac{1}{\kappa}\cdot\frac{(\frac{\tau}{\kappa})'}{1+(\frac{\tau}{\kappa})^{2}}$.
+> 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 是以弧长 $s$ 为参数的正则曲线, 且 $\kappa(s)>0$ 对一切 $s$ 成立, Frenet 标架为 $\{\boldsymbol{t},\boldsymbol{n},\boldsymbol{b}\}$. 单位切向量 $\boldsymbol{t}(s)$ 可视作单位球面 $S^{2}(1)$ 上的一条曲线 $\tilde{\boldsymbol{r}}(s):=\boldsymbol{t}(s)$, 称为 $\boldsymbol{r}$ 的切线像. 以 $\sigma$ 记切线像的弧长参数, 则 $d\sigma=\kappa\,ds$, 且切线像的曲率与挠率为 $\kappa=\sqrt{1+(\frac{\tau}{\kappa})^{2}}$, $\tau=\frac{1}{\kappa}\cdot\frac{(\frac{\tau}{\kappa})'}{1+(\frac{\tau}{\kappa})^{2}}$.
 
 ## 1.11 (副法向量积分曲线与曲率挠率互换)
 
-设弧长参数曲线 $C:\boldsymbol{r}=\boldsymbol{r}(s)$ 的曲率 $\kappa>0$, 挠率 $\tau>0$, $\boldsymbol{b}(s)$ 是 $\boldsymbol{r}$ 的副法向量, 定义曲线 $\tilde{C}$: $\tilde{\boldsymbol{r}}(s)=\int_0^s\boldsymbol{b}(u)\mathrm{d}u$. 证明: $s$ 是曲线 $\tilde{C}$ 的弧长参数且 $\tilde\kappa=\tau$, $\tilde\tau=\kappa$;
+设弧长参数曲线 $C:\boldsymbol{r}=\boldsymbol{r}(s)$ 的曲率 $\kappa>0$, 挠率 $\tau>0$, $\boldsymbol{b}(s)$ 是 $\boldsymbol{r}$ 的副法向量, 定义曲线 $\tilde{C}$: $\tilde{\boldsymbol{r}}(s)=\int_0^s\boldsymbol{b}(u)du$. 证明: $s$ 是曲线 $\tilde{C}$ 的弧长参数且 $\tilde\kappa=\tau$, $\tilde\tau=\kappa$;
 
 ### 解答 1.11
 
@@ -46,7 +46,7 @@
 
 ### 解答 1.12
 
-由**定义 1.5.6 (空间 Frenet 方程)**, $\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}s}=\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, 故依据**定义 1.2.5 (弧长参数化)**, 切线像的弧长参数 $\tilde{s}$ 满足 $\frac{\mathrm{d}\tilde{s}}{\mathrm{d}s}=|\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}s}|=\kappa$, 则 $\tilde{\boldsymbol{t}}=\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}\tilde{s}}=\frac1\kappa\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}s}=\boldsymbol{n}$. 定义 $\lambda=\frac\tau\kappa$, 进而 $\frac{\mathrm{d}\tilde{\boldsymbol{t}}}{\mathrm{d}\tilde{s}}=\frac{1}{\kappa}(-\kappa\boldsymbol{t}+\tau\boldsymbol{b})=-\boldsymbol{t}+\lambda\boldsymbol{b}$. 则 $\tilde{\kappa}=|\frac{\mathrm{d}\tilde{\boldsymbol{t}}}{\mathrm{d}\tilde{s}}|=\sqrt{1+\lambda^{2}}$, $\blacksquare$ 且 $\tilde{\boldsymbol{n}}=\frac{\mathrm{d}\tilde{\boldsymbol{t}}}{\mathrm{d}\tilde{s}}/|\frac{\mathrm{d}\tilde{\boldsymbol{t}}}{\mathrm{d}\tilde{s}}|=\frac{-\boldsymbol{t}+\lambda\boldsymbol{b}}{\sqrt{1+\lambda^{2}}}$, $\tilde{\boldsymbol{b}}=\tilde{\boldsymbol{t}}\wedge\tilde{\boldsymbol{n}}=\frac{\boldsymbol{b}+\lambda\boldsymbol{t}}{\sqrt{1+\lambda^{2}}}$. 对 $\tilde{\boldsymbol{b}}$ 求导, 记 $\lambda'=\frac{\mathrm{d}\lambda}{\mathrm{d}s}$, $\frac{\mathrm{d}\tilde{\boldsymbol{b}}}{\mathrm{d}s}=\frac{(-\tau\boldsymbol{n}+\lambda'\boldsymbol{t}+\lambda\kappa\boldsymbol{n})(1+\lambda^{2})-\lambda\lambda'(\boldsymbol{b}+\lambda\boldsymbol{t})}{(1+\lambda^{2})^{3/2}}=\frac{\lambda'(\boldsymbol{t}-\lambda\boldsymbol{b})}{(1+\lambda^{2})^{3/2}}=\frac{-\lambda'\sqrt{1+\lambda^{2}}\,\tilde{\boldsymbol{n}}}{(1+\lambda^{2})^{3/2}}=-\frac{\lambda'}{1+\lambda^{2}}\tilde{\boldsymbol{n}}$. 则 $\frac{\mathrm{d}\tilde{\boldsymbol{b}}}{\mathrm{d}\tilde{s}}=-\frac{1}{\kappa}\cdot\frac{\lambda'}{1+\lambda^{2}}\tilde{\boldsymbol{n}}$, 与 $\frac{\mathrm{d}\tilde{\boldsymbol{b}}}{\mathrm{d}\tilde{s}}=-\tilde{\tau}\,\tilde{\boldsymbol{n}}$ 比较, 由 $\tilde{\boldsymbol{n}}\ne\boldsymbol0$ 得 $\tilde\tau=\frac{1}{\kappa}\cdot\frac{\lambda'}{1+\lambda^{2}}$. $\blacksquare$
+由**定义 1.5.6 (空间 Frenet 方程)**, $\frac{d\tilde{\boldsymbol{r}}}{ds}=\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, 故依据**定义 1.2.5 (弧长参数化)**, 切线像的弧长参数 $\tilde{s}$ 满足 $\frac{d\tilde{s}}{ds}=|\frac{d\tilde{\boldsymbol{r}}}{ds}|=\kappa$, 则 $\tilde{\boldsymbol{t}}=\frac{d\tilde{\boldsymbol{r}}}{d\tilde{s}}=\frac1\kappa\frac{d\tilde{\boldsymbol{r}}}{ds}=\boldsymbol{n}$. 定义 $\lambda=\frac\tau\kappa$, 进而 $\frac{d\tilde{\boldsymbol{t}}}{d\tilde{s}}=\frac{1}{\kappa}(-\kappa\boldsymbol{t}+\tau\boldsymbol{b})=-\boldsymbol{t}+\lambda\boldsymbol{b}$. 则 $\tilde{\kappa}=|\frac{d\tilde{\boldsymbol{t}}}{d\tilde{s}}|=\sqrt{1+\lambda^{2}}$, $\blacksquare$ 且 $\tilde{\boldsymbol{n}}=\frac{d\tilde{\boldsymbol{t}}}{d\tilde{s}}/|\frac{d\tilde{\boldsymbol{t}}}{d\tilde{s}}|=\frac{-\boldsymbol{t}+\lambda\boldsymbol{b}}{\sqrt{1+\lambda^{2}}}$, $\tilde{\boldsymbol{b}}=\tilde{\boldsymbol{t}}\wedge\tilde{\boldsymbol{n}}=\frac{\boldsymbol{b}+\lambda\boldsymbol{t}}{\sqrt{1+\lambda^{2}}}$. 对 $\tilde{\boldsymbol{b}}$ 求导, 记 $\lambda'=\frac{d\lambda}{ds}$, $\frac{d\tilde{\boldsymbol{b}}}{ds}=\frac{(-\tau\boldsymbol{n}+\lambda'\boldsymbol{t}+\lambda\kappa\boldsymbol{n})(1+\lambda^{2})-\lambda\lambda'(\boldsymbol{b}+\lambda\boldsymbol{t})}{(1+\lambda^{2})^{3/2}}=\frac{\lambda'(\boldsymbol{t}-\lambda\boldsymbol{b})}{(1+\lambda^{2})^{3/2}}=\frac{-\lambda'\sqrt{1+\lambda^{2}}\,\tilde{\boldsymbol{n}}}{(1+\lambda^{2})^{3/2}}=-\frac{\lambda'}{1+\lambda^{2}}\tilde{\boldsymbol{n}}$. 则 $\frac{d\tilde{\boldsymbol{b}}}{d\tilde{s}}=-\frac{1}{\kappa}\cdot\frac{\lambda'}{1+\lambda^{2}}\tilde{\boldsymbol{n}}$, 与 $\frac{d\tilde{\boldsymbol{b}}}{d\tilde{s}}=-\tilde{\tau}\,\tilde{\boldsymbol{n}}$ 比较, 由 $\tilde{\boldsymbol{n}}\ne\boldsymbol0$ 得 $\tilde\tau=\frac{1}{\kappa}\cdot\frac{\lambda'}{1+\lambda^{2}}$. $\blacksquare$
 
 ## 1.16 (曲率作为切线距离的二阶逼近)
 
@@ -88,8 +88,8 @@ $$
 
 ## 2 (非平凡纽结全曲率的下确界)
 
-回忆 Fáry-Milnor 定理: 设 $\gamma:[0,L]\to{}E^{3}$ 是一条光滑弧长参数简单闭曲线. 如果 $\gamma$ 是一个非平凡纽结, 则其全曲率积分满足 $\int_\gamma\kappa(s)\mathrm{d}s>4\pi$. 思考: 是否存在 $\varepsilon>0$, 对任何非平凡纽结 $\gamma$, 满足 $\int_\gamma\kappa(s)\mathrm{d}s\ge4\pi+\varepsilon$? 若存在, 请证明; 若不存在, 请说明理由.
+回忆 Fáry-Milnor 定理: 设 $\gamma:[0,L]\to{}E^{3}$ 是一条光滑弧长参数简单闭曲线. 如果 $\gamma$ 是一个非平凡纽结, 则其全曲率积分满足 $\int_\gamma\kappa(s)ds>4\pi$. 思考: 是否存在 $\varepsilon>0$, 对任何非平凡纽结 $\gamma$, 满足 $\int_\gamma\kappa(s)ds\ge4\pi+\varepsilon$? 若存在, 请证明; 若不存在, 请说明理由.
 
 ### 解答 2
 
-不存在这样的 $\varepsilon>0$; 全体非平凡纽结的全曲率的下确界恰为 $4\pi$. 若存在 $\varepsilon>0$ 使一切非平凡纽结满足 $\int_{\gamma}\kappa\,\mathrm{d}s\ge4\pi+\varepsilon$, 则存在一个 $\delta<\varepsilon$ 的纽结, 得 $\int_{\gamma}\kappa\,\mathrm{d}s<4\pi+\delta<4\pi+\varepsilon$, 矛盾. 故不存在这样的 $\varepsilon$, 下确界 $4\pi$ 被任意接近而不被取到. $\blacksquare$
+不存在这样的 $\varepsilon>0$; 全体非平凡纽结的全曲率的下确界恰为 $4\pi$. 若存在 $\varepsilon>0$ 使一切非平凡纽结满足 $\int_{\gamma}\kappa\,ds\ge4\pi+\varepsilon$, 则存在一个 $\delta<\varepsilon$ 的纽结, 得 $\int_{\gamma}\kappa\,ds<4\pi+\delta<4\pi+\varepsilon$, 矛盾. 故不存在这样的 $\varepsilon$, 下确界 $4\pi$ 被任意接近而不被取到. $\blacksquare$

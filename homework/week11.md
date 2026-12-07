@@ -10,7 +10,7 @@
 
 > **定理 3.5.7 (曲率线网参数)**
 > 
-> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u)(\mathrm{d}u^{1})^{2}+g_{22}(u)(\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u)(\mathrm{d}u^{1})^{2}+k_{2}(u)g_{22}(u)(\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
+> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u)(du^{1})^{2}+g_{22}(u)(du^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u)(du^{1})^{2}+k_{2}(u)g_{22}(u)(du^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -62,7 +62,7 @@
 
 > **推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)**
 > 
-> 设 $\Sigma$ 是 $E^3$ 的紧致曲面, 则 $\int_\Sigma{}K\,\mathrm{d}A=2\pi\chi(\Sigma)$.
+> 设 $\Sigma$ 是 $E^3$ 的紧致曲面, 则 $\int_\Sigma{}K\,dA=2\pi\chi(\Sigma)$.
 
 > **说明 10.8.3 (Euler 示性数与亏格)**
 > 
@@ -90,9 +90,9 @@ $\blacksquare$
 
 $S$ 紧致而 $d$ 连续, 最大值点 $q_{0}$ 存在. 记 $f:=d$, 它在 $q_{0}$ 处取到 $S$ 上的最大值.
 
-先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点, $\mathrm{d}(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rang\mathrm{d}u^{\alpha}=0$, 即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使 $q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0})$.
+先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点, $d(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rangdu^{\alpha}=0$, 即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使 $q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0})$.
 
-再证每个切方向的法曲率都与 $\lambda$ 反号. 取 $S$ 上过 $q_{0}$ 的弧长参数曲线 $\gamma(s)$, $\gamma(0)=q_{0}$, 记 $\boldsymbol{v}:=\dot\gamma(0)$. 因 $0$ 是 $s\mapsto{}f(\gamma(s))$ 的极大值点, 而 $\frac{\mathrm{d}^{2}}{\mathrm{d}s^{2}}f(\gamma(s))(0)=\lang\ddot\gamma(0),q_{0}-p_{0}\rang+|\dot\gamma(0)|^{2}=\lambda{}k_{n}(\boldsymbol{v})+1$, 其中中间一步由 $f(\gamma(s))=\frac12|\gamma(s)-p_{0}|^{2}$ 与 $|\dot\gamma|=1$ 得, 末一步由**推导 6.1.1 (曲面上曲线的二阶分解)** 的法向部分 $k_{n}\boldsymbol{n}$ 得 $k_{n}(\boldsymbol{v})=\lang\ddot\gamma(0),\boldsymbol{n}(q_{0})\rang$. 故 $0\ge\lambda{}k_{n}(\boldsymbol{v})+1$, 即 $\lambda{}k_{n}(\boldsymbol{v})\le-1$, 对 $q_{0}$ 处的每个单位切向量 $\boldsymbol{v}$ 成立.
+再证每个切方向的法曲率都与 $\lambda$ 反号. 取 $S$ 上过 $q_{0}$ 的弧长参数曲线 $\gamma(s)$, $\gamma(0)=q_{0}$, 记 $\boldsymbol{v}:=\dot\gamma(0)$. 因 $0$ 是 $s\mapsto{}f(\gamma(s))$ 的极大值点, 而 $\frac{d^{2}}{ds^{2}}f(\gamma(s))(0)=\lang\ddot\gamma(0),q_{0}-p_{0}\rang+|\dot\gamma(0)|^{2}=\lambda{}k_{n}(\boldsymbol{v})+1$, 其中中间一步由 $f(\gamma(s))=\frac12|\gamma(s)-p_{0}|^{2}$ 与 $|\dot\gamma|=1$ 得, 末一步由**推导 6.1.1 (曲面上曲线的二阶分解)** 的法向部分 $k_{n}\boldsymbol{n}$ 得 $k_{n}(\boldsymbol{v})=\lang\ddot\gamma(0),\boldsymbol{n}(q_{0})\rang$. 故 $0\ge\lambda{}k_{n}(\boldsymbol{v})+1$, 即 $\lambda{}k_{n}(\boldsymbol{v})\le-1$, 对 $q_{0}$ 处的每个单位切向量 $\boldsymbol{v}$ 成立.
 
 取 $\boldsymbol{v}$ 为 $q_{0}$ 处的两个单位主方向, 由**命题 3.3.3 (Euler 公式)** ($\theta=0$ 与 $\theta=\frac{\pi}{2}$), 相应的法曲率就是主曲率 $k_{1},k_{2}$, 故 $\lambda{}k_{1}\le-1$, $\lambda{}k_{2}\le-1$. 这两式说明 $k_{1},k_{2}$ 都与 $\lambda$ 反号, 从而互相同号, 并且 $|k_{\alpha}|\ge\frac{1}{|\lambda|}$ ($\alpha=1,2$). 由**定义 3.6.1 (平均曲率与总曲率)**, $K(q_{0})=k_{1}k_{2}=|k_{1}k_{2}|\ge\frac{1}{\lambda^{2}}>0$.
 
@@ -132,11 +132,11 @@ $\blacksquare$
 
 $\blacksquare$
 
-再看 $K=0$ 的点. 反设 $K$ 在 $S$ 上处处不为零. 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 是 $(g_{\alpha\beta})$ 的光滑函数, 特别地连续; 又 $S$ 连通, 故 $K$ 在 $S$ 上不变号. 上面已有一点使 $K>0$, 故 $K>0$ 处处成立. 于是被积函数 $K\,\mathrm{d}A$ 在 $S$ 上处处为正, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)**, $\int_{S}K\,\mathrm{d}A=2\pi\chi(S)\le0$, 而左端是正函数在正测度集上的积分, 必为正, 矛盾. 故存在 $P_{2}\in{}S$ 使 $K(P_{2})=0$.
+再看 $K=0$ 的点. 反设 $K$ 在 $S$ 上处处不为零. 由**定理 4.2.2 (Gauss 绝妙定理)**, $K$ 是 $(g_{\alpha\beta})$ 的光滑函数, 特别地连续; 又 $S$ 连通, 故 $K$ 在 $S$ 上不变号. 上面已有一点使 $K>0$, 故 $K>0$ 处处成立. 于是被积函数 $K\,dA$ 在 $S$ 上处处为正, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)**, $\int_{S}K\,dA=2\pi\chi(S)\le0$, 而左端是正函数在正测度集上的积分, 必为正, 矛盾. 故存在 $P_{2}\in{}S$ 使 $K(P_{2})=0$.
 
 $\blacksquare$
 
-最后看 $K<0$ 的点. 反设 $K\ge0$ 在 $S$ 上处处成立. 若 $\chi(S)<0$, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)** 得 $\int_{S}K\,\mathrm{d}A=2\pi\chi(S)<0$, 与 $K\ge0$ 矛盾. 若 $\chi(S)=0$, 则 $\int_{S}K\,\mathrm{d}A=0$; 而 $K$ 连续非负, 故 $K\equiv0$, 与上一段 $K(P_{1})>0$ 矛盾. 两种情形都不可能, 故存在 $P_{3}\in{}S$ 使 $K(P_{3})<0$.
+最后看 $K<0$ 的点. 反设 $K\ge0$ 在 $S$ 上处处成立. 若 $\chi(S)<0$, 由**推论 10.8.1 (紧致曲面的 Gauss-Bonnet 公式)** 得 $\int_{S}K\,dA=2\pi\chi(S)<0$, 与 $K\ge0$ 矛盾. 若 $\chi(S)=0$, 则 $\int_{S}K\,dA=0$; 而 $K$ 连续非负, 故 $K\equiv0$, 与上一段 $K(P_{1})>0$ 矛盾. 两种情形都不可能, 故存在 $P_{3}\in{}S$ 使 $K(P_{3})<0$.
 
 $\blacksquare$
 
@@ -148,11 +148,11 @@ $\blacksquare$
 
 反设存在这样的 $p$. 由**定义 3.5.2 (脐点)**, $S$ 上没有脐点即 $k_{1}\ne{}k_{2}$ 处处成立; 由 $K=k_{1}k_{2}>0$ 知二者同号, 再由 $H>0$ 知二者同为正, 以下约定 $k_{1}<{}k_{2}$.
 
-先证 $p$ 处两个主曲率的梯度都为零. 由**定义 3.6.1 (平均曲率与总曲率)**, $H=\frac{k_{1}+k_{2}}{2}$, $K=k_{1}k_{2}$. $H$ 在 $p$ 取最大值, $K$ 在 $p$ 取最小值, 故对每个切向量 $\boldsymbol{X}$, $\mathrm{d}K(\boldsymbol{X})=k_{2}\,\mathrm{d}k_{1}(\boldsymbol{X})+k_{1}\,\mathrm{d}k_{2}(\boldsymbol{X})=0$, $\mathrm{d}H(\boldsymbol{X})=\frac{\mathrm{d}k_{1}(\boldsymbol{X})+\mathrm{d}k_{2}(\boldsymbol{X})}{2}=0$.
+先证 $p$ 处两个主曲率的梯度都为零. 由**定义 3.6.1 (平均曲率与总曲率)**, $H=\frac{k_{1}+k_{2}}{2}$, $K=k_{1}k_{2}$. $H$ 在 $p$ 取最大值, $K$ 在 $p$ 取最小值, 故对每个切向量 $\boldsymbol{X}$, $dK(\boldsymbol{X})=k_{2}\,dk_{1}(\boldsymbol{X})+k_{1}\,dk_{2}(\boldsymbol{X})=0$, $dH(\boldsymbol{X})=\frac{dk_{1}(\boldsymbol{X})+dk_{2}(\boldsymbol{X})}{2}=0$.
 
-第二式给 $\mathrm{d}k_{2}(\boldsymbol{X})=-\mathrm{d}k_{1}(\boldsymbol{X})$, 代入第一式得 $(k_{2}-k_{1})\mathrm{d}k_{1}(\boldsymbol{X})=0$; 因 $k_{2}\ne{}k_{1}$, 得 $\mathrm{d}k_{1}(\boldsymbol{X})=0$, 从而 $\mathrm{d}k_{2}(\boldsymbol{X})=0$. 由 $\boldsymbol{X}$ 的任意性, $\nabla{}k_{1}(p)=\nabla{}k_{2}(p)=0$.
+第二式给 $dk_{2}(\boldsymbol{X})=-dk_{1}(\boldsymbol{X})$, 代入第一式得 $(k_{2}-k_{1})dk_{1}(\boldsymbol{X})=0$; 因 $k_{2}\ne{}k_{1}$, 得 $dk_{1}(\boldsymbol{X})=0$, 从而 $dk_{2}(\boldsymbol{X})=0$. 由 $\boldsymbol{X}$ 的任意性, $\nabla{}k_{1}(p)=\nabla{}k_{2}(p)=0$.
 
-再取 $p$ 邻域上的曲率线网参数. 由**定理 3.5.7 (曲率线网参数)**, 可设 $\mathrm{I}=E(\mathrm{d}u^{1})^{2}+G(\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}E(\mathrm{d}u^{1})^{2}+k_{2}G(\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{11}=k_{1}E$, $b_{22}=k_{2}G$. 记 $\partial_{\alpha}=\partial/\partial{}u^{\alpha}$. 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $(\alpha,\beta,\gamma)=(1,1,2)$, 并用正交网下的 Christoffel 符号 $\Gamma^{2}{}_{11}=-\frac{\partial_{2}E}{2G}$, $\Gamma^{1}{}_{12}=\frac{\partial_{2}E}{2E}$: $\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=\partial_{2}(k_{1}E)-\frac{\partial_{2}E}{2G}\cdot{}k_{2}G-\frac{\partial_{2}E}{2E}\cdot{}k_{1}E=(\partial_{2}k_{1})E+\frac{k_{1}-k_{2}}{2}\partial_{2}E=0$, 即 $(\partial_{2}k_{1})E=\frac{k_{2}-k_{1}}{2}\partial_{2}E$ (A).
+再取 $p$ 邻域上的曲率线网参数. 由**定理 3.5.7 (曲率线网参数)**, 可设 $\mathrm{I}=E(du^{1})^{2}+G(du^{2})^{2}$, $\mathrm{II}=k_{1}E(du^{1})^{2}+k_{2}G(du^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{11}=k_{1}E$, $b_{22}=k_{2}G$. 记 $\partial_{\alpha}=\partial/\partial{}u^{\alpha}$. 在**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Codazzi 方程中取 $(\alpha,\beta,\gamma)=(1,1,2)$, 并用正交网下的 Christoffel 符号 $\Gamma^{2}{}_{11}=-\frac{\partial_{2}E}{2G}$, $\Gamma^{1}{}_{12}=\frac{\partial_{2}E}{2E}$: $\partial_{2}b_{11}+\Gamma^{2}{}_{11}b_{22}-\Gamma^{1}{}_{12}b_{11}=\partial_{2}(k_{1}E)-\frac{\partial_{2}E}{2G}\cdot{}k_{2}G-\frac{\partial_{2}E}{2E}\cdot{}k_{1}E=(\partial_{2}k_{1})E+\frac{k_{1}-k_{2}}{2}\partial_{2}E=0$, 即 $(\partial_{2}k_{1})E=\frac{k_{2}-k_{1}}{2}\partial_{2}E$ (A).
 
 同法取 $(\alpha,\beta,\gamma)=(2,2,1)$, 用 $\Gamma^{1}{}_{22}=-\frac{\partial_{1}G}{2E}$, $\Gamma^{2}{}_{21}=\frac{\partial_{1}G}{2G}$, 得 $\partial_{1}b_{22}+\Gamma^{1}{}_{22}b_{11}-\Gamma^{2}{}_{21}b_{22}=(\partial_{1}k_{2})G+\frac{k_{2}-k_{1}}{2}\partial_{1}G=0$, 即 $(\partial_{1}k_{2})G=\frac{k_{1}-k_{2}}{2}\partial_{1}G$ (B).
 

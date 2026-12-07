@@ -2,11 +2,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rangdu^{\alpha}du^{\beta}=b_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -26,11 +26,11 @@
 
 > **推导 7.1.2 (切映射及其系数矩阵)**
 > 
-> 设 $\sigma:S\to\tilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\tilde{\boldsymbol{r}}(\tilde{u},\tilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=\left.\frac{\mathrm{d}}{\mathrm{d}t}\sigma(\boldsymbol{r}(u(t),v(t)))\right|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\tilde{\boldsymbol{r}}_{\tilde{u}},\tilde{\boldsymbol{r}}_{\tilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\tilde{u}_u&\tilde{v}_u\\\tilde{u}_v&\tilde{v}_v\end{bmatrix}$.
+> 设 $\sigma:S\to\tilde{S}$ 是两张曲面间的对应, $P=\boldsymbol{r}(u,v)\in{}S$, $\sigma(P)=\tilde{\boldsymbol{r}}(\tilde{u},\tilde{v})$. 对 $\boldsymbol{v}=a\boldsymbol{r}_u+b\boldsymbol{r}_v\in{}T_PS$, 取 $D$ 中的曲线 $(u(t),v(t))$ 使 $(u,v)(0)=(u,v)$, $(\dot{u},\dot{v})(0)=(a,b)$, 规定 $\sigma_*(\boldsymbol{v}):=\left.\frac{d}{dt}\sigma(\boldsymbol{r}(u(t),v(t)))\right|_{t=0}$, 则 $\sigma_*$ 是线性映射, 且它在基 $\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$ 与 $\{\tilde{\boldsymbol{r}}_{\tilde{u}},\tilde{\boldsymbol{r}}_{\tilde{v}}\}$ 下的矩阵为 $J_\sigma=\begin{bmatrix}\tilde{u}_u&\tilde{v}_u\\\tilde{u}_v&\tilde{v}_v\end{bmatrix}$.
 
 > **定义 7.1.4 (拉回)**
 > 
-> 设 $\sigma:S\to\tilde{S}$ 是一一对应, 其参数表示为 $\tilde{u}=\tilde{u}(u,v)$, $\tilde{v}=\tilde{v}(u,v)$. 称 $D$ 上的二次微分式 $\sigma^*\tilde{\mathrm{I}}:=[\mathrm{d}u,\mathrm{d}v]J_\sigma\begin{bmatrix}\tilde{E}&\tilde{F}\\\tilde{F}&\tilde{G}\end{bmatrix}J_\sigma^{T}\begin{bmatrix}\mathrm{d}u\\\mathrm{d}v\end{bmatrix}$ 为第一基本形式 $\tilde{\mathrm{I}}$ 经 $\sigma$ 的拉回.
+> 设 $\sigma:S\to\tilde{S}$ 是一一对应, 其参数表示为 $\tilde{u}=\tilde{u}(u,v)$, $\tilde{v}=\tilde{v}(u,v)$. 称 $D$ 上的二次微分式 $\sigma^*\tilde{\mathrm{I}}:=[du,dv]J_\sigma\begin{bmatrix}\tilde{E}&\tilde{F}\\\tilde{F}&\tilde{G}\end{bmatrix}J_\sigma^{T}\begin{bmatrix}du\\dv\end{bmatrix}$ 为第一基本形式 $\tilde{\mathrm{I}}$ 经 $\sigma$ 的拉回.
 
 > **命题 7.1.5 (等距变换的判别)**
 > 
@@ -38,7 +38,7 @@
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alphadu^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -74,17 +74,17 @@
 
 ## 1 (链式法则)
 
-设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\varphi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $\mathrm{d}(\psi\circ\varphi)_p=\mathrm{d}\psi_{\varphi(p)}\circ\mathrm{d}\varphi_p$.
+设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\varphi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circd\varphi_p$.
 
 ### 解答 1
 
-先看切映射的曲线定义: 设 $p=\boldsymbol{r}(u^1,u^2)$, $\boldsymbol{v}=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2\in{}T_pS$. 按**推导 7.1.2 (切映射及其系数矩阵)** 的定义, 取 $S$ 上过 $p$ 的光滑曲线 $\alpha(t)=\boldsymbol{r}(u^1+ta^1,u^2+ta^2)$, $\alpha(0)=p$, $\alpha'(0)=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2=\boldsymbol{v}$, 并规定 $\mathrm{d}\varphi_p(\boldsymbol{v}):=(\varphi\circ\alpha)'(0)$.
+先看切映射的曲线定义: 设 $p=\boldsymbol{r}(u^1,u^2)$, $\boldsymbol{v}=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2\in{}T_pS$. 按**推导 7.1.2 (切映射及其系数矩阵)** 的定义, 取 $S$ 上过 $p$ 的光滑曲线 $\alpha(t)=\boldsymbol{r}(u^1+ta^1,u^2+ta^2)$, $\alpha(0)=p$, $\alpha'(0)=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2=\boldsymbol{v}$, 并规定 $d\varphi_p(\boldsymbol{v}):=(\varphi\circ\alpha)'(0)$.
 
-再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\tilde{u}^\alpha$, $\varphi$ 的参数表示为 $\tilde{u}^\alpha=\tilde{u}^\alpha(u^1,u^2)$, 并记 $\tilde{u}^\gamma(t):=\tilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\varphi(\alpha(t))=\tilde{\boldsymbol{r}}(\tilde{u}^\gamma(t))$, 由链式法则 $(\varphi\circ\alpha)'(0)=(\tilde{u}^\gamma)'(0)\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}=\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}a^\beta\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}$, 右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $\mathrm{d}\varphi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\tilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\varphi:=(\partial\tilde{u}^\gamma/\partial{}u^\beta)$.
+再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\tilde{u}^\alpha$, $\varphi$ 的参数表示为 $\tilde{u}^\alpha=\tilde{u}^\alpha(u^1,u^2)$, 并记 $\tilde{u}^\gamma(t):=\tilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\varphi(\alpha(t))=\tilde{\boldsymbol{r}}(\tilde{u}^\gamma(t))$, 由链式法则 $(\varphi\circ\alpha)'(0)=(\tilde{u}^\gamma)'(0)\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}=\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}a^\beta\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}$, 右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $d\varphi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\tilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\varphi:=(\partial\tilde{u}^\gamma/\partial{}u^\beta)$.
 
 接着看复合的参数表示: 设 $S''$ 的参数为 $\hat{u}^\alpha$, $\psi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u})$. 则 $\psi\circ\varphi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u}(u))$, 由普通多元函数的链式法则, $\frac{\partial\hat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\hat{u}^\alpha}{\partial\tilde{u}^\gamma}\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}$.
 
-上式中右端的两个因子依次是 $\mathrm{d}\psi_{\varphi(p)}$ 与 $\mathrm{d}\varphi_p$ 的矩阵元素 (见上), 左端是 $\mathrm{d}(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明 $\mathrm{d}(\psi\circ\varphi)_p=\mathrm{d}\psi_{\varphi(p)}\circ\mathrm{d}\varphi_p$.
+上式中右端的两个因子依次是 $d\psi_{\varphi(p)}$ 与 $d\varphi_p$ 的矩阵元素 (见上), 左端是 $d(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明 $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circd\varphi_p$.
 
 $\blacksquare$
 
@@ -92,13 +92,13 @@ $\blacksquare$
 
 已知曲面的第一基本形式, 求 Gauss 曲率:
 
-(1) $\mathrm{I}=\mathrm{d}u\mathrm{d}u+u^{2}\mathrm{d}v\mathrm{d}v$;
+(1) $\mathrm{I}=dudu+u^{2}dvdv$;
 
-(2) $\mathrm{I}=\mathrm{d}u\mathrm{d}u+\sin^{2}u\,\mathrm{d}v\mathrm{d}v$;
+(2) $\mathrm{I}=dudu+\sin^{2}u\,dvdv$;
 
-(3) $\mathrm{I}=\frac{\mathrm{d}u\mathrm{d}u+\mathrm{d}v\mathrm{d}v}{(c+u^{2}+v^{2})^{2}}$;
+(3) $\mathrm{I}=\frac{dudu+dvdv}{(c+u^{2}+v^{2})^{2}}$;
 
-(4) $\mathrm{I}=\mathrm{d}u\mathrm{d}u+2\cos\theta\,\mathrm{d}u\mathrm{d}v+\mathrm{d}v\mathrm{d}v$ ($\theta$ 是常数).
+(4) $\mathrm{I}=dudu+2\cos\theta\,dudv+dvdv$ ($\theta$ 是常数).
 
 ### 解答 2.1
 
@@ -122,9 +122,9 @@ $\blacksquare$
 
 $\blacksquare$
 
-最后看情形 (4): 此时 $g_{12}=\cos\theta\ne0$ (设 $\sin\theta\ne0$, 否则所给 $\mathrm{I}$ 退化), (A) 不适用. 取参数变换 $\tilde{u}=u\sin\theta$, $w=v+u\cos\theta$, 则 $\mathrm{d}\tilde{u}=\sin\theta\,\mathrm{d}u$, $\mathrm{d}w=\mathrm{d}v+\cos\theta\,\mathrm{d}u$, 即 $\mathrm{d}v=\mathrm{d}w-\cos\theta\,\mathrm{d}u$. 代入所给 $\mathrm{I}$: $\mathrm{d}u^{2}+2\cos\theta\,\mathrm{d}u(\mathrm{d}w-\cos\theta\,\mathrm{d}u)+(\mathrm{d}w-\cos\theta\,\mathrm{d}u)^{2}=(1-2\cos^{2}\theta+\cos^{2}\theta)\mathrm{d}u^{2}+\mathrm{d}w^{2}$.
+最后看情形 (4): 此时 $g_{12}=\cos\theta\ne0$ (设 $\sin\theta\ne0$, 否则所给 $\mathrm{I}$ 退化), (A) 不适用. 取参数变换 $\tilde{u}=u\sin\theta$, $w=v+u\cos\theta$, 则 $d\tilde{u}=\sin\theta\,du$, $dw=dv+\cos\theta\,du$, 即 $dv=dw-\cos\theta\,du$. 代入所给 $\mathrm{I}$: $du^{2}+2\cos\theta\,du(dw-\cos\theta\,du)+(dw-\cos\theta\,du)^{2}=(1-2\cos^{2}\theta+\cos^{2}\theta)du^{2}+dw^{2}$.
 
-由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=\mathrm{d}\tilde{u}^{2}+\mathrm{d}w^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的 Gauss 曲率为零; 由**定理 4.2.2 (Gauss 绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $(\tilde{u},w)$ 下算出的 $K$ 与平面的 $K$ 相等, 故 $K=0$.
+由 $1-2\cos^{2}\theta+\cos^{2}\theta=1-\cos^{2}\theta=\sin^{2}\theta$, 上式即 $\mathrm{I}=d\tilde{u}^{2}+dw^{2}$. 右端与平面在直角坐标下的第一基本形式完全相同, 而平面的 Gauss 曲率为零; 由**定理 4.2.2 (Gauss 绝妙定理)** ($K$ 只依赖 $\mathrm{I}$ 的系数), 在参数 $(\tilde{u},w)$ 下算出的 $K$ 与平面的 $K$ 相等, 故 $K=0$.
 
 $\blacksquare$
 
@@ -186,9 +186,9 @@ $\blacksquare$
 
 $\tilde{S}$ 上同理. $\sigma$ 保持 $K$, 故把 $K$ 的等值线送到 $K$ 的等值线; 又等距保持曲线长度, 故对每个 $c$ 有 $L(\rho)=\tilde{L}(\rho)$ (H), 其中 $L(\rho)$ 是 $C_\rho$ 的长度.
 
-然后算长度: 在 $C_\rho$ 上取 $u=\rho\cos\theta$, $v=\rho\sin\theta$, 则 $\mathrm{d}u=-\rho\sin\theta\,\mathrm{d}\theta$, $\mathrm{d}v=\rho\cos\theta\,\mathrm{d}\theta$, 代入 (A) 得 $g_{\alpha\beta}\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=\rho^{2}[a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta]\mathrm{d}\theta^{2}$, 故 $L(\rho)=\rho\int_0^{2\pi}\sqrt{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta}\,\mathrm{d}\theta$ (I).
+然后算长度: 在 $C_\rho$ 上取 $u=\rho\cos\theta$, $v=\rho\sin\theta$, 则 $du=-\rho\sin\theta\,d\theta$, $dv=\rho\cos\theta\,d\theta$, 代入 (A) 得 $g_{\alpha\beta}du^{\alpha}du^{\beta}=\rho^{2}[a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta]d\theta^{2}$, 故 $L(\rho)=\rho\int_0^{2\pi}\sqrt{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta}\,d\theta$ (I).
 
-然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,\mathrm{d}\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert\mathrm{d}\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvert\mathrm{d}\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert\mathrm{d}\theta=2\lvert{}a-b\rvert$ (J).
+然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,d\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvertd\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvertd\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvertd\theta=2\lvert{}a-b\rvert$ (J).
 
 对 $\tilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限, $\lvert{}a-b\rvert=\lvert\tilde{a}-\tilde{b}\rvert$ (K).
 
@@ -204,7 +204,7 @@ $\blacksquare$
 
 ### 解答 2.8
 
-先证赤道是过球心的平面与球面的交线, 即大圆. 由**定义 9.1.1 (测地线)**, 测地线是测地曲率 $k_g\equiv0$ 的曲线; 由**例 9.2.1 (单位球面上的测地线恰为大圆)**, 球面上的测地线恰为大圆, 故赤道是球面的测地线. 设 $s$ 是它的弧长参数, $\boldsymbol{t}=\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}$ 是单位切向量场. 再由**命题 9.1.2 (测地线即切向量平行的曲线)**, 测地线的单位切向量 $\boldsymbol{t}$ 沿赤道平行, 即 $D_{\boldsymbol{t}}\boldsymbol{t}=\boldsymbol0$.
+先证赤道是过球心的平面与球面的交线, 即大圆. 由**定义 9.1.1 (测地线)**, 测地线是测地曲率 $k_g\equiv0$ 的曲线; 由**例 9.2.1 (单位球面上的测地线恰为大圆)**, 球面上的测地线恰为大圆, 故赤道是球面的测地线. 设 $s$ 是它的弧长参数, $\boldsymbol{t}=\frac{d\boldsymbol{r}}{ds}$ 是单位切向量场. 再由**命题 9.1.2 (测地线即切向量平行的曲线)**, 测地线的单位切向量 $\boldsymbol{t}$ 沿赤道平行, 即 $D_{\boldsymbol{t}}\boldsymbol{t}=\boldsymbol0$.
 
 接着设 $\boldsymbol{v}(s)$ 是沿赤道平行的切向量场. 因 $\boldsymbol{t}$ 也沿赤道平行, 由**命题 8.6.1 (内积沿平行场为常数)** $\lang\boldsymbol{v}(s),\boldsymbol{t}(s)\rang\equiv{}c$ 是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\lvert\boldsymbol{v}(s)\rvert\equiv{}r$ 是常数.
 
@@ -220,7 +220,7 @@ $\blacksquare$
 
 ## 2.9 (切向量场沿曲线平行的充要条件)
 
-设曲面 $S$ 的参数表示为 $\boldsymbol{r}=\boldsymbol{r}(u^{1},u^{2})$, 证明: 切向量场 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿曲线 $C:(u^{1}(t),u^{2}(t))$ 平行的充要条件是: 沿着 $C$ 有 $\Gamma^{2}_{1\alpha}\frac{\mathrm{d}u^{\alpha}}{\mathrm{d}t}=0$.
+设曲面 $S$ 的参数表示为 $\boldsymbol{r}=\boldsymbol{r}(u^{1},u^{2})$, 证明: 切向量场 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿曲线 $C:(u^{1}(t),u^{2}(t))$ 平行的充要条件是: 沿着 $C$ 有 $\Gamma^{2}_{1\alpha}\frac{du^{\alpha}}{dt}=0$.
 
 ### 解答 2.9
 
@@ -246,7 +246,7 @@ $\blacksquare$
 
 若 (B) 与 (C) 同时成立, 则 (C) 成立.
 
-故 (B) 与 (C) 同时成立 $\Leftrightarrow$ (C) 成立, 即 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿 $C$ 平行当且仅当沿着 $C$ 有 $\Gamma^{2}{}_{1\alpha}\frac{\mathrm{d}u^{\alpha}}{\mathrm{d}t}=0$.
+故 (B) 与 (C) 同时成立 $\Leftrightarrow$ (C) 成立, 即 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 沿 $C$ 平行当且仅当沿着 $C$ 有 $\Gamma^{2}{}_{1\alpha}\frac{du^{\alpha}}{dt}=0$.
 
 (当 $g_{12}=0$, 即 $u$ 线与 $v$ 线正交时, (F) 自动成立, 此时只需 (C) 一式.)
 
@@ -308,9 +308,9 @@ $\blacksquare$
 
 然后看 $K$ 的等值线: 由上面的结果, $K_1$ 只依赖 $u$, 在 $u>0$ 上 $u^{2}+1$ 严格单调增, 故 $K_1=c$ $(-1<{}c<0)$ 的等值线是纬圆 $u=u_0$, 其中 $u_0=\sqrt{\frac{1}{\sqrt{-c}}-1}>0$.
 
-由 $g_{22}=u^{2}$, $\ell_1(c)=\int_0^{2\pi}\sqrt{g_{22}}\,\mathrm{d}v=2\pi{}u_0=2\pi\sqrt{\frac{1}{\sqrt{-c}}-1}$.
+由 $g_{22}=u^{2}$, $\ell_1(c)=\int_0^{2\pi}\sqrt{g_{22}}\,dv=2\pi{}u_0=2\pi\sqrt{\frac{1}{\sqrt{-c}}-1}$.
 
-然后由上面的结果, $K_2$ 与 $K_1$ 是同一个函数, 故 $K_2=c$ 的等值线对应同一个参数值 $u=u_0$; 由 $g_{22}=1+u^{2}$, $\ell_2(c)=\int_0^{2\pi}\sqrt{g_{22}}\,\mathrm{d}v=2\pi\sqrt{1+u_0^{2}}=2\pi\sqrt{\frac{1}{\sqrt{-c}}}$.
+然后由上面的结果, $K_2$ 与 $K_1$ 是同一个函数, 故 $K_2=c$ 的等值线对应同一个参数值 $u=u_0$; 由 $g_{22}=1+u^{2}$, $\ell_2(c)=\int_0^{2\pi}\sqrt{g_{22}}\,dv=2\pi\sqrt{1+u_0^{2}}=2\pi\sqrt{\frac{1}{\sqrt{-c}}}$.
 
 最后由 $u_0^{2}>0$ 得 $\sqrt{\frac{1}{\sqrt{-c}}-1}<\sqrt{\frac{1}{\sqrt{-c}}}$, 故对一切 $-1<{}c<0$ 有 $\ell_1(c)<\ell_2(c)$, 这与上面要求的 $\ell_1(c)=\ell_2(c)$ 矛盾, 故 $S_1$ 与 $S_2$ 不等距.
 

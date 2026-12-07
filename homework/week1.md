@@ -2,23 +2,23 @@
 
 > **定义 1.2.1 (弧长)**
 > 
-> 设 $C\subset{}E^{n}$ 是一条简单的 $C^{k}$ 曲线, 即存在参数化 $\boldsymbol{r}:[a,b]\to{}C$, $\boldsymbol{r}\in{}C^{k}$ 且 $\boldsymbol{r}$ 是单射. 则 $\boldsymbol{r}$ 在参数区间 $[t_{1},t_{2}]$ 上对应那段曲线的弧长为 $\mathrm{len}(\left.\boldsymbol{r}\right|_{[t_{1},t_{2}]})=\int_{t_{1}}^{t_{2}}\lvert\boldsymbol{r}'(t)\rvert\,\mathrm{d}t$.
+> 设 $C\subset{}E^{n}$ 是一条简单的 $C^{k}$ 曲线, 即存在参数化 $\boldsymbol{r}:[a,b]\to{}C$, $\boldsymbol{r}\in{}C^{k}$ 且 $\boldsymbol{r}$ 是单射. 则 $\boldsymbol{r}$ 在参数区间 $[t_{1},t_{2}]$ 上对应那段曲线的弧长为 $\mathrm{len}(\left.\boldsymbol{r}\right|_{[t_{1},t_{2}]})=\int_{t_{1}}^{t_{2}}\lvert\boldsymbol{r}'(t)\rvert\,dt$.
 
 > **定义 1.2.5 (弧长参数化)**
 > 
-> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}\lvert\boldsymbol{r}'(u)\rvert\,\mathrm{d}u=\mathrm{len}(\left.\boldsymbol{r}\right|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
+> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}\lvert\boldsymbol{r}'(u)\rvert\,du=\mathrm{len}(\left.\boldsymbol{r}\right|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
 
 > **命题 1.2.7 (弧长参数的判别)**
 > 
-> 设 $\boldsymbol{r}=\boldsymbol{r}(t)$ 是正则 $C^{k}$ 曲线, 则 $t$ 是弧长参数当且仅当 $\lvert\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}t}\rvert\equiv1$.
+> 设 $\boldsymbol{r}=\boldsymbol{r}(t)$ 是正则 $C^{k}$ 曲线, 则 $t$ 是弧长参数当且仅当 $\lvert\frac{d\boldsymbol{r}}{dt}\rvert\equiv1$.
 
 > **定义 1.3.1 (Frenet 标架)**
 > 
-> 设 $\boldsymbol{r}:[0,L]\to{}E^{2}$ 是以弧长为参数的平面正则曲线. 切向量 $\boldsymbol{t}(s):=\dot{\boldsymbol{r}}(s)=\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}$ 是单位向量. 在 $E^{2}$ 中垂直于 $\boldsymbol{t}$ 的方向有两个, 取其中使 $\{\boldsymbol{t},\boldsymbol{n}\}$ 与 $\{\boldsymbol{e}_{1},\boldsymbol{e}_{2}\}$ 定向相同的那个单位向量为 $\boldsymbol{n}(s)$, 即把 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$. 于是 $\{\boldsymbol{t},\boldsymbol{n}\}(s)$ 是 $E^{2}$ 的一组标准正交右手基, 称为曲线在 $\boldsymbol{r}(s)$ 处的 Frenet 标架.
+> 设 $\boldsymbol{r}:[0,L]\to{}E^{2}$ 是以弧长为参数的平面正则曲线. 切向量 $\boldsymbol{t}(s):=\dot{\boldsymbol{r}}(s)=\frac{d\boldsymbol{r}}{ds}$ 是单位向量. 在 $E^{2}$ 中垂直于 $\boldsymbol{t}$ 的方向有两个, 取其中使 $\{\boldsymbol{t},\boldsymbol{n}\}$ 与 $\{\boldsymbol{e}_{1},\boldsymbol{e}_{2}\}$ 定向相同的那个单位向量为 $\boldsymbol{n}(s)$, 即把 $\boldsymbol{t}$ 逆时针转 $\frac{\pi}{2}$. 于是 $\{\boldsymbol{t},\boldsymbol{n}\}(s)$ 是 $E^{2}$ 的一组标准正交右手基, 称为曲线在 $\boldsymbol{r}(s)$ 处的 Frenet 标架.
 
 > **定义 1.3.2 (二维 Frenet 方程)**
 > 
-> Frenet 标架随弧长 $s$ 的变化满足 $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}=\begin{bmatrix}0&\kappa\\-\kappa&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}$, $\dot{\boldsymbol{r}}=\boldsymbol{t}$, 称为二维情形的 Frenet 方程.
+> Frenet 标架随弧长 $s$ 的变化满足 $\frac{d}{ds}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}=\begin{bmatrix}0&\kappa\\-\kappa&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\end{bmatrix}$, $\dot{\boldsymbol{r}}=\boldsymbol{t}$, 称为二维情形的 Frenet 方程.
 
 > **定义 1.3.4 (曲率)**
 > 
@@ -38,7 +38,7 @@
 
 > **定义 1.5.6 (空间 Frenet 方程)**
 > 
-> $\frac{\mathrm{d}}{\mathrm{d}s}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}=\begin{bmatrix}0&\kappa&0\\-\kappa&0&\tau\\0&-\tau&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}$, 即 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$.
+> $\frac{d}{ds}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}=\begin{bmatrix}0&\kappa&0\\-\kappa&0&\tau\\0&-\tau&0\end{bmatrix}\begin{bmatrix}\boldsymbol{t}\\\boldsymbol{n}\\\boldsymbol{b}\end{bmatrix}$, 即 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $\dot{\boldsymbol{n}}=-\kappa\boldsymbol{t}+\tau\boldsymbol{b}$, $\dot{\boldsymbol{b}}=-\tau\boldsymbol{n}$.
 
 > **定理 1.5.9 (空间曲线基本定理)**
 > 
@@ -58,7 +58,7 @@
 
 > **命题 1.10.1 (球面曲线判定)**
 > 
-> 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 以弧长为参数, 且 $\kappa(s)\ne0$, $\tau(s)\ne0$ 对一切 $s$ 成立. 则 $\boldsymbol{r}$ 是球面曲线, 当且仅当 $(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}\frac{\mathrm{d}}{\mathrm{d}s}\frac{1}{\kappa})^{2}$ 恒等于一个正常数.
+> 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 以弧长为参数, 且 $\kappa(s)\ne0$, $\tau(s)\ne0$ 对一切 $s$ 成立. 则 $\boldsymbol{r}$ 是球面曲线, 当且仅当 $(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}\frac{d}{ds}\frac{1}{\kappa})^{2}$ 恒等于一个正常数.
 
 ## 1 (向量值函数的模长与方向判据)
 
@@ -82,15 +82,15 @@ $$
 
 ## 2 (光滑曲线弧长的积分公式与直线最短性)
 
-(1) 设 $\boldsymbol\alpha:I\to{}E^{3}$ 是连续曲线, 以及 $[a,b]$ 是包含在 $I$ 中的闭区间. 对于 $[a,b]$ 的任意划分 $P:a=t_0<{}t_1<\dots<{}t_n=b$, 定义 $L(\boldsymbol\alpha,P):=\sum_{i=1}^n\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert$. 定义曲线 $\boldsymbol\alpha$ 从 $a$ 到 $b$ 的弧长 $L(\boldsymbol\alpha,[a,b])$ 为对所有划分 $P$ 的上确界, 即 $L(\boldsymbol\alpha,[a,b]):=\sup_PL(\boldsymbol\alpha,P)$. 证明: 若 $\boldsymbol\alpha:I\to{}E^{3}$ 是光滑曲线, 则 $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'(t)\rvert\mathrm{d}t$.
+(1) 设 $\boldsymbol\alpha:I\to{}E^{3}$ 是连续曲线, 以及 $[a,b]$ 是包含在 $I$ 中的闭区间. 对于 $[a,b]$ 的任意划分 $P:a=t_0<{}t_1<\dots<{}t_n=b$, 定义 $L(\boldsymbol\alpha,P):=\sum_{i=1}^n\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert$. 定义曲线 $\boldsymbol\alpha$ 从 $a$ 到 $b$ 的弧长 $L(\boldsymbol\alpha,[a,b])$ 为对所有划分 $P$ 的上确界, 即 $L(\boldsymbol\alpha,[a,b]):=\sup_PL(\boldsymbol\alpha,P)$. 证明: 若 $\boldsymbol\alpha:I\to{}E^{3}$ 是光滑曲线, 则 $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'(t)\rvertdt$.
 
 (2) 证明 $E^{3}$ 中任何两点之间直线最短.
 
 ### 解答 2
 
-(1) 记 $\int_a^b\lvert\boldsymbol\alpha'\rvert\,\mathrm{d}t$ 为 $J$. 上界. 对任意划分 $P$, 由微积分基本定理 $\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})=\int_{t_{i-1}}^{t_i}\boldsymbol\alpha'(t)\mathrm{d}t$, 再由积分三角不等式, $L(\boldsymbol\alpha,P)\le\sum_{i=1}^n\int_{t_{i-1}}^{t_i}\lvert\boldsymbol\alpha'\rvert\,\mathrm{d}t=J$, 两端取上确界得 $L(\boldsymbol\alpha,[a,b])=\sup_PL(\boldsymbol\alpha,P)\le{}J$. $\blacksquare$ 下界. 由积分三角不等式 $\lvert{}x+y\rvert\ge\lvert{}x\rvert-\lvert{}y\rvert$, $\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert\ge\lvert\int_{t_{i-1}}^{t_i}\boldsymbol\alpha'(t_{i-1})\mathrm{d}t\rvert-\lvert\int_{t_{i-1}}^{t_i}[\boldsymbol\alpha'(t)-\boldsymbol\alpha'(t_{i-1})]\mathrm{d}t\rvert\ge\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(t_i-t_{i-1})$. 对 $i$ 求和得 $L(\boldsymbol\alpha,P)\ge\sum_i\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(b-a)$, 左右取上确界得 $L(\boldsymbol\alpha,[a,b])\ge\sum_i\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(b-a)$. 令上述一列划分的步长趋于 $0$, 于是 $L(\boldsymbol\alpha,[a,b])\ge{}J-\varepsilon(b-a)$. 由 $\varepsilon$ 任意得 $L(\boldsymbol\alpha,[a,b])\ge{}J$. $\blacksquare$
+(1) 记 $\int_a^b\lvert\boldsymbol\alpha'\rvert\,dt$ 为 $J$. 上界. 对任意划分 $P$, 由微积分基本定理 $\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})=\int_{t_{i-1}}^{t_i}\boldsymbol\alpha'(t)dt$, 再由积分三角不等式, $L(\boldsymbol\alpha,P)\le\sum_{i=1}^n\int_{t_{i-1}}^{t_i}\lvert\boldsymbol\alpha'\rvert\,dt=J$, 两端取上确界得 $L(\boldsymbol\alpha,[a,b])=\sup_PL(\boldsymbol\alpha,P)\le{}J$. $\blacksquare$ 下界. 由积分三角不等式 $\lvert{}x+y\rvert\ge\lvert{}x\rvert-\lvert{}y\rvert$, $\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert\ge\lvert\int_{t_{i-1}}^{t_i}\boldsymbol\alpha'(t_{i-1})dt\rvert-\lvert\int_{t_{i-1}}^{t_i}[\boldsymbol\alpha'(t)-\boldsymbol\alpha'(t_{i-1})]dt\rvert\ge\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(t_i-t_{i-1})$. 对 $i$ 求和得 $L(\boldsymbol\alpha,P)\ge\sum_i\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(b-a)$, 左右取上确界得 $L(\boldsymbol\alpha,[a,b])\ge\sum_i\lvert\boldsymbol\alpha'(t_{i-1})\rvert(t_i-t_{i-1})-\varepsilon(b-a)$. 令上述一列划分的步长趋于 $0$, 于是 $L(\boldsymbol\alpha,[a,b])\ge{}J-\varepsilon(b-a)$. 由 $\varepsilon$ 任意得 $L(\boldsymbol\alpha,[a,b])\ge{}J$. $\blacksquare$
 
-(2) 设 $\boldsymbol\alpha:[a,b]\to{}E^{3}$ 是连接 $P=\boldsymbol\alpha(a)$, $Q=\boldsymbol\alpha(b)$ 的任意光滑曲线, $\boldsymbol{r}(t)=P+\frac{t-a}{b-a}(Q-P)$ 为直线段的参数化. 由 $\boldsymbol{r}'=\frac{Q-P}{b-a}$ 与 (1), $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'\rvert\,\mathrm{d}t\ge\lvert\int_a^b\boldsymbol\alpha'\mathrm{d}t\rvert=\lvert\boldsymbol\alpha(b)-\boldsymbol\alpha(a)\rvert=\lvert{}Q-P\rvert=\int_a^b\frac{\lvert{}Q-P\rvert}{b-a}\,\mathrm{d}t=L(\boldsymbol{r},[a,b])$. $\blacksquare$
+(2) 设 $\boldsymbol\alpha:[a,b]\to{}E^{3}$ 是连接 $P=\boldsymbol\alpha(a)$, $Q=\boldsymbol\alpha(b)$ 的任意光滑曲线, $\boldsymbol{r}(t)=P+\frac{t-a}{b-a}(Q-P)$ 为直线段的参数化. 由 $\boldsymbol{r}'=\frac{Q-P}{b-a}$ 与 (1), $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'\rvert\,dt\ge\lvert\int_a^b\boldsymbol\alpha'dt\rvert=\lvert\boldsymbol\alpha(b)-\boldsymbol\alpha(a)\rvert=\lvert{}Q-P\rvert=\int_a^b\frac{\lvert{}Q-P\rvert}{b-a}\,dt=L(\boldsymbol{r},[a,b])$. $\blacksquare$
 
 ## 4 (曲率与挠率的计算)
 
@@ -114,13 +114,13 @@ $$
 
 (1) 球面曲线的曲率一定大于等于 $\frac{1}{R}$, 其中 $R$ 为曲线所在球面的半径.
 
-(2) 球面曲线的刻画. 证明: 满足条件 $(\frac{1}{\kappa})^{2}+[\frac{1}{\tau}\frac{\mathrm{d}}{\mathrm{d}s}(\frac{1}{\kappa})]^{2}=$ 常数的曲线, 或者是球面曲线, 或者 $\kappa$ 是常数.
+(2) 球面曲线的刻画. 证明: 满足条件 $(\frac{1}{\kappa})^{2}+[\frac{1}{\tau}\frac{d}{ds}(\frac{1}{\kappa})]^{2}=$ 常数的曲线, 或者是球面曲线, 或者 $\kappa$ 是常数.
 
 ### 解答 5
 
 (1) 设 $\boldsymbol{r}=\boldsymbol{r}(s)$ 以弧长为参数. 平移坐标使球心为原点, 则 $\lvert\boldsymbol{r}\rvert^{2}\equiv{}R^{2}$. 关于 $s$ 求导, 由 $\dot{\boldsymbol{r}}=\boldsymbol{t}$ 与 $\lvert\boldsymbol{t}\rvert=1$ 得 $\lang\boldsymbol{r},\boldsymbol{t}\rang\equiv0$. 再求导, 依据**定义 1.5.3 (曲率与主法向量)** 中的 $\dot{\boldsymbol{t}}=\kappa\boldsymbol{n}$, $0=\lang\dot{\boldsymbol{r}},\boldsymbol{t}\rang+\lang\boldsymbol{r},\dot{\boldsymbol{t}}\rang=1+\kappa\lang\boldsymbol{r},\boldsymbol{n}\rang$, 故 $\lang\boldsymbol{r},\boldsymbol{n}\rang=-\frac{1}{\kappa}$. 由 Cauchy–Schwarz 不等式与 $\lvert\boldsymbol{n}\rvert=1$, $\lvert\boldsymbol{r}\rvert=R$, $\frac{1}{\kappa}=\lvert\lang\boldsymbol{r},\boldsymbol{n}\rang\rvert\le\lvert\boldsymbol{r}\rvert\lvert\boldsymbol{n}\rvert=R$, 故 $\kappa\ge\frac{1}{R}$, 即曲率不小于所在球面半径的倒数. $\blacksquare$
 
-(2) 记 $C:=(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}(\frac{1}{\kappa})')^{2}$. 题设 $C$ 为常数. 若 $(\frac{1}{\kappa})'\equiv0$, 则 $\frac{1}{\kappa}$ 为常数, 即 $\kappa$ 为常数, 结论成立. $\blacksquare$ 若 $(\frac{1}{\kappa})'$ 不恒为零, 由**命题 1.10.1 (球面曲线判定)**, 构造辅助向量 $\tilde{\boldsymbol{r}}:=\boldsymbol{r}+\frac{1}{\kappa}\boldsymbol{n}+\frac{1}{\tau}(\frac{1}{\kappa})'\boldsymbol{b}$. 其导数只剩 $\boldsymbol{b}$ 方向分量 $\frac{\tau}{\kappa}+\frac{\mathrm{d}}{\mathrm{d}s}(\frac{1}{\tau}(\frac{1}{\kappa})')$, 而 $C$ 为常数求导后将其消为零, 故 $\tilde{\boldsymbol{r}}$ 为常向量, 且 $\lvert\boldsymbol{r}-\tilde{\boldsymbol{r}}\rvert^{2}=(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}(\frac{1}{\kappa})')^{2}=C$, 即 $\boldsymbol{r}$ 落在以 $\tilde{\boldsymbol{r}}$ 为心, 半径 $\sqrt{C}$ 的球面上. $\blacksquare$
+(2) 记 $C:=(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}(\frac{1}{\kappa})')^{2}$. 题设 $C$ 为常数. 若 $(\frac{1}{\kappa})'\equiv0$, 则 $\frac{1}{\kappa}$ 为常数, 即 $\kappa$ 为常数, 结论成立. $\blacksquare$ 若 $(\frac{1}{\kappa})'$ 不恒为零, 由**命题 1.10.1 (球面曲线判定)**, 构造辅助向量 $\tilde{\boldsymbol{r}}:=\boldsymbol{r}+\frac{1}{\kappa}\boldsymbol{n}+\frac{1}{\tau}(\frac{1}{\kappa})'\boldsymbol{b}$. 其导数只剩 $\boldsymbol{b}$ 方向分量 $\frac{\tau}{\kappa}+\frac{d}{ds}(\frac{1}{\tau}(\frac{1}{\kappa})')$, 而 $C$ 为常数求导后将其消为零, 故 $\tilde{\boldsymbol{r}}$ 为常向量, 且 $\lvert\boldsymbol{r}-\tilde{\boldsymbol{r}}\rvert^{2}=(\frac{1}{\kappa})^{2}+(\frac{1}{\tau}(\frac{1}{\kappa})')^{2}=C$, 即 $\boldsymbol{r}$ 落在以 $\tilde{\boldsymbol{r}}$ 为心, 半径 $\sqrt{C}$ 的球面上. $\blacksquare$
 
 ## 6.8 (曲线到定点最近点的切向垂直性)
 
@@ -150,4 +150,4 @@ $$
 
 ### 解答 6.10
 
-由题设 $\tilde{\boldsymbol{r}}(t)=\boldsymbol{T}\boldsymbol{r}(t)+P$. $\blacksquare$ 弧长参数. 由 $\boldsymbol{T}$ 保内积与长度, $\lvert\tilde{\boldsymbol{r}}'\rvert=\lvert\boldsymbol{T}\boldsymbol{r}'\rvert=\lvert\boldsymbol{r}'\rvert$, 故 $\lvert\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}s}\rvert=\lvert\frac{\mathrm{d}\boldsymbol{r}}{\mathrm{d}s}\rvert\equiv1$. 由**命题 1.2.7 (弧长参数的判别)**, $s$ 仍是 $\tilde{\boldsymbol{r}}$ 的弧长参数, 两曲线用同一弧长参数. $\blacksquare$ 曲率. 记 $\tilde{\boldsymbol{t}}:=\frac{\mathrm{d}\tilde{\boldsymbol{r}}}{\mathrm{d}s}=\boldsymbol{T}\boldsymbol{t}$. 由 $\boldsymbol{T}$ 保长度与**定义 1.5.3 (曲率与主法向量)** 中的 $\kappa=\lvert\dot{\boldsymbol{t}}\rvert$, $\tilde{\kappa}=\lvert\frac{\mathrm{d}\tilde{\boldsymbol{t}}}{\mathrm{d}s}\rvert=\lvert\boldsymbol{T}\dot{\boldsymbol{t}}\rvert=\lvert\dot{\boldsymbol{t}}\rvert=\kappa$. $\blacksquare$ 挠率. 由**命题 1.5.10 (一般参数下的曲率与挠率公式)** 中 $\tau=\frac{(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')}{w^{2}}$ 与 $w=\lvert\boldsymbol{r}'\wedge\boldsymbol{r}''\rvert$: 由 $\tilde{\boldsymbol{r}}'=\boldsymbol{T}\boldsymbol{r}',\tilde{\boldsymbol{r}}''=\boldsymbol{T}\boldsymbol{r}'',\tilde{\boldsymbol{r}}'''=\boldsymbol{T}\boldsymbol{r}'''$ 及 $\boldsymbol{T}$ 保长度得 $\tilde{w}=w$; 而混合积由行列式对每列的线性性, $(\tilde{\boldsymbol{r}}',\tilde{\boldsymbol{r}}'',\tilde{\boldsymbol{r}}''')=\det(\boldsymbol{T}\boldsymbol{r}',\boldsymbol{T}\boldsymbol{r}'',\boldsymbol{T}\boldsymbol{r}''')=\det\boldsymbol{T}\cdot(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')=-(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')$. 故 $\tilde{\tau}=-\tau$. $\blacksquare$
+由题设 $\tilde{\boldsymbol{r}}(t)=\boldsymbol{T}\boldsymbol{r}(t)+P$. $\blacksquare$ 弧长参数. 由 $\boldsymbol{T}$ 保内积与长度, $\lvert\tilde{\boldsymbol{r}}'\rvert=\lvert\boldsymbol{T}\boldsymbol{r}'\rvert=\lvert\boldsymbol{r}'\rvert$, 故 $\lvert\frac{d\tilde{\boldsymbol{r}}}{ds}\rvert=\lvert\frac{d\boldsymbol{r}}{ds}\rvert\equiv1$. 由**命题 1.2.7 (弧长参数的判别)**, $s$ 仍是 $\tilde{\boldsymbol{r}}$ 的弧长参数, 两曲线用同一弧长参数. $\blacksquare$ 曲率. 记 $\tilde{\boldsymbol{t}}:=\frac{d\tilde{\boldsymbol{r}}}{ds}=\boldsymbol{T}\boldsymbol{t}$. 由 $\boldsymbol{T}$ 保长度与**定义 1.5.3 (曲率与主法向量)** 中的 $\kappa=\lvert\dot{\boldsymbol{t}}\rvert$, $\tilde{\kappa}=\lvert\frac{d\tilde{\boldsymbol{t}}}{ds}\rvert=\lvert\boldsymbol{T}\dot{\boldsymbol{t}}\rvert=\lvert\dot{\boldsymbol{t}}\rvert=\kappa$. $\blacksquare$ 挠率. 由**命题 1.5.10 (一般参数下的曲率与挠率公式)** 中 $\tau=\frac{(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')}{w^{2}}$ 与 $w=\lvert\boldsymbol{r}'\wedge\boldsymbol{r}''\rvert$: 由 $\tilde{\boldsymbol{r}}'=\boldsymbol{T}\boldsymbol{r}',\tilde{\boldsymbol{r}}''=\boldsymbol{T}\boldsymbol{r}'',\tilde{\boldsymbol{r}}'''=\boldsymbol{T}\boldsymbol{r}'''$ 及 $\boldsymbol{T}$ 保长度得 $\tilde{w}=w$; 而混合积由行列式对每列的线性性, $(\tilde{\boldsymbol{r}}',\tilde{\boldsymbol{r}}'',\tilde{\boldsymbol{r}}''')=\det(\boldsymbol{T}\boldsymbol{r}',\boldsymbol{T}\boldsymbol{r}'',\boldsymbol{T}\boldsymbol{r}''')=\det\boldsymbol{T}\cdot(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')=-(\boldsymbol{r}',\boldsymbol{r}'',\boldsymbol{r}''')$. 故 $\tilde{\tau}=-\tau$. $\blacksquare$

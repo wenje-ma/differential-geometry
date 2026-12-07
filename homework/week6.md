@@ -2,15 +2,15 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rangdu^{\alpha}du^{\beta}=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
-> $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $\mathrm{d}\boldsymbol{n}(\boldsymbol{v})=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}(u_{0})}S\to{}T_{\boldsymbol{r}(u_{0})}S$, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 下其系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$, 其中 $(g^{\alpha\beta})$ 是 $(g_{\alpha\beta})$ 的逆矩阵.
+> $d\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $d\boldsymbol{n}(\boldsymbol{v})=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-d\boldsymbol{n}:T_{\boldsymbol{r}(u_{0})}S\to{}T_{\boldsymbol{r}(u_{0})}S$, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 下其系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$, 其中 $(g^{\alpha\beta})$ 是 $(g_{\alpha\beta})$ 的逆矩阵.
 
 > **推导 2.7.1 (Christoffel 符号由第一基本形式确定)**
 > 
@@ -74,9 +74,9 @@ $$
 
 由**定义 2.6.1 (Weingarten 变换/形状算子)**, $W$ 在自然基下的系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$, 即 $g^{-1}b$; 其迹为 $\operatorname{tr}(g^{-1}b)=b^{\gamma}{}_{\gamma}=b_{\gamma\xi}g^{\xi\gamma}=b_{\alpha\beta}g^{\beta\alpha}$. 又由**命题 3.6.2 (特征方程与 $H,K$)**, $\operatorname{tr}(g^{-1}b)=k_{1}+k_{2}=2H$ (**定义 3.6.1 (平均曲率与总曲率)**), 故 $H=\frac{1}{2}\operatorname{tr}(g^{-1}b)=\frac{1}{2}b_{\alpha\beta}g^{\beta\alpha}$. $\blacksquare$
 
-## 1.4 (第一基本形式为 $\mathrm{d}u^{2}+\rho^{2}\mathrm{d}v^{2}$ 的曲面的 Christoffel 符号)
+## 1.4 (第一基本形式为 $du^{2}+\rho^{2}dv^{2}$ 的曲面的 Christoffel 符号)
 
-已知曲面的第一基本形式 $\mathrm{I}=\mathrm{d}u^{2}+\rho^{2}(u,v)\mathrm{d}v^{2}$, 求它的 Christoffel 符号.
+已知曲面的第一基本形式 $\mathrm{I}=du^{2}+\rho^{2}(u,v)dv^{2}$, 求它的 Christoffel 符号.
 
 ### 解答 1.4
 

@@ -2,15 +2,15 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang\mathrm{d}u^{\alpha}\mathrm{d}u^{\beta}=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rangdu^{\alpha}du^{\beta}=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 2.6.1 (Weingarten 变换/形状算子)**
 > 
-> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 因 $\partial_{\beta}\boldsymbol{n}$ 是切向量, $\mathrm{d}\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_0)}S$, $\mathrm{d}\boldsymbol{n}(\boldsymbol{v})=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-\mathrm{d}\boldsymbol{n}:T_{\boldsymbol{r}(u_0)}S\to{}T_{\boldsymbol{r}(u_0)}S$, 它是切空间到自身的线性映射, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\{\boldsymbol{r}_1,\boldsymbol{r}_2\}$ 下其系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$.
+> 设 $\boldsymbol{n}$ 是正则参数曲面 $\boldsymbol{r}:D\to{}S$ 的单位法向向量场. 因 $\partial_{\beta}\boldsymbol{n}$ 是切向量, $d\boldsymbol{n}$ 把切向量映到切向量: 对 $\boldsymbol{v}=v^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_0)}S$, $d\boldsymbol{n}(\boldsymbol{v})=v^{\alpha}\partial_{\alpha}\boldsymbol{n}=-v^{\alpha}b^{\beta}{}_{\alpha}\boldsymbol{r}_{\beta}$. 定义 $W:=-d\boldsymbol{n}:T_{\boldsymbol{r}(u_0)}S\to{}T_{\boldsymbol{r}(u_0)}S$, 它是切空间到自身的线性映射, 称为曲面的 Weingarten 变换 (形状算子); 在自然基 $\{\boldsymbol{r}_1,\boldsymbol{r}_2\}$ 下其系数矩阵为 $(b^{\beta}{}_{\alpha})=(b_{\alpha\gamma}g^{\gamma\beta})$.
 
 > **推导 2.7.1 (Christoffel 符号由第一基本形式确定)**
 > 
@@ -30,7 +30,7 @@
 
 > **定理 3.5.7 (曲率线网参数)**
 > 
-> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u) (\mathrm{d}u^{1})^{2}+g_{22}(u) (\mathrm{d}u^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u) (\mathrm{d}u^{1})^{2}+k_{2}(u)g_{22}(u) (\mathrm{d}u^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
+> 在 $S$ 的非脐点附近, 存在参数 $(u^{1},u^{2})$ 使 $\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$ 是第 $\alpha$ 个主方向, 即坐标曲线是曲率线. 在此参数下 $\mathrm{I}=g_{11}(u) (du^{1})^{2}+g_{22}(u) (du^{2})^{2}$, $\mathrm{II}=k_{1}(u)g_{11}(u) (du^{1})^{2}+k_{2}(u)g_{22}(u) (du^{2})^{2}$, 即 $g_{12}=0$, $b_{12}=0$, $b_{\alpha\alpha}=k_{\alpha}g_{\alpha\alpha}$ ($\alpha$ 不求和). 这样的参数称为曲率线网参数.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -46,7 +46,7 @@
 
 > **定理 4.1.3 (曲面的基本定理)**
 > 
-> 设 $\varphi=g_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$, $\psi=b_{\alpha\beta}\,\mathrm{d}u^{\alpha}\,\mathrm{d}u^{\beta}$ 是参数域 $D$ 上的两个二次微分式, $(g_{\alpha\beta})$ 对称正定, $(b_{\alpha\beta})$ 对称. 则存在曲面 $\boldsymbol{r}:D\to{}E^{3}$ 以 $\varphi,\psi$ 为第一, 第二基本形式, 当且仅当 $(g_{\alpha\beta}),(b_{\alpha\beta})$ 满足 Gauss-Codazzi 方程组; 且这样的曲面在 $E^{3}$ 的刚体运动意义下唯一.
+> 设 $\varphi=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$, $\psi=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 是参数域 $D$ 上的两个二次微分式, $(g_{\alpha\beta})$ 对称正定, $(b_{\alpha\beta})$ 对称. 则存在曲面 $\boldsymbol{r}:D\to{}E^{3}$ 以 $\varphi,\psi$ 为第一, 第二基本形式, 当且仅当 $(g_{\alpha\beta}),(b_{\alpha\beta})$ 满足 Gauss-Codazzi 方程组; 且这样的曲面在 $E^{3}$ 的刚体运动意义下唯一.
 
 > **定理 4.2.2 (Gauss 绝妙定理)**
 > 
@@ -115,7 +115,7 @@ $$
 
 ## 1.7 (常平均曲率曲面的两种可能)
 
-证明: 平均曲率为常数的曲面, 或是全脐点曲面, 或者它的第一, 第二基本形式可以表示为 $\mathrm{I}=\lambda(u,v) (\mathrm{d}u^{2}+\mathrm{d}v^{2})\,(\lambda>0)$, $\mathrm{II}=(1+\lambda{}H)\mathrm{d}u^{2}-(1-\lambda{}H)\mathrm{d}v^{2}$.
+证明: 平均曲率为常数的曲面, 或是全脐点曲面, 或者它的第一, 第二基本形式可以表示为 $\mathrm{I}=\lambda(u,v) (du^{2}+dv^{2})\,(\lambda>0)$, $\mathrm{II}=(1+\lambda{}H)du^{2}-(1-\lambda{}H)dv^{2}$.
 
 ### 解答 1.7
 
@@ -129,13 +129,13 @@ $$
 
 同理由解答 1.6 中的论证与 $b_{22}=(H-\varepsilon)g_{22}$: $\partial_{1}[(H-\varepsilon)g_{22}]=H\partial_{1}g_{22}\,\Longrightarrow\,\partial_{1}(\varepsilon{}g_{22})=0$ (D).
 
-接着看换参数使 $g_{11}=g_{22}$. 由 (C), $\varepsilon{}g_{11}$ 与 $v$ 无关, 记 $\varepsilon{}g_{11}=\varphi(u)$; 由 (D), $\varepsilon{}g_{22}$ 与 $u$ 无关, 记 $\varepsilon{}g_{22}=\psi(v)$. 因 $\varepsilon>0$ 且 $g_{\alpha\alpha}>0$, 有 $\varphi>0$, $\psi>0$. 取新参数 $\tilde{u}:=\int\sqrt{\varphi(u)}\,\mathrm{d}u$, $\tilde{v}:=\int\sqrt{\psi(v)}\,\mathrm{d}v$, 则 $\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}}=\frac{1}{\sqrt{\varphi}}$, $\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}}=\frac{1}{\sqrt{\psi}}$. 由 $\boldsymbol{r}_{\tilde{u}}=\boldsymbol{r}_{1}\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}}$, $\boldsymbol{r}_{\tilde{v}}=\boldsymbol{r}_{2}\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}}$ 与内积的双线性, $\tilde{g}_{11}=g_{11}(\frac{\mathrm{d}u}{\mathrm{d}\tilde{u}})^{2}=\frac{g_{11}}{\varphi}=\frac{1}{\varepsilon}$, $\tilde{g}_{22}=g_{22}(\frac{\mathrm{d}v}{\mathrm{d}\tilde{v}})^{2}=\frac{g_{22}}{\psi}=\frac{1}{\varepsilon}$, $\tilde{g}_{12}=0$ (E).
+接着看换参数使 $g_{11}=g_{22}$. 由 (C), $\varepsilon{}g_{11}$ 与 $v$ 无关, 记 $\varepsilon{}g_{11}=\varphi(u)$; 由 (D), $\varepsilon{}g_{22}$ 与 $u$ 无关, 记 $\varepsilon{}g_{22}=\psi(v)$. 因 $\varepsilon>0$ 且 $g_{\alpha\alpha}>0$, 有 $\varphi>0$, $\psi>0$. 取新参数 $\tilde{u}:=\int\sqrt{\varphi(u)}\,du$, $\tilde{v}:=\int\sqrt{\psi(v)}\,dv$, 则 $\frac{du}{d\tilde{u}}=\frac{1}{\sqrt{\varphi}}$, $\frac{dv}{d\tilde{v}}=\frac{1}{\sqrt{\psi}}$. 由 $\boldsymbol{r}_{\tilde{u}}=\boldsymbol{r}_{1}\frac{du}{d\tilde{u}}$, $\boldsymbol{r}_{\tilde{v}}=\boldsymbol{r}_{2}\frac{dv}{d\tilde{v}}$ 与内积的双线性, $\tilde{g}_{11}=g_{11}(\frac{du}{d\tilde{u}})^{2}=\frac{g_{11}}{\varphi}=\frac{1}{\varepsilon}$, $\tilde{g}_{22}=g_{22}(\frac{dv}{d\tilde{v}})^{2}=\frac{g_{22}}{\psi}=\frac{1}{\varepsilon}$, $\tilde{g}_{12}=0$ (E).
 
-接着证的结论: 记 $\lambda:=\frac{1}{\varepsilon}>0$, 由 (E) 得 $\mathrm{I}=\lambda(\mathrm{d}\tilde{u}^{2}+\mathrm{d}\tilde{v}^{2})$ (F).
+接着证的结论: 记 $\lambda:=\frac{1}{\varepsilon}>0$, 由 (E) 得 $\mathrm{I}=\lambda(d\tilde{u}^{2}+d\tilde{v}^{2})$ (F).
 
 $\blacksquare$
 
-然后算第二基本形式. 第二基本形式的系数按二次微分式的同一换元变化, 且 $\tilde{k}_{\alpha}$ 不变 (主曲率是几何量): $\tilde{b}_{11}=\frac{b_{11}}{\varphi}=\frac{(H+\varepsilon)g_{11}}{\varepsilon{}g_{11}}=\frac{H+\varepsilon}{\varepsilon}=1+\frac{H}{\varepsilon}=1+\lambda{}H$, $\tilde{b}_{22}=\frac{b_{22}}{\psi}=\frac{(H-\varepsilon)g_{22}}{\varepsilon{}g_{22}}=\frac{H-\varepsilon}{\varepsilon}=\frac{H}{\varepsilon}-1=-(1-\lambda{}H)$, $\tilde{b}_{12}=0$, 故 $\mathrm{II}=(1+\lambda{}H)\mathrm{d}\tilde{u}^{2}-(1-\lambda{}H)\mathrm{d}\tilde{v}^{2}$ (G).
+然后算第二基本形式. 第二基本形式的系数按二次微分式的同一换元变化, 且 $\tilde{k}_{\alpha}$ 不变 (主曲率是几何量): $\tilde{b}_{11}=\frac{b_{11}}{\varphi}=\frac{(H+\varepsilon)g_{11}}{\varepsilon{}g_{11}}=\frac{H+\varepsilon}{\varepsilon}=1+\frac{H}{\varepsilon}=1+\lambda{}H$, $\tilde{b}_{22}=\frac{b_{22}}{\psi}=\frac{(H-\varepsilon)g_{22}}{\varepsilon{}g_{22}}=\frac{H-\varepsilon}{\varepsilon}=\frac{H}{\varepsilon}-1=-(1-\lambda{}H)$, $\tilde{b}_{12}=0$, 故 $\mathrm{II}=(1+\lambda{}H)d\tilde{u}^{2}-(1-\lambda{}H)d\tilde{v}^{2}$ (G).
 
 $\blacksquare$
 
@@ -185,13 +185,13 @@ $\blacksquare$
 
 问是否存在曲面, 以 $\varphi$ 和 $\psi$ 为第一, 第二基本形式?
 
-(1) $\varphi=\mathrm{d}u^{2}+\mathrm{d}v^{2}$, $\psi=\mathrm{d}u^{2}-\mathrm{d}v^{2}$;
+(1) $\varphi=du^{2}+dv^{2}$, $\psi=du^{2}-dv^{2}$;
 
-(2) $\varphi=\mathrm{d}u^{2}+\cos^{2}u\,\mathrm{d}v^{2}$, $\psi=\cos^{2}u\,\mathrm{d}u^{2}+\mathrm{d}v^{2}$.
+(2) $\varphi=du^{2}+\cos^{2}u\,dv^{2}$, $\psi=\cos^{2}u\,du^{2}+dv^{2}$.
 
 ### 解答 1.9
 
-两问的 $\varphi,\psi$ 都没有 $\mathrm{d}u\mathrm{d}v$ 项, 即 $g_{12}=b_{12}=0$. 若存在这样的曲面, 则由**定理 4.1.3 (曲面的基本定理)**, $(g_{\alpha\beta})$ 与 $(b_{\alpha\beta})$ 必须满足 Gauss-Codazzi 方程组; 下面用其中两个分量导出矛盾.
+两问的 $\varphi,\psi$ 都没有 $dudv$ 项, 即 $g_{12}=b_{12}=0$. 若存在这样的曲面, 则由**定理 4.1.3 (曲面的基本定理)**, $(g_{\alpha\beta})$ 与 $(b_{\alpha\beta})$ 必须满足 Gauss-Codazzi 方程组; 下面用其中两个分量导出矛盾.
 
 (1) 此时 $g_{11}=g_{22}=1$, $b_{11}=1$, $b_{22}=-1$. $g_{\alpha\beta}$ 为常数, 由**推导 2.7.1 (Christoffel 符号由第一基本形式确定)** 的公式 $\Gamma^{\gamma}{}_{\alpha\beta}=0$; 代入**推导 4.1.2 (Gauss 方程与 Codazzi 方程)** 的 Gauss 方程得 $-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 两端乘 $g_{\delta\varepsilon}$ 求和得 $b_{\alpha\beta}b_{\gamma\varepsilon}=b_{\alpha\gamma}b_{\beta\varepsilon}$. 取 $(\alpha,\beta,\gamma,\varepsilon)=(1,1,2,2)$: $b_{11}b_{22}=b_{12}^{2}\,\Longrightarrow\,1\cdot(-1)=0$, 矛盾. 故不存在这样的曲面.
 
@@ -239,11 +239,11 @@ $\blacksquare$
 
 ## 1.11 (由第一, 第二基本形式求曲面)
 
-求曲面, 它的第一, 第二基本形式分别为 $\mathrm{I}=(1+u^{2})\mathrm{d}u^{2}+u^{2}\mathrm{d}v^{2}$, $\mathrm{II}=\frac{1}{\sqrt{1+u^{2}}}(\mathrm{d}u^{2}+u^{2}\mathrm{d}v^{2})$.
+求曲面, 它的第一, 第二基本形式分别为 $\mathrm{I}=(1+u^{2})du^{2}+u^{2}dv^{2}$, $\mathrm{II}=\frac{1}{\sqrt{1+u^{2}}}(du^{2}+u^{2}dv^{2})$.
 
 ### 解答 1.11
 
-先看读出系数. 题给的两个二次微分式都没有 $\mathrm{d}u\mathrm{d}v$ 项, 故 $g_{11}=1+u^{2}$, $g_{12}=0$, $g_{22}=u^{2}$, $b_{11}=\frac{1}{\sqrt{1+u^{2}}}$, $b_{12}=0$, $b_{22}=\frac{u^{2}}{\sqrt{1+u^{2}}}$ (A).
+先看读出系数. 题给的两个二次微分式都没有 $dudv$ 项, 故 $g_{11}=1+u^{2}$, $g_{12}=0$, $g_{22}=u^{2}$, $b_{11}=\frac{1}{\sqrt{1+u^{2}}}$, $b_{12}=0$, $b_{22}=\frac{u^{2}}{\sqrt{1+u^{2}}}$ (A).
 
 再看猜旋转面并按**例 5.2.1 (旋转面及其主曲率** 反解母线). 两基本形式只依赖 $u$, 且 $g_{22}$ 与 $b_{22}$ 之比只依赖 $u$, 这与**例 5.2.1 (旋转面及其主曲率)** 的旋转面一致. 取母线 $x^{2}=u$, $x^{3}=\varphi(u)$, 即 $\boldsymbol{r}(u,v)=(u\cos{}v,u\sin{}v,\varphi(u))$.
 
@@ -255,9 +255,9 @@ $\blacksquare$
 
 $\blacksquare$
 
-## 1.12 ($\varphi=E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}$ 与 $\psi=\lambda\varphi$ 作为基本形式的条件)
+## 1.12 ($\varphi=E\,du^{2}+G\,dv^{2}$ 与 $\psi=\lambda\varphi$ 作为基本形式的条件)
 
-已知两个微分式 $\varphi=E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}\,(E,G>0)$, $\psi=\lambda(u,v)\varphi$.
+已知两个微分式 $\varphi=E\,du^{2}+G\,dv^{2}\,(E,G>0)$, $\psi=\lambda(u,v)\varphi$.
 
 (1) $E,G,\lambda$ 满足什么条件时 $\varphi,\psi$ 可作为曲面的第一, 第二基本形式?
 
@@ -283,22 +283,22 @@ $\blacksquare$
 
 而 $K$ 只依赖 $(g_{\alpha\beta})=\mathrm{diag}(E,G)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
 
-最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $\Leftrightarrow$ $\lambda\equiv\text{常数}$, $\text{且度量}\;E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}\;\text{的~Gauss~曲率}\;K\equiv\lambda^{2}$ (E).
+最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $\Leftrightarrow$ $\lambda\equiv\text{常数}$, $\text{且度量}\;E\,du^{2}+G\,dv^{2}\;\text{的~Gauss~曲率}\;K\equiv\lambda^{2}$ (E).
 
 特别地 $\lambda=0$ 时要求该度量平坦 ($K\equiv0$), 此时曲面是可展的 (由**定理 5.1.2 (全脐曲面必为平面或球面)** 与 $K=0$ 只是必要条件的一部分, 具体形状由 $E,G$ 定出).
 
 $\blacksquare$
 
-(2) 设 $E=G=f(u,v)>0$, 即 $\varphi=f(\mathrm{d}u^{2}+\mathrm{d}v^{2})$, $\psi=\lambda\varphi$.
+(2) 设 $E=G=f(u,v)>0$, 即 $\varphi=f(du^{2}+dv^{2})$, $\psi=\lambda\varphi$.
 
 先看 $\lambda$ 为常数. 由 (1) 中已证的 $\lambda\equiv$ 常数.
 
-再看化为 Liouville 方程. 此时 $\varphi$ 是共形度量: $\mathrm{I}=f(\mathrm{d}u^{2}+\mathrm{d}v^{2})$, 取 $\rho:=\sqrt{f}$, 则 $\mathrm{I}=\rho^{2}(\mathrm{d}u^{2}+\mathrm{d}v^{2})$. 记 $\Psi:=\ln\rho=\frac{1}{2}\ln{}f$, 则由平面上的共形度量公式 (可直接由 $\Gamma$ 与**定理 4.2.2 (Gauss 绝妙定理)** 验算) 有 $K=-\frac{1}{\rho^{2}}(\partial_{1}^{2}\Psi+\partial_{2}^{2}\Psi)=-\frac{\Delta\Psi}{f}$, $\Delta:=\partial_{1}^{2}+\partial_{2}^{2}$ (F).
+再看化为 Liouville 方程. 此时 $\varphi$ 是共形度量: $\mathrm{I}=f(du^{2}+dv^{2})$, 取 $\rho:=\sqrt{f}$, 则 $\mathrm{I}=\rho^{2}(du^{2}+dv^{2})$. 记 $\Psi:=\ln\rho=\frac{1}{2}\ln{}f$, 则由平面上的共形度量公式 (可直接由 $\Gamma$ 与**定理 4.2.2 (Gauss 绝妙定理)** 验算) 有 $K=-\frac{1}{\rho^{2}}(\partial_{1}^{2}\Psi+\partial_{2}^{2}\Psi)=-\frac{\Delta\Psi}{f}$, $\Delta:=\partial_{1}^{2}+\partial_{2}^{2}$ (F).
 
 于是 (1) 的条件 $K=\lambda^{2}$ 成为 $\Delta\Psi=-\lambda^{2}f=-\lambda^{2}e^{2\Psi}$ (G).
 
 (G) 即 Liouville 方程; 于是 $f=e^{2\Psi}$, 其中 $\Psi$ 是 (G) 的任一解.
 
-最后看写出一族解. 取 $z=u+\mathrm{i}v$ 与任一解析函数 $w=w(z)$, 令 $f=\frac{4\lvert{}w'(z)\rvert^{2}}{\lambda^{2}(1+\lvert{}w(z)\rvert^{2})^{2}}$ (H), 则 (G) 成立 (这可由直接求导验证: 对 $w=z$ 的情形, $\Psi=\ln\frac{2}{\lambda(1+u^{2}+v^{2})}$, $\Delta\ln(1+u^{2}+v^{2})=\frac{4}{(1+u^{2}+v^{2})^{2}}$, 故 $\Delta\Psi=-\frac{4}{(1+u^{2}+v^{2})^{2}}=-\lambda^{2}e^{2\Psi}$). 取 $w=z$ 得最常用的一支: $E=G=f(u,v)=\frac{4}{\lambda^{2}(1+u^{2}+v^{2})^{2}}$, $\lambda\equiv\text{常数}$ (I), 它正是半径 $\frac{1}{\lvert\lambda\rvert}$ 的球面在球极投影参数下的第一基本形式, 而 $\psi=\lambda\varphi$ 给出 $K=\lambda^{2}$, 与球面的 $K$ 相符.
+最后看写出一族解. 取 $z=u+iv$ 与任一解析函数 $w=w(z)$, 令 $f=\frac{4\lvert{}w'(z)\rvert^{2}}{\lambda^{2}(1+\lvert{}w(z)\rvert^{2})^{2}}$ (H), 则 (G) 成立 (这可由直接求导验证: 对 $w=z$ 的情形, $\Psi=\ln\frac{2}{\lambda(1+u^{2}+v^{2})}$, $\Delta\ln(1+u^{2}+v^{2})=\frac{4}{(1+u^{2}+v^{2})^{2}}$, 故 $\Delta\Psi=-\frac{4}{(1+u^{2}+v^{2})^{2}}=-\lambda^{2}e^{2\Psi}$). 取 $w=z$ 得最常用的一支: $E=G=f(u,v)=\frac{4}{\lambda^{2}(1+u^{2}+v^{2})^{2}}$, $\lambda\equiv\text{常数}$ (I), 它正是半径 $\frac{1}{\lvert\lambda\rvert}$ 的球面在球极投影参数下的第一基本形式, 而 $\psi=\lambda\varphi$ 给出 $K=\lambda^{2}$, 与球面的 $K$ 相符.
 
 $\blacksquare$

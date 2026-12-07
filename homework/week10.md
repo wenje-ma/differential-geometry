@@ -6,7 +6,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang\mathrm{d}\boldsymbol{r},\mathrm{d}\boldsymbol{r}\rang=g_{\alpha\beta}\mathrm{d}u^\alpha\mathrm{d}u^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\lvert\boldsymbol{r}_2\rvert^2>0$.
+> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^\alphadu^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\lvert\boldsymbol{r}_2\rvert^2>0$.
 
 > **定义 6.2.1 (测地线)**
 > 
@@ -16,13 +16,13 @@
 > 
 > 在正交网 $g_{12}=0$ 下, 由 Gauss 方程把总曲率写成只含 $g_{\alpha\beta}$ 及其偏导的形式: $K=-\frac{1}{\sqrt{g_{11}g_{22}}}(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})$, 其中 $\partial_\alpha=\partial/\partial{}u^\alpha$.
 
-> **说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)**
+> **说明 6.5.4 ($\int_{\partial{}D}d\alpha$ 的取值)**
 > 
-> 设 $D$ 是单连通区域, 沿 $\partial{}D$ 正向前进时 $D$ 在左侧; 若 $\partial{}D=C_1\cup\cdots\cup{}C_n$ 分段光滑, 从 $C_i$ 到 $C_{i+1}$ 的外角 (即沿正向走过该顶点时切向转过的有向角) 为 $\alpha_i$, 则 $\int_{\partial{}D}\mathrm{d}\alpha+\sum_{i=1}^n\alpha_i=2\pi$.
+> 设 $D$ 是单连通区域, 沿 $\partial{}D$ 正向前进时 $D$ 在左侧; 若 $\partial{}D=C_1\cup\cdots\cup{}C_n$ 分段光滑, 从 $C_i$ 到 $C_{i+1}$ 的外角 (即沿正向走过该顶点时切向转过的有向角) 为 $\alpha_i$, 则 $\int_{\partial{}D}d\alpha+\sum_{i=1}^n\alpha_i=2\pi$.
 
 > **定理 6.5.5 (Gauss-Bonnet 定理)**
 > 
-> 设 $S$ 是参数化曲面, $D\subset{}S$ 是单连通区域, $\partial{}D$ 是分段光滑闭曲线 (沿正向前进时 $D$ 在左侧), $\alpha_i$ 是 $\partial{}D$ 在顶点处的外角, 则 $\int_DK\,\mathrm{d}A+\int_{\partial{}D}k_g\,\mathrm{d}s+\sum_{i=1}^n\alpha_i=2\pi$.
+> 设 $S$ 是参数化曲面, $D\subset{}S$ 是单连通区域, $\partial{}D$ 是分段光滑闭曲线 (沿正向前进时 $D$ 在左侧), $\alpha_i$ 是 $\partial{}D$ 在顶点处的外角, 则 $\int_DK\,dA+\int_{\partial{}D}k_g\,ds+\sum_{i=1}^n\alpha_i=2\pi$.
 
 > **定义 10.1.1 (光滑曲面)**
 > 
@@ -34,7 +34,7 @@
 
 ## 1.16 (第一基本形式中 $G$ 的二阶展开)
 
-设曲面的第一基本形式为 $\mathrm{I}=\mathrm{d}u^2+G(u,v)\mathrm{d}v^2$, 且 $G(0,v)=1$, $G_u(0,v)=0$. 证明: $G(u,v)=1-u^2K(0,v)+o(u^2)$, $(u\to0)$, 其中 $K$ 是曲面的 Gauss 曲率.
+设曲面的第一基本形式为 $\mathrm{I}=du^2+G(u,v)dv^2$, 且 $G(0,v)=1$, $G_u(0,v)=0$. 证明: $G(u,v)=1-u^2K(0,v)+o(u^2)$, $(u\to0)$, 其中 $K$ 是曲面的 Gauss 曲率.
 
 ### 解答 1.16
 
@@ -46,9 +46,9 @@
 
 题设的两个初值条件化为 $\varphi(0,v)=\sqrt{G(0,v)}=1$, $\varphi_u(0,v)=\frac{G_u(0,v)}{2\sqrt{G(0,v)}}=0$.
 
-固定 $v$, 对 $\varphi$ 关于 $u$ 用带积分余项的 Taylor 公式 (把 $\varphi_{uu}$ 积两次), $\varphi(u,v)=\varphi(0,v)+u\,\varphi_u(0,v)+\int_0^u(u-t)\varphi_{uu}(t,v)\mathrm{d}t=1-\int_0^u(u-t)K(t,v)\varphi(t,v)\mathrm{d}t$.
+固定 $v$, 对 $\varphi$ 关于 $u$ 用带积分余项的 Taylor 公式 (把 $\varphi_{uu}$ 积两次), $\varphi(u,v)=\varphi(0,v)+u\,\varphi_u(0,v)+\int_0^u(u-t)\varphi_{uu}(t,v)dt=1-\int_0^u(u-t)K(t,v)\varphi(t,v)dt$.
 
-记 $\varepsilon(t,v):=K(t,v)\varphi(t,v)-K(0,v)$. 因 $K$ 与 $\varphi$ 都光滑, $t\to0$ 时 $\varepsilon(t,v)\to0$, 且 $\lvert\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t\rvert\le\frac{u^2}{2}\sup_{0\le{}t\le\lvert{}u\rvert}\lvert\varepsilon(t,v)\rvert=o(u^2)$, 末一步因为 $u\to0$ 时右端的上确界趋于 $\lvert\varepsilon(0,v)\rvert=0$. 故 $\int_0^u(u-t)K(t,v)\varphi(t,v)\mathrm{d}t=\int_0^u(u-t)K(0,v)\mathrm{d}t+\int_0^u(u-t)\varepsilon(t,v)\mathrm{d}t=\frac{u^2}{2}K(0,v)+o(u^2)$, 代入上面对 $\varphi$ 的表达式, $\varphi(u,v)=1-\frac{u^2}{2}K(0,v)+o(u^2)$.
+记 $\varepsilon(t,v):=K(t,v)\varphi(t,v)-K(0,v)$. 因 $K$ 与 $\varphi$ 都光滑, $t\to0$ 时 $\varepsilon(t,v)\to0$, 且 $\lvert\int_0^u(u-t)\varepsilon(t,v)dt\rvert\le\frac{u^2}{2}\sup_{0\le{}t\le\lvert{}u\rvert}\lvert\varepsilon(t,v)\rvert=o(u^2)$, 末一步因为 $u\to0$ 时右端的上确界趋于 $\lvert\varepsilon(0,v)\rvert=0$. 故 $\int_0^u(u-t)K(t,v)\varphi(t,v)dt=\int_0^u(u-t)K(0,v)dt+\int_0^u(u-t)\varepsilon(t,v)dt=\frac{u^2}{2}K(0,v)+o(u^2)$, 代入上面对 $\varphi$ 的表达式, $\varphi(u,v)=1-\frac{u^2}{2}K(0,v)+o(u^2)$.
 
 最后平方. 记 $a:=K(0,v)$, 由 $\varphi=1-\frac{a}{2}u^2+o(u^2)$ 得 $1-\varphi=\frac{a}{2}u^2+o(u^2)$, 于是 $G=\varphi^2=(1-\frac{a}{2}u^2+o(u^2))^2=1-a{}u^2+o(u^2)=1-u^2K(0,v)+o(u^2)$.
 
@@ -68,25 +68,25 @@ $\blacksquare$
 
 这段 $C\left|{}_{[t',t]}\right.$ 至多由两段测地线弧拼成: $C$ 只在 $Q$ 处由一条 $\gamma_i$ 换到另一条, 而一段连续子弧跨过至多一个这样的接点, 故它要么落在某一条 $\gamma_i$ 上, 要么由 $\gamma_1$ 的一段与 $\gamma_2$ 的一段拼成. 把它的各段记为 $\Gamma_1,\dots,\Gamma_n$ $(n\le2)$, 相邻两段在公共端点处的内角记为 $\beta_1,\dots,\beta_n\in(0,2\pi)$; 若某接点处两段相切 ($\beta_i=\pi$), 就把该点并掉, 不计作顶点, $n$ 随之减少.
 
-由 $D$ 单连通, 简单闭曲线 $C\left|{}_{[t',t]}\right.$ 在 $D$ 内围成一个同胚于圆盘的区域 $A$. 每段 $\Gamma_i$ 都落在某条测地线上, 由**定义 6.2.1 (测地线)** 在其上 $k_g\equiv0$, 故 $\int_{\partial{}A}k_g\,\mathrm{d}s=\sum_{i=1}^n\int_{\Gamma_i}k_g\,\mathrm{d}s=0$.
+由 $D$ 单连通, 简单闭曲线 $C\left|{}_{[t',t]}\right.$ 在 $D$ 内围成一个同胚于圆盘的区域 $A$. 每段 $\Gamma_i$ 都落在某条测地线上, 由**定义 6.2.1 (测地线)** 在其上 $k_g\equiv0$, 故 $\int_{\partial{}A}k_g\,ds=\sum_{i=1}^n\int_{\Gamma_i}k_g\,ds=0$.
 
-对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)**. 由**说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)** 对外角的约定, 顶点处的外角是 $\pi-\beta_i$, 故 $\int_AK\,\mathrm{d}A+\sum_{i=1}^n(\pi-\beta_i)=2\pi$, 即 $\int_AK\,\mathrm{d}A=\sum_{i=1}^n\beta_i-(n-2)\pi$.
+对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)**. 由**说明 6.5.4 ($\int_{\partial{}D}d\alpha$ 的取值)** 对外角的约定, 顶点处的外角是 $\pi-\beta_i$, 故 $\int_AK\,dA+\sum_{i=1}^n(\pi-\beta_i)=2\pi$, 即 $\int_AK\,dA=\sum_{i=1}^n\beta_i-(n-2)\pi$.
 
-右端当 $n=0$ 时为 $2\pi$, 当 $n=1$ 时为 $\beta_1+\pi$, 当 $n=2$ 时为 $\beta_1+\beta_2$, 三种情形都是正数. 而 $A$ 上处处 $K<0$ 且 $\mathrm{d}A>0$, 故左端 $\int_AK\,\mathrm{d}A<0$, 矛盾.
+右端当 $n=0$ 时为 $2\pi$, 当 $n=1$ 时为 $\beta_1+\pi$, 当 $n=2$ 时为 $\beta_1+\beta_2$, 三种情形都是正数. 而 $A$ 上处处 $K<0$ 且 $dA>0$, 故左端 $\int_AK\,dA<0$, 矛盾.
 
 $\blacksquare$
 
 ## 1.22 (四边形的局部 Gauss-Bonnet 公式)
 
-设 $A$ 是曲面 $S$ 上的一个四边形, $P_i$ 是顶点, $\alpha_i$ 是相应的内角 $(i=1,2,3,4)$. 证明: $\int_AK\,\mathrm{d}\sigma+\int_{\partial{}A}k_g\,\mathrm{d}s=\alpha_1+\alpha_2+\alpha_3+\alpha_4-2\pi$.
+设 $A$ 是曲面 $S$ 上的一个四边形, $P_i$ 是顶点, $\alpha_i$ 是相应的内角 $(i=1,2,3,4)$. 证明: $\int_AK\,d\sigma+\int_{\partial{}A}k_g\,ds=\alpha_1+\alpha_2+\alpha_3+\alpha_4-2\pi$.
 
 ### 解答 1.22
 
-四边形 $A$ 由四段光滑弧围成, 同胚于圆盘, 是单连通区域. 沿 $\partial{}A$ 正向 (使 $A$ 在左侧) 前进, 在顶点 $P_i$ 处切向转过的外角与内角互补 (外角是沿正向走过该点时切向转过的有向角, 见**说明 6.5.4 ($\int_{\partial{}D}\mathrm{d}\alpha$ 的取值)**), 即外角 $\alpha_i^{\mathrm{ext}}=\pi-\alpha_i$.
+四边形 $A$ 由四段光滑弧围成, 同胚于圆盘, 是单连通区域. 沿 $\partial{}A$ 正向 (使 $A$ 在左侧) 前进, 在顶点 $P_i$ 处切向转过的外角与内角互补 (外角是沿正向走过该点时切向转过的有向角, 见**说明 6.5.4 ($\int_{\partial{}D}d\alpha$ 的取值)**), 即外角 $\alpha_i^{\mathrm{ext}}=\pi-\alpha_i$.
 
-对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)** ($n=4$, 边界四段光滑弧), $\int_AK\,\mathrm{d}\sigma+\int_{\partial{}A}k_g\,\mathrm{d}s+\sum_{i=1}^4(\pi-\alpha_i)=2\pi$.
+对 $A$ 用**定理 6.5.5 (Gauss-Bonnet 定理)** ($n=4$, 边界四段光滑弧), $\int_AK\,d\sigma+\int_{\partial{}A}k_g\,ds+\sum_{i=1}^4(\pi-\alpha_i)=2\pi$.
 
-移项并用 $4\pi-2\pi=2\pi$, $\int_AK\,\mathrm{d}\sigma+\int_{\partial{}A}k_g\,\mathrm{d}s=\sum_{i=1}^4\alpha_i-4\pi+2\pi=\alpha_1+\alpha_2+\alpha_3+\alpha_4-2\pi$.
+移项并用 $4\pi-2\pi=2\pi$, $\int_AK\,d\sigma+\int_{\partial{}A}k_g\,ds=\sum_{i=1}^4\alpha_i-4\pi+2\pi=\alpha_1+\alpha_2+\alpha_3+\alpha_4-2\pi$.
 
 $\blacksquare$
 
