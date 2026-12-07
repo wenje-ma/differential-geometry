@@ -281,7 +281,7 @@ $\blacksquare$
 
 接着看 Gauss 方程给出 $K=\lambda^{2}$. 二维情形的 Gauss 方程只有一个独立分量, 即 $R_{1212}=-\det(b_{\alpha\beta})$ (见**定理 4.2.2 (Gauss 绝妙定理)** 的证明); 由**定理 4.2.2 (Gauss 绝妙定理)** 与上一段的 (A), $K=\frac{\det(b_{\alpha\beta})}{\det(g_{\alpha\beta})}=\frac{\lambda^{2}EG}{EG}=\lambda^{2}$ (D).
 
-而 $K$ 只依赖 $(g_{\alpha\beta})=\mathrm{diag}(E,G)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
+而 $K$ 只依赖 $(g_{\alpha\beta})=\operatorname{diag}(E,G)$, 即 $K$ 是由 $E,G$ 算出的一个量. 故 Gauss 方程 $\Leftrightarrow$ 以 $E,G$ 为系数的第一基本形式具有常值 Gauss 曲率 $\lambda^{2}$.
 
 最后看结论. $\varphi,\psi$ 可作为某曲面的第一, 第二基本形式 $\Leftrightarrow$ $\lambda\equiv\text{常数}$, $\text{且度量}\;E\,du^{2}+G\,dv^{2}\;\text{的~Gauss~曲率}\;K\equiv\lambda^{2}$ (E).
 

@@ -2,11 +2,11 @@
 
 > **定义 1.2.1 (弧长)**
 > 
-> 设 $C\subset{}E^{n}$ 是一条简单的 $C^{k}$ 曲线, 即存在参数化 $\boldsymbol{r}:[a,b]\to{}C$, $\boldsymbol{r}\in{}C^{k}$ 且 $\boldsymbol{r}$ 是单射. 则 $\boldsymbol{r}$ 在参数区间 $[t_{1},t_{2}]$ 上对应那段曲线的弧长为 $\mathrm{len}(\left.\boldsymbol{r}\right|_{[t_{1},t_{2}]})=\int_{t_{1}}^{t_{2}}\lvert\boldsymbol{r}'(t)\rvert\,dt$.
+> 设 $C\subset{}E^{n}$ 是一条简单的 $C^{k}$ 曲线, 即存在参数化 $\boldsymbol{r}:[a,b]\to{}C$, $\boldsymbol{r}\in{}C^{k}$ 且 $\boldsymbol{r}$ 是单射. 则 $\boldsymbol{r}$ 在参数区间 $[t_{1},t_{2}]$ 上对应那段曲线的弧长为 $\operatorname{len}(\left.\boldsymbol{r}\right|_{[t_{1},t_{2}]})=\int_{t_{1}}^{t_{2}}\lvert\boldsymbol{r}'(t)\rvert\,dt$.
 
 > **定义 1.2.5 (弧长参数化)**
 > 
-> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}\lvert\boldsymbol{r}'(u)\rvert\,du=\mathrm{len}(\left.\boldsymbol{r}\right|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
+> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}\lvert\boldsymbol{r}'(u)\rvert\,du=\operatorname{len}(\left.\boldsymbol{r}\right|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
 
 > **命题 1.2.7 (弧长参数的判别)**
 > 

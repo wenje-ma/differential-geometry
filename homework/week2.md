@@ -2,7 +2,7 @@
 
 > **定义 1.2.5 (弧长参数化)**
 > 
-> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}|\boldsymbol{r}'(u)|\,du=\mathrm{len}(.\boldsymbol{r}|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
+> 设 $\boldsymbol{r}$ 是正则 $C^{k}$ 曲线, 取 $s(t):=\int_{a}^{t}|\boldsymbol{r}'(u)|\,du=\operatorname{len}(.\boldsymbol{r}|_{[a,t]})$, $s$ 称为从起点 $a$ 量起的弧长. 若 $s$ 可反解出 $t=t(s)$, 则 $s$ 可作为新的参数, 得到弧长参数化 $\boldsymbol{r}(s):=\boldsymbol{r}(t(s))$.
 
 > **命题 1.2.7 (弧长参数的判别)**
 > 

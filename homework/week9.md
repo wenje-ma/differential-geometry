@@ -208,6 +208,6 @@ $\blacksquare$
 
 设 $\boldsymbol{V}$ 是沿圆柱面上曲线 $\boldsymbol{c}$ 的平行切向量场 (即由**定义 8.5.1 (平行)** $D_{\boldsymbol{c}'}\boldsymbol{V}=0$), $\boldsymbol{V}=V^1\boldsymbol{r}_\theta+V^2\boldsymbol{r}_u$. 由**推导 8.5.5 (平行移动的方程组)** $(V^\beta)'+V^\varepsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\varepsilon}=0$, $\beta=1,2$, 上面的 $\Gamma\equiv0$ 使之化为 $(V^1)'=(V^2)'=0$, 故 $V^1,V^2$ 都是常数.
 
-故每个 $\Phi_{\boldsymbol{c}}$ 都是恒等映射, $\mathrm{Hol}(P)=\{\mathrm{id}\}$, 即圆柱面的和乐群是平凡群; 这对圆柱面上每个 $P$ 都成立.
+故每个 $\Phi_{\boldsymbol{c}}$ 都是恒等映射, $\operatorname{Hol}(P)=\{\operatorname{id}\}$, 即圆柱面的和乐群是平凡群; 这对圆柱面上每个 $P$ 都成立.
 
 $\blacksquare$
