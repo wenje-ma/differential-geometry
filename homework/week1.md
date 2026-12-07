@@ -82,7 +82,7 @@ $$
 
 ## 2 (光滑曲线弧长的积分公式与直线最短性)
 
-(1) 设 $\boldsymbol\alpha:I\to{}E^{3}$ 是连续曲线, 以及 $[a,b]$ 是包含在 $I$ 中的闭区间. 对于 $[a,b]$ 的任意划分 $P:a=t_0<{}t_1<\dots<{}t_n=b$, 定义 $L(\boldsymbol\alpha,P):=\sum_{i=1}^n\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert$. 定义曲线 $\boldsymbol\alpha$ 从 $a$ 到 $b$ 的弧长 $L(\boldsymbol\alpha,[a,b])$ 为对所有划分 $P$ 的上确界, 即 $L(\boldsymbol\alpha,[a,b]):=\sup_PL(\boldsymbol\alpha,P)$. 证明: 若 $\boldsymbol\alpha:I\to{}E^{3}$ 是光滑曲线, 则 $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'(t)\rvertdt$.
+(1) 设 $\boldsymbol\alpha:I\to{}E^{3}$ 是连续曲线, 以及 $[a,b]$ 是包含在 $I$ 中的闭区间. 对于 $[a,b]$ 的任意划分 $P:a=t_0<{}t_1<\dots<{}t_n=b$, 定义 $L(\boldsymbol\alpha,P):=\sum_{i=1}^n\lvert\boldsymbol\alpha(t_i)-\boldsymbol\alpha(t_{i-1})\rvert$. 定义曲线 $\boldsymbol\alpha$ 从 $a$ 到 $b$ 的弧长 $L(\boldsymbol\alpha,[a,b])$ 为对所有划分 $P$ 的上确界, 即 $L(\boldsymbol\alpha,[a,b]):=\sup_PL(\boldsymbol\alpha,P)$. 证明: 若 $\boldsymbol\alpha:I\to{}E^{3}$ 是光滑曲线, 则 $L(\boldsymbol\alpha,[a,b])=\int_a^b\lvert\boldsymbol\alpha'(t)\rvert{}dt$.
 
 (2) 证明 $E^{3}$ 中任何两点之间直线最短.
 

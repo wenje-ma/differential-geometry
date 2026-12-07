@@ -14,11 +14,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $ds^{2}$), 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $\lang\boldsymbol{w},\boldsymbol{w}\rang=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
+> 二次微分式 $\mathrm{I}:=\lang{}d\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $ds^{2}$), 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $\lang\boldsymbol{w},\boldsymbol{w}\rang=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rangdu^{\alpha}du^{\beta}=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$. 等价地 $\mathrm{II}=-\langd\boldsymbol{r},d\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,du^{1}du^{2}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang{}du^{\alpha}du^{\beta}=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$. 等价地 $\mathrm{II}=-\lang{}d\boldsymbol{r},d\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,du^{1}du^{2}$.
 
 ## 1.1 (二次曲面的参数表达式)
 

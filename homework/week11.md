@@ -90,7 +90,7 @@ $\blacksquare$
 
 $S$ 紧致而 $d$ 连续, 最大值点 $q_{0}$ 存在. 记 $f:=d$, 它在 $q_{0}$ 处取到 $S$ 上的最大值.
 
-先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点, $d(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rangdu^{\alpha}=0$, 即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使 $q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0})$.
+先证 $q_{0}-p_{0}$ 是 $S$ 在 $q_{0}$ 处的法向量. 取 $S$ 在 $q_{0}$ 附近的参数 $\boldsymbol{r}(u)$, $\boldsymbol{r}(u_{0})=q_{0}$. 由 $u_{0}$ 是 $f\circ\boldsymbol{r}$ 的极大值点, $d(f\circ\boldsymbol{r})(u_{0})=\lang{}q_{0}-p_{0},\boldsymbol{r}_{\alpha}(u_{0})\rang{}du^{\alpha}=0$, 即 $q_{0}-p_{0}$ 与 $T_{q_{0}}S$ 的两个基向量正交, 故垂直于切平面. 因 $p_{0}\notin{}S$, 有 $q_{0}-p_{0}\ne\boldsymbol{0}$, 于是 $q_{0}-p_{0}$ 与 $S$ 在 $q_{0}$ 处的单位法向 $\boldsymbol{n}(q_{0})$ 平行: 存在 $\lambda\ne0$ 使 $q_{0}-p_{0}=\lambda\boldsymbol{n}(q_{0})$.
 
 再证每个切方向的法曲率都与 $\lambda$ 反号. 取 $S$ 上过 $q_{0}$ 的弧长参数曲线 $\gamma(s)$, $\gamma(0)=q_{0}$, 记 $\boldsymbol{v}:=\dot\gamma(0)$. 因 $0$ 是 $s\mapsto{}f(\gamma(s))$ 的极大值点, 而 $\frac{d^{2}}{ds^{2}}f(\gamma(s))(0)=\lang\ddot\gamma(0),q_{0}-p_{0}\rang+|\dot\gamma(0)|^{2}=\lambda{}k_{n}(\boldsymbol{v})+1$, 其中中间一步由 $f(\gamma(s))=\frac12|\gamma(s)-p_{0}|^{2}$ 与 $|\dot\gamma|=1$ 得, 末一步由**推导 6.1.1 (曲面上曲线的二阶分解)** 的法向部分 $k_{n}\boldsymbol{n}$ 得 $k_{n}(\boldsymbol{v})=\lang\ddot\gamma(0),\boldsymbol{n}(q_{0})\rang$. 故 $0\ge\lambda{}k_{n}(\boldsymbol{v})+1$, 即 $\lambda{}k_{n}(\boldsymbol{v})\le-1$, 对 $q_{0}$ 处的每个单位切向量 $\boldsymbol{v}$ 成立.
 

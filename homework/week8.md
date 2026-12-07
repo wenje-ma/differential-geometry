@@ -2,11 +2,11 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\langd\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
+> 二次微分式 $\mathrm{I}:=\lang{}d\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$; 它给出切向量长度的平方.
 
 > **定义 2.5.2 (第二基本形式)**
 > 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rangdu^{\alpha}du^{\beta}=b_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
+> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang{}du^{\alpha}du^{\beta}=b_{\alpha\beta}du^{\alpha}du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$.
 
 > **定义 3.6.1 (平均曲率与总曲率)**
 > 
@@ -38,7 +38,7 @@
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alphadu^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alpha{}du^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -74,7 +74,7 @@
 
 ## 1 (链式法则)
 
-设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\varphi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circd\varphi_p$.
+设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\varphi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circ{}d\varphi_p$.
 
 ### 解答 1
 
@@ -84,7 +84,7 @@
 
 接着看复合的参数表示: 设 $S''$ 的参数为 $\hat{u}^\alpha$, $\psi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u})$. 则 $\psi\circ\varphi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u}(u))$, 由普通多元函数的链式法则, $\frac{\partial\hat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\hat{u}^\alpha}{\partial\tilde{u}^\gamma}\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}$.
 
-上式中右端的两个因子依次是 $d\psi_{\varphi(p)}$ 与 $d\varphi_p$ 的矩阵元素 (见上), 左端是 $d(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明 $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circd\varphi_p$.
+上式中右端的两个因子依次是 $d\psi_{\varphi(p)}$ 与 $d\varphi_p$ 的矩阵元素 (见上), 左端是 $d(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明 $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circ{}d\varphi_p$.
 
 $\blacksquare$
 
@@ -188,7 +188,7 @@ $\tilde{S}$ 上同理. $\sigma$ 保持 $K$, 故把 $K$ 的等值线送到 $K$ �
 
 然后算长度: 在 $C_\rho$ 上取 $u=\rho\cos\theta$, $v=\rho\sin\theta$, 则 $du=-\rho\sin\theta\,d\theta$, $dv=\rho\cos\theta\,d\theta$, 代入 (A) 得 $g_{\alpha\beta}du^{\alpha}du^{\beta}=\rho^{2}[a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta]d\theta^{2}$, 故 $L(\rho)=\rho\int_0^{2\pi}\sqrt{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta}\,d\theta$ (I).
 
-然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,d\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvertd\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvertd\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvertd\theta=2\lvert{}a-b\rvert$ (J).
+然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,d\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert{}d\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvert{}d\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert{}d\theta=2\lvert{}a-b\rvert$ (J).
 
 对 $\tilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限, $\lvert{}a-b\rvert=\lvert\tilde{a}-\tilde{b}\rvert$ (K).
 
