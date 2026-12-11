@@ -6,7 +6,7 @@
 
 > **定义 2.3.1 (第一基本形式)**
 > 
-> 二次微分式 $\mathrm{I}:=\lang{}d\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^\alpha{}du^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=\lvert\boldsymbol{r}_2\rvert^2>0$.
+> 二次微分式 $\mathrm{I}:=\lang{}d\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}du^\alpha{}du^\beta$ 称为曲面 $S$ 的第一基本形式, 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_\alpha,\boldsymbol{r}_\beta\rang$; 它给出切向量长度的平方, 特别地 $g_{22}=|\boldsymbol{r}_2|^2>0$.
 
 > **定义 6.2.1 (测地线)**
 > 
@@ -30,7 +30,7 @@
 
 > **例 10.2.2 (圆柱面)**
 > 
-> 圆柱面 $x^2+y^2=1$ 分成 $\Sigma_1=\{x<1\}$ 与 $\Sigma_2=\{x>-1\}$, 分别用 $\boldsymbol{r}_1(\theta,u)=(\cos\theta,\sin\theta,u)$ $(0<\theta<2\pi)$ 与 $\boldsymbol{r}_2(\varphi,v)=(\cos\varphi,\sin\varphi,v)$ $(-\pi<\varphi<\pi)$ 参数化, 两块重叠处的拼接为 $\varphi=\theta$ 或 $\varphi=\theta-2\pi$.
+> 圆柱面 $x^2+y^2=1$ 分成 $\Sigma_1=\{x<1\}$ 与 $\Sigma_2=\{x>-1\}$, 分别用 $\boldsymbol{r}_1(\theta,u)=(\cos\theta,\sin\theta,u)$ $(0<\theta<2\pi)$ 与 $\boldsymbol{r}_2(\phi,v)=(\cos\phi,\sin\phi,v)$ $(-\pi<\phi<\pi)$ 参数化, 两块重叠处的拼接为 $\phi=\theta$ 或 $\phi=\theta-2\pi$.
 
 ## 1.16 (第一基本形式中 $G$ 的二阶展开)
 
@@ -38,19 +38,19 @@
 
 ### 解答 1.16
 
-记 $\varphi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=\lvert\boldsymbol{r}_2\rvert^2>0$, 故 $\varphi$ 光滑且处处为正.
+记 $\phi(u,v):=\sqrt{G(u,v)}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=G=|\boldsymbol{r}_2|^2>0$, 故 $\phi$ 光滑且处处为正.
 
 题设的 $\mathrm{I}$ 是正交网 ($g_{12}=0$), 由**推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)** $K=-\frac{1}{\sqrt{g_{11}g_{22}}}(\partial_2\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}}+\partial_1\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})$.
 
-本题 $\sqrt{g_{11}}=1$ 是常数, 故 $\partial_2\sqrt{g_{11}}=0$; 又 $\sqrt{g_{22}}=\varphi$ 且 $\sqrt{g_{11}}=1$, 故 $\sqrt{g_{11}g_{22}}=\varphi$, 代入上式得 $K=-\frac{1}{\varphi}\partial_1(\partial_1\varphi)=-\frac{\varphi_{uu}}{\varphi}$, 即 $\varphi_{uu}=-K\varphi$.
+本题 $\sqrt{g_{11}}=1$ 是常数, 故 $\partial_2\sqrt{g_{11}}=0$; 又 $\sqrt{g_{22}}=\phi$ 且 $\sqrt{g_{11}}=1$, 故 $\sqrt{g_{11}g_{22}}=\phi$, 代入上式得 $K=-\frac{1}{\phi}\partial_1(\partial_1\phi)=-\frac{\phi_{uu}}{\phi}$, 即 $\phi_{uu}=-K\phi$.
 
-题设的两个初值条件化为 $\varphi(0,v)=\sqrt{G(0,v)}=1$, $\varphi_u(0,v)=\frac{G_u(0,v)}{2\sqrt{G(0,v)}}=0$.
+题设的两个初值条件化为 $\phi(0,v)=\sqrt{G(0,v)}=1$, $\phi_u(0,v)=\frac{G_u(0,v)}{2\sqrt{G(0,v)}}=0$.
 
-固定 $v$, 对 $\varphi$ 关于 $u$ 用带积分余项的 Taylor 公式 (把 $\varphi_{uu}$ 积两次), $\varphi(u,v)=\varphi(0,v)+u\,\varphi_u(0,v)+\int_0^u(u-t)\varphi_{uu}(t,v)dt=1-\int_0^u(u-t)K(t,v)\varphi(t,v)dt$.
+固定 $v$, 对 $\phi$ 关于 $u$ 用带积分余项的 Taylor 公式 (把 $\phi_{uu}$ 积两次), $\phi(u,v)=\phi(0,v)+u\,\phi_u(0,v)+\int_0^u(u-t)\phi_{uu}(t,v)dt=1-\int_0^u(u-t)K(t,v)\phi(t,v)dt$.
 
-记 $\varepsilon(t,v):=K(t,v)\varphi(t,v)-K(0,v)$. 因 $K$ 与 $\varphi$ 都光滑, $t\to0$ 时 $\varepsilon(t,v)\to0$, 且 $\lvert\int_0^u(u-t)\varepsilon(t,v)dt\rvert\le\frac{u^2}{2}\sup_{0\le{}t\le\lvert{}u\rvert}\lvert\varepsilon(t,v)\rvert=o(u^2)$, 末一步因为 $u\to0$ 时右端的上确界趋于 $\lvert\varepsilon(0,v)\rvert=0$. 故 $\int_0^u(u-t)K(t,v)\varphi(t,v)dt=\int_0^u(u-t)K(0,v)dt+\int_0^u(u-t)\varepsilon(t,v)dt=\frac{u^2}{2}K(0,v)+o(u^2)$, 代入上面对 $\varphi$ 的表达式, $\varphi(u,v)=1-\frac{u^2}{2}K(0,v)+o(u^2)$.
+记 $\epsilon(t,v):=K(t,v)\phi(t,v)-K(0,v)$. 因 $K$ 与 $\phi$ 都光滑, $t\to0$ 时 $\epsilon(t,v)\to0$, 且 $|\int_0^u(u-t)\epsilon(t,v)dt|\le\frac{u^2}{2}\sup_{0\le{}t\le|u|}|\epsilon(t,v)|=o(u^2)$, 末一步因为 $u\to0$ 时右端的上确界趋于 $|\epsilon(0,v)|=0$. 故 $\int_0^u(u-t)K(t,v)\phi(t,v)dt=\int_0^u(u-t)K(0,v)dt+\int_0^u(u-t)\epsilon(t,v)dt=\frac{u^2}{2}K(0,v)+o(u^2)$, 代入上面对 $\phi$ 的表达式, $\phi(u,v)=1-\frac{u^2}{2}K(0,v)+o(u^2)$.
 
-最后平方. 记 $a:=K(0,v)$, 由 $\varphi=1-\frac{a}{2}u^2+o(u^2)$ 得 $1-\varphi=\frac{a}{2}u^2+o(u^2)$, 于是 $G=\varphi^2=(1-\frac{a}{2}u^2+o(u^2))^2=1-a{}u^2+o(u^2)=1-u^2K(0,v)+o(u^2)$.
+最后平方. 记 $a:=K(0,v)$, 由 $\phi=1-\frac{a}{2}u^2+o(u^2)$ 得 $1-\phi=\frac{a}{2}u^2+o(u^2)$, 于是 $G=\phi^2=(1-\frac{a}{2}u^2+o(u^2))^2=1-a{}u^2+o(u^2)=1-u^2K(0,v)+o(u^2)$.
 
 $\blacksquare$
 
@@ -96,13 +96,13 @@ $\blacksquare$
 
 ### 解答 2.1
 
-记 $S=\{(x,y,z)\in\mathbf{R}^3\mid{}x^2+y^2=1\}$. 按**例 10.2.2 (圆柱面)** 把 $S$ 分成两片 $\Sigma_1=\{(x,y,z)\in{}S\mid{}x<1\}$, $\Sigma_2=\{(x,y,z)\in{}S\mid{}x>-1\}$, 并取 $\boldsymbol{r}_1(\theta,u)=(\cos\theta,\sin\theta,u)$, $(\theta,u)\in{}D_1=\{(\theta,u)\mid0<\theta<2\pi,u\in\mathbf{R}\}$, $\boldsymbol{r}_2(\varphi,v)=(\cos\varphi,\sin\varphi,v)$, $(\varphi,v)\in{}D_2=\{(\varphi,v)\mid-\pi<\varphi<\pi,v\in\mathbf{R}\}$.
+记 $S=\{(x,y,z)\in\mathbf{R}^3\mid{}x^2+y^2=1\}$. 按**例 10.2.2 (圆柱面)** 把 $S$ 分成两片 $\Sigma_1=\{(x,y,z)\in{}S\mid{}x<1\}$, $\Sigma_2=\{(x,y,z)\in{}S\mid{}x>-1\}$, 并取 $\boldsymbol{r}_1(\theta,u)=(\cos\theta,\sin\theta,u)$, $(\theta,u)\in{}D_1=\{(\theta,u)\mid0<\theta<2\pi,u\in\mathbf{R}\}$, $\boldsymbol{r}_2(\phi,v)=(\cos\phi,\sin\phi,v)$, $(\phi,v)\in{}D_2=\{(\phi,v)\mid-\pi<\phi<\pi,v\in\mathbf{R}\}$.
 
-(1) 两片都是正则曲面片. 直接求导, $\boldsymbol{r}_{1,\theta}=(-\sin\theta,\cos\theta,0)$, $\boldsymbol{r}_{1,u}=(0,0,1)$, $\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0)$, $\lvert\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}\rvert=1>0$, 故 $\boldsymbol{r}_1$ 正则; 它又是一一映射: 由 $\boldsymbol{r}_1(\theta,u)=(x,y,z)$ 可读出 $u=z$ 与 $(\cos\theta,\sin\theta)=(x,y)$, 后者在 $0<\theta<2\pi$ 内唯一确定 $\theta$, 其逆 $\theta$ 就是 $(x,y)$ 的辐角 (取 $(0,2\pi)$ 内那个, 因 $\Sigma_1$ 上 $x\ne1$, 该取值连续). 由**定义 2.1.1 (参数曲面)**, $\Sigma_1$ 是曲面片. 同法 $\boldsymbol{r}_{2,\varphi}=(-\sin\varphi,\cos\varphi,0)$, $\boldsymbol{r}_{2,v}=(0,0,1)$, $\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}=(\cos\varphi,\sin\varphi,0)$, $\lvert\boldsymbol{r}_{2,\varphi}\wedge\boldsymbol{r}_{2,v}\rvert=1>0$, $\boldsymbol{r}_2$ 正则且一一, $\Sigma_2$ 也是曲面片.
+(1) 两片都是正则曲面片. 直接求导, $\boldsymbol{r}_{1,\theta}=(-\sin\theta,\cos\theta,0)$, $\boldsymbol{r}_{1,u}=(0,0,1)$, $\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}=(\cos\theta,\sin\theta,0)$, $|\boldsymbol{r}_{1,\theta}\wedge\boldsymbol{r}_{1,u}|=1>0$, 故 $\boldsymbol{r}_1$ 正则; 它又是一一映射: 由 $\boldsymbol{r}_1(\theta,u)=(x,y,z)$ 可读出 $u=z$ 与 $(\cos\theta,\sin\theta)=(x,y)$, 后者在 $0<\theta<2\pi$ 内唯一确定 $\theta$, 其逆 $\theta$ 就是 $(x,y)$ 的辐角 (取 $(0,2\pi)$ 内那个, 因 $\Sigma_1$ 上 $x\ne1$, 该取值连续). 由**定义 2.1.1 (参数曲面)**, $\Sigma_1$ 是曲面片. 同法 $\boldsymbol{r}_{2,\phi}=(-\sin\phi,\cos\phi,0)$, $\boldsymbol{r}_{2,v}=(0,0,1)$, $\boldsymbol{r}_{2,\phi}\wedge\boldsymbol{r}_{2,v}=(\cos\phi,\sin\phi,0)$, $|\boldsymbol{r}_{2,\phi}\wedge\boldsymbol{r}_{2,v}|=1>0$, $\boldsymbol{r}_2$ 正则且一一, $\Sigma_2$ 也是曲面片.
 
-(2) 两片覆盖 $S$. 柱面上每点满足 $\lvert{}x\rvert\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
+(2) 两片覆盖 $S$. 柱面上每点满足 $|x|\le1$: 若 $x<1$ 则该点在 $\Sigma_1$ 内; 若 $x=1$ 则因 $x>-1$ 该点在 $\Sigma_2$ 内. 故 $S=\Sigma_1\cup\Sigma_2$, 且每点都落在某一片的内部.
 
-(3) 拼接光滑. 在 $\Sigma_1\cap\Sigma_2=\{(x,y,z)\in{}S\mid{}x^2<1\}$ 上, 由**例 10.2.2 (圆柱面)** $(\varphi,v)=\begin{cases}(\theta,u),&0<\theta<\pi,\\(\theta-2\pi,u),&\pi<\theta<2\pi,\end{cases}$ 这是 $C^\infty$ 映射.
+(3) 拼接光滑. 在 $\Sigma_1\cap\Sigma_2=\{(x,y,z)\in{}S\mid{}x^2<1\}$ 上, 由**例 10.2.2 (圆柱面)** $(\phi,v)=\begin{cases}(\theta,u),&0<\theta<\pi,\\(\theta-2\pi,u),&\pi<\theta<2\pi,\end{cases}$ 这是 $C^\infty$ 映射.
 
 于是由**定义 10.1.1 (光滑曲面)**, $S$ 是光滑曲面; 每点都落在某一片的内部, 而该片在该点附近给出正则参数化, 故 $S$ 是正则曲面, $\{\boldsymbol{r}_1,\boldsymbol{r}_2\}$ 就是覆盖它的坐标邻域.
 
@@ -144,9 +144,9 @@ $\blacksquare$
 
 若 $S$ 在 $O$ 附近是 $z=f(x,y)$ 的图, 定义域 $W$ 是 $(0,0)$ 的开邻域. 取 $(x,y)\in{}W$ 且 $(x,y)\ne(0,0)$, 则两点 $(x,y,\sqrt{x^2+y^2})$, $(x,y,-\sqrt{x^2+y^2})$, 都满足 $x^2+y^2-z^2=0$, 即都在 $S$ 中; 当 $(x,y)$ 足够小时它们都在 $O$ 附近, 且 $(x,y)$ 相同而 $z$ 不同, 与"图在每个 $(x,y)$ 上只给一个 $z$"矛盾.
 
-若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $\lvert{}z\rvert$ 足够小, 则两点 $(0,\lvert{}z\rvert,z)$, $(0,-\lvert{}z\rvert,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $y=g(x,z)$ 的图, 定义域 $W$ 是 $(0,0)$ 在 $(x,z)$ 平面中的开邻域. 取 $(0,z)\in{}W$ 使 $z\ne0$ 且 $|z|$ 足够小, 则两点 $(0,|z|,z)$, $(0,-|z|,z)$ 都满足 $x^2+y^2-z^2=0$, 都在 $S$ 中且在 $O$ 附近, 有相同的 $(x,z)$ 而 $y$ 不同, 矛盾.
 
-若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $\lvert{}z\rvert$ 足够小的 $z\ne0$, 两点 $(\lvert{}z\rvert,0,z)$, $(-\lvert{}z\rvert,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
+若 $S$ 在 $O$ 附近是 $x=h(y,z)$ 的图, 同上取 $|z|$ 足够小的 $z\ne0$, 两点 $(|z|,0,z)$, $(-|z|,0,z)$ 也都满足 $x^2+y^2-z^2=0$ 且在 $O$ 附近, 有相同的 $(y,z)$ 而 $x$ 不同, 矛盾.
 
 故 $S$ 在 $O$ 处不正则, 双叶锥面不是正则曲面.
 
@@ -162,9 +162,9 @@ $S$ 是正则曲面吗?
 
 $S$ 不是正则曲面. 设 $q$ 是 $C$ 的自交点, 取 $P=(q,0)\in{}S$, 反设 $S$ 在 $P$ 处正则. 由**习题 2.2** 中证明的事实, $S$ 在 $P$ 附近是某个坐标平面上的函数图, 分三种情形.
 
-若 $S$ 在 $P$ 附近是 $z=f(x,y)$ 的图, 则每个 $(x,y)$ 只对应一个 $z$. 但取 $C$ 中靠近 $q$ 的一点 $(x,y)$ 与足够小的 $\varepsilon\ne0$, 两点 $(x,y,\varepsilon)$, $(x,y,-\varepsilon)$ 都在 $S$ 中且在 $P$ 附近, 有相同的 $(x,y)$ 而 $z$ 不同, 矛盾.
+若 $S$ 在 $P$ 附近是 $z=f(x,y)$ 的图, 则每个 $(x,y)$ 只对应一个 $z$. 但取 $C$ 中靠近 $q$ 的一点 $(x,y)$ 与足够小的 $\epsilon\ne0$, 两点 $(x,y,\epsilon)$, $(x,y,-\epsilon)$ 都在 $S$ 中且在 $P$ 附近, 有相同的 $(x,y)$ 而 $z$ 不同, 矛盾.
 
-若 $S$ 在 $P$ 附近是 $y=g(x,z)$ 的图, 则 $(x,y,z)\mapsto(x,z)$ 在 $S$ 的这部分上单射, 特别地 $C$ 在 $q$ 附近必须是 $x$ 的单值图. 但 $C$ 在 $q$ 附近由两条以不同切向通过 $q$ 的光滑弧组成: 若某条弧在 $q$ 处切向竖直, 则它自身在 $q$ 两侧取到同一 $x$ 的两个不同点; 若两条弧都不竖直, 它们分别是 $y=\varphi_1(x)$ 与 $y=\varphi_2(x)$, 由切向不同得 $\varphi_1'(x_q)\ne\varphi_2'(x_q)$, 于是 $q$ 附近同一 $x$ 处两弧给出不同的 $y$. 两种情形都说明 $C$ 在 $q$ 附近不是 $x$ 的单值图, 即存在 $C$ 中两点 $(x,y_1)$, $(x,y_2)$, 它们都在 $q$ 附近且 $y_1\ne{}y_2$; 对应两点 $(x,y_1,0)$, $(x,y_2,0)$ 都在 $S$ 中且在 $P$ 附近, 有相同的 $(x,z)=(x,0)$, 矛盾.
+若 $S$ 在 $P$ 附近是 $y=g(x,z)$ 的图, 则 $(x,y,z)\mapsto(x,z)$ 在 $S$ 的这部分上单射, 特别地 $C$ 在 $q$ 附近必须是 $x$ 的单值图. 但 $C$ 在 $q$ 附近由两条以不同切向通过 $q$ 的光滑弧组成: 若某条弧在 $q$ 处切向竖直, 则它自身在 $q$ 两侧取到同一 $x$ 的两个不同点; 若两条弧都不竖直, 它们分别是 $y=\phi_1(x)$ 与 $y=\phi_2(x)$, 由切向不同得 $\phi_1'(x_q)\ne\phi_2'(x_q)$, 于是 $q$ 附近同一 $x$ 处两弧给出不同的 $y$. 两种情形都说明 $C$ 在 $q$ 附近不是 $x$ 的单值图, 即存在 $C$ 中两点 $(x,y_1)$, $(x,y_2)$, 它们都在 $q$ 附近且 $y_1\ne{}y_2$; 对应两点 $(x,y_1,0)$, $(x,y_2,0)$ 都在 $S$ 中且在 $P$ 附近, 有相同的 $(x,z)=(x,0)$, 矛盾.
 
 若 $S$ 在 $P$ 附近是 $x=h(y,z)$ 的图, 同上 (把 $x$ 与 $y$ 互换) 得 $S$ 中两点有相同的 $(y,z)=(y,0)$ 而 $x$ 不同, 矛盾.
 

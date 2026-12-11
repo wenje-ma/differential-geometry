@@ -22,7 +22,7 @@
 
 > **推导 4.1.2 (Gauss 方程与 Codazzi 方程)**
 > 
-> 把运动方程代入 $\partial_{\gamma}\partial_{\beta}\boldsymbol{r}_{\alpha}=\partial_{\beta}\partial_{\gamma}\boldsymbol{r}_{\alpha}$ 并比较系数, 切向部分给出 Gauss 方程 $\partial_{\gamma}\Gamma^{\delta}{}_{\alpha\beta}-\partial_{\beta}\Gamma^{\delta}{}_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}\Gamma^{\delta}{}_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}\Gamma^{\delta}{}_{\varepsilon\beta}-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 法向部分给出 Codazzi 方程 $\partial_{\gamma}b_{\alpha\beta}-\partial_{\beta}b_{\alpha\gamma}+\Gamma^{\varepsilon}{}_{\alpha\beta}b_{\varepsilon\gamma}-\Gamma^{\varepsilon}{}_{\alpha\gamma}b_{\varepsilon\beta}=0$.
+> 把运动方程代入 $\partial_{\gamma}\partial_{\beta}\boldsymbol{r}_{\alpha}=\partial_{\beta}\partial_{\gamma}\boldsymbol{r}_{\alpha}$ 并比较系数, 切向部分给出 Gauss 方程 $\partial_{\gamma}\Gamma^{\delta}{}_{\alpha\beta}-\partial_{\beta}\Gamma^{\delta}{}_{\alpha\gamma}+\Gamma^{\epsilon}{}_{\alpha\beta}\Gamma^{\delta}{}_{\epsilon\gamma}-\Gamma^{\epsilon}{}_{\alpha\gamma}\Gamma^{\delta}{}_{\epsilon\beta}-b_{\alpha\beta}b^{\delta}{}_{\gamma}+b_{\alpha\gamma}b^{\delta}{}_{\beta}=0$, 法向部分给出 Codazzi 方程 $\partial_{\gamma}b_{\alpha\beta}-\partial_{\beta}b_{\alpha\gamma}+\Gamma^{\epsilon}{}_{\alpha\beta}b_{\epsilon\gamma}-\Gamma^{\epsilon}{}_{\alpha\gamma}b_{\epsilon\beta}=0$.
 
 > **定理 4.2.2 (Gauss 绝妙定理)**
 > 
@@ -42,7 +42,7 @@
 
 > **推导 6.1.1 (曲面上曲线的二阶分解)**
 > 
-> 设 $S:\boldsymbol{r}=\boldsymbol{r}(u)$ 是参数曲面, 曲线 $\boldsymbol{c}=\boldsymbol{r}(u(s))\subset{}S$ 以弧长 $s$ 参数化, $\boldsymbol{n}$ 为曲面沿 $\boldsymbol{c}$ 的单位法向. 则 $\ddot{\boldsymbol{c}}=(\ddot{u}^{\alpha}+\Gamma^{\alpha}{}_{\varepsilon\tau}\dot{u}^{\varepsilon}\dot{u}^{\tau})\boldsymbol{r}_{\alpha}+b_{\varepsilon\tau}\dot{u}^{\varepsilon}\dot{u}^{\tau}\boldsymbol{n}$, 前一括号为测地曲率向量 $k_{g}\boldsymbol{t}_{g}$, 后一项为法曲率向量 $k_{n}\boldsymbol{n}$; 两部分正交, 故 $\kappa^{2}=k_{g}^{2}+k_{n}^{2}$.
+> 设 $S:\boldsymbol{r}=\boldsymbol{r}(u)$ 是参数曲面, 曲线 $\boldsymbol{c}=\boldsymbol{r}(u(s))\subset{}S$ 以弧长 $s$ 参数化, $\boldsymbol{n}$ 为曲面沿 $\boldsymbol{c}$ 的单位法向. 则 $\ddot{\boldsymbol{c}}=(\ddot{u}^{\alpha}+\Gamma^{\alpha}{}_{\epsilon\tau}\dot{u}^{\epsilon}\dot{u}^{\tau})\boldsymbol{r}_{\alpha}+b_{\epsilon\tau}\dot{u}^{\epsilon}\dot{u}^{\tau}\boldsymbol{n}$, 前一括号为测地曲率向量 $k_{g}\boldsymbol{t}_{g}$, 后一项为法曲率向量 $k_{n}\boldsymbol{n}$; 两部分正交, 故 $\kappa^{2}=k_{g}^{2}+k_{n}^{2}$.
 
 > **推导 6.5.3 (正交网下由 Gauss 方程直接算出 $K$)**
 > 

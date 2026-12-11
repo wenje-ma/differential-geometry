@@ -10,7 +10,7 @@
 
 > **定义 6.1.2 (法曲率与测地曲率)**
 > 
-> $k_n:=b_{\alpha\beta}\dot{u}^\alpha\dot{u}^\beta$ 称为曲线 $\boldsymbol{c}$ 在曲面上的法曲率, $k_g$ 称为曲线 $\boldsymbol{c}$ 在曲面上的测地曲率, $\ddot{u}^\alpha+\Gamma^\alpha{}_{\varepsilon\tau}\dot{u}^\varepsilon\dot{u}^\tau$ 称为曲线的测地曲率向量.
+> $k_n:=b_{\alpha\beta}\dot{u}^\alpha\dot{u}^\beta$ 称为曲线 $\boldsymbol{c}$ 在曲面上的法曲率, $k_g$ 称为曲线 $\boldsymbol{c}$ 在曲面上的测地曲率, $\ddot{u}^\alpha+\Gamma^\alpha{}_{\epsilon\tau}\dot{u}^\epsilon\dot{u}^\tau$ 称为曲线的测地曲率向量.
 
 > **定义 6.2.1 (测地线)**
 > 
@@ -26,7 +26,7 @@
 
 > **推导 6.1.1 (曲面上曲线的二阶分解)**
 > 
-> 设 $S:\,\boldsymbol{r}=\boldsymbol{r}(u)$ 是参数曲面, 曲线 $\boldsymbol{c}=\boldsymbol{r}(u(s))\subset{}S$ 以弧长 $s$ 参数化, $\boldsymbol{n}$ 为曲面沿 $\boldsymbol{c}$ 的单位法向. 则 $\ddot{\boldsymbol{c}}=(\ddot{u}^\alpha+\Gamma^\alpha{}_{\varepsilon\tau}\dot{u}^\varepsilon\dot{u}^\tau)\boldsymbol{r}_\alpha+b_{\varepsilon\tau}\dot{u}^\varepsilon\dot{u}^\tau\,\boldsymbol{n}$, 前一括号为测地曲率向量 $k_g\boldsymbol{t}_g$, 其中 $\boldsymbol{t}_g$ 是切平面内单位向量且 $\boldsymbol{t}_g\perp\dot{\boldsymbol{c}}$, 后一项为法曲率向量 $k_n\boldsymbol{n}$; 两部分正交, 故 $\kappa^2=k_g^2+k_n^2$.
+> 设 $S:\,\boldsymbol{r}=\boldsymbol{r}(u)$ 是参数曲面, 曲线 $\boldsymbol{c}=\boldsymbol{r}(u(s))\subset{}S$ 以弧长 $s$ 参数化, $\boldsymbol{n}$ 为曲面沿 $\boldsymbol{c}$ 的单位法向. 则 $\ddot{\boldsymbol{c}}=(\ddot{u}^\alpha+\Gamma^\alpha{}_{\epsilon\tau}\dot{u}^\epsilon\dot{u}^\tau)\boldsymbol{r}_\alpha+b_{\epsilon\tau}\dot{u}^\epsilon\dot{u}^\tau\,\boldsymbol{n}$, 前一括号为测地曲率向量 $k_g\boldsymbol{t}_g$, 其中 $\boldsymbol{t}_g$ 是切平面内单位向量且 $\boldsymbol{t}_g\perp\dot{\boldsymbol{c}}$, 后一项为法曲率向量 $k_n\boldsymbol{n}$; 两部分正交, 故 $\kappa^2=k_g^2+k_n^2$.
 
 > **推导 6.4.2**
 > 
@@ -42,7 +42,7 @@
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alpha{}du^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导完全确定, 且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\epsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\epsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alpha{}du^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导完全确定, 且 $\Gamma^\epsilon{}_{\alpha\beta}=\Gamma^\epsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -58,7 +58,7 @@
 
 > **推导 8.5.5 (平行移动的方程组)**
 > 
-> 设 $\boldsymbol{V}(t)=V^\beta(t)\boldsymbol{r}_\beta(u(t))$, 曲线 $\boldsymbol{c}(t)=\boldsymbol{r}(u(t))$; 则 $D_{\boldsymbol{c}'}\boldsymbol{V}=[(V^\beta)'+(u^\alpha)'V^\varepsilon\Gamma^\beta{}_{\alpha\varepsilon}]\boldsymbol{r}_\beta$, 故 $D_{\boldsymbol{c}'}\boldsymbol{V}=0$ 等价于 $(V^\beta)'+V^\varepsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\varepsilon}=0$, $\beta=1,2$.
+> 设 $\boldsymbol{V}(t)=V^\beta(t)\boldsymbol{r}_\beta(u(t))$, 曲线 $\boldsymbol{c}(t)=\boldsymbol{r}(u(t))$; 则 $D_{\boldsymbol{c}'}\boldsymbol{V}=[(V^\beta)'+(u^\alpha)'V^\epsilon\Gamma^\beta{}_{\alpha\epsilon}]\boldsymbol{r}_\beta$, 故 $D_{\boldsymbol{c}'}\boldsymbol{V}=0$ 等价于 $(V^\beta)'+V^\epsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\epsilon}=0$, $\beta=1,2$.
 
 > **命题 8.5.6 (平行移动的存在唯一性与线性性)**
 > 
@@ -66,11 +66,11 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\lvert\boldsymbol{V}\rvert=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $|\boldsymbol{V}|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数; 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **例 10.2.2 (圆柱面)**
 > 
-> 圆柱面 $x^2+y^2=1$ 可用柱面坐标参数化为 $\boldsymbol{r}(\theta,u)=(\cos\theta,\sin\theta,u)$, $\theta$ 按模 $2\pi$ 理解, $u$ 取遍实数; 它分成 $\Sigma_1=\{x<1\}$ 与 $\Sigma_2=\{x>-1\}$ 两块, 分别取 $\theta\in(0,2\pi)$ 与 $\varphi\in(-\pi,\pi)$, 两块重叠处的拼接为 $\varphi=\theta-2\pi$ $(\theta\in(\pi,2\pi))$.
+> 圆柱面 $x^2+y^2=1$ 可用柱面坐标参数化为 $\boldsymbol{r}(\theta,u)=(\cos\theta,\sin\theta,u)$, $\theta$ 按模 $2\pi$ 理解, $u$ 取遍实数; 它分成 $\Sigma_1=\{x<1\}$ 与 $\Sigma_2=\{x>-1\}$ 两块, 分别取 $\theta\in(0,2\pi)$ 与 $\phi\in(-\pi,\pi)$, 两块重叠处的拼接为 $\phi=\theta-2\pi$ $(\theta\in(\pi,2\pi))$.
 
 ## 1.10 (球面上曲线的测地曲率)
 
@@ -80,19 +80,19 @@
 
 ### 解答 1.10
 
-(1) 直接求导得 $\boldsymbol{r}_u=(-a\sin{}u\cos{}v,-a\sin{}u\sin{}v,a\cos{}u)$, $\boldsymbol{r}_v=(-a\cos{}u\sin{}v,a\cos{}u\cos{}v,0)$, $g_{11}=\lang\boldsymbol{r}_u,\boldsymbol{r}_u\rang=a^2(\sin^2u\cos^2v+\sin^2u\sin^2v+\cos^2u)=a^2$, $g_{12}=\lang\boldsymbol{r}_u,\boldsymbol{r}_v\rang=a^2\sin{}u\cos{}u\sin{}v\cos{}v-a^2\sin{}u\cos{}u\sin{}v\cos{}v=0$, $g_{22}=\lang\boldsymbol{r}_v,\boldsymbol{r}_v\rang=a^2\cos^2u(\sin^2v+\cos^2v)=a^2\cos^2u$, 故由**定义 2.3.1 (第一基本形式)** $\mathrm{I}=a^2du^2+a^2\cos^2u\,dv^2$, 取 $\lvert{}u\rvert<\pi/2$ 使 $\cos{}u>0$, 参数正则.
+(1) 直接求导得 $\boldsymbol{r}_u=(-a\sin{}u\cos{}v,-a\sin{}u\sin{}v,a\cos{}u)$, $\boldsymbol{r}_v=(-a\cos{}u\sin{}v,a\cos{}u\cos{}v,0)$, $g_{11}=\lang\boldsymbol{r}_u,\boldsymbol{r}_u\rang=a^2(\sin^2u\cos^2v+\sin^2u\sin^2v+\cos^2u)=a^2$, $g_{12}=\lang\boldsymbol{r}_u,\boldsymbol{r}_v\rang=a^2\sin{}u\cos{}u\sin{}v\cos{}v-a^2\sin{}u\cos{}u\sin{}v\cos{}v=0$, $g_{22}=\lang\boldsymbol{r}_v,\boldsymbol{r}_v\rang=a^2\cos^2u(\sin^2v+\cos^2v)=a^2\cos^2u$, 故由**定义 2.3.1 (第一基本形式)** $\mathrm{I}=a^2du^2+a^2\cos^2u\,dv^2$, 取 $|u|<\pi/2$ 使 $\cos{}u>0$, 参数正则.
 
 $g_{12}=0$ 即参数网正交, 故由**推导 6.3.1 (正交参数网下的测地曲率)** $k_g=\theta'(s)-\frac{\partial_2g_{11}}{2g_{11}\sqrt{g_{22}}}\cos\theta+\frac{\partial_1g_{22}}{2g_{22}\sqrt{g_{11}}}\sin\theta$, 其中 $\partial_1=\partial/\partial{}u$, $\partial_2=\partial/\partial{}v$, $\theta$ 是 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$ 的夹角. 该条取定向 $\boldsymbol{n}=\boldsymbol{e}_1\times\boldsymbol{e}_2$, 而本题参数下 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=-a^2\cos{}u(\cos{}u\cos{}v,\cos{}u\sin{}v,\sin{}u)$, $\boldsymbol{e}_1\times\boldsymbol{e}_2=-(\cos{}u\cos{}v,\cos{}u\sin{}v,\sin{}u)$, 即 $\boldsymbol{n}$ 是内法向; 以下 $k_g$ 的符号都按这个定向确定.
 
 由上面的 $\mathrm{I}$ 得 $\partial_2g_{11}=0$, $\partial_1g_{22}=-2a^2\sin{}u\cos{}u$, $\sqrt{g_{11}}=a$, $\sqrt{g_{22}}=a\cos{}u$, 故 $\frac{\partial_2g_{11}}{2g_{11}\sqrt{g_{22}}}=0$, $\frac{\partial_1g_{22}}{2g_{22}\sqrt{g_{11}}}=\frac{-2a^2\sin{}u\cos{}u}{2a^2\cos^2u\cdot{}a}=-\frac{\sin{}u}{a\cos{}u}$.
 
-又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\lvert\dot{\boldsymbol{c}}\rvert=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=a\dot{u}$, $\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=a\cos{}u\,\dot{v}$.
+又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=a\dot{u}$, $\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=a\cos{}u\,\dot{v}$.
 
 把这两个式子代入测地曲率的公式, $k_g=\dot\theta-\frac{\sin{}u}{a\cos{}u}\cdot{}a\cos{}u\,\dot{v}=\dot\theta-\sin{}u\,\dot{v}=\frac{d\theta}{ds}-\sin{}u\frac{dv}{ds}$.
 
 $\blacksquare$
 
-(2) 纬圆 $u\equiv{}u_0$ $(\lvert{}u_0\rvert<\pi/2)$ 的切向量沿 $v$ 线, 故 $\theta\equiv\pi/2$, $\dot\theta=0$; 又 $s$ 是纬圆的弧长参数, 由 $\lvert\dot{\boldsymbol{c}}\rvert=\lvert\dot{v}\rvert\sqrt{g_{22}}=1$ 得 $\dot{v}=1/(a\cos{}u_0)$. 代入上面 $k_g$ 的表达式 $k_g=-\sin{}u_0\cdot\frac{1}{a\cos{}u_0}=-\frac{\tan{}u_0}{a}$.
+(2) 纬圆 $u\equiv{}u_0$ $(|u_0|<\pi/2)$ 的切向量沿 $v$ 线, 故 $\theta\equiv\pi/2$, $\dot\theta=0$; 又 $s$ 是纬圆的弧长参数, 由 $|\dot{\boldsymbol{c}}|=|\dot{v}|\sqrt{g_{22}}=1$ 得 $\dot{v}=1/(a\cos{}u_0)$. 代入上面 $k_g$ 的表达式 $k_g=-\sin{}u_0\cdot\frac{1}{a\cos{}u_0}=-\frac{\tan{}u_0}{a}$.
 
 $\blacksquare$
 
@@ -136,13 +136,13 @@ $\blacksquare$
 
 ### 解答 1.13
 
-令 $\boldsymbol{e}_2:=\boldsymbol{n}\times\boldsymbol{v}$, 则 $\{\boldsymbol{v},\boldsymbol{e}_2,\boldsymbol{n}\}$ 是右手正交标架. 取沿曲线光滑的 $\theta$ 使 $\boldsymbol{w}=\cos\theta\,\boldsymbol{v}+\sin\theta\,\boldsymbol{e}_2$, 即 $\cos\theta=\lang\boldsymbol{v},\boldsymbol{w}\rang$, $\sin\theta=\lang\boldsymbol{w},\boldsymbol{e}_2\rang$; 这只用到 $\lvert\boldsymbol{w}\rvert=1$, $\lang\boldsymbol{w},\boldsymbol{n}\rang=0$ 与上面的正交基.
+令 $\boldsymbol{e}_2:=\boldsymbol{n}\times\boldsymbol{v}$, 则 $\{\boldsymbol{v},\boldsymbol{e}_2,\boldsymbol{n}\}$ 是右手正交标架. 取沿曲线光滑的 $\theta$ 使 $\boldsymbol{w}=\cos\theta\,\boldsymbol{v}+\sin\theta\,\boldsymbol{e}_2$, 即 $\cos\theta=\lang\boldsymbol{v},\boldsymbol{w}\rang$, $\sin\theta=\lang\boldsymbol{w},\boldsymbol{e}_2\rang$; 这只用到 $|\boldsymbol{w}|=1$, $\lang\boldsymbol{w},\boldsymbol{n}\rang=0$ 与上面的正交基.
 
 由 $\boldsymbol{n}\times\boldsymbol{v}=\boldsymbol{e}_2$ 与 $\boldsymbol{n}\times\boldsymbol{e}_2=\boldsymbol{n}\times(\boldsymbol{n}\times\boldsymbol{v})=-\boldsymbol{v}$ 得 $\boldsymbol{n}\times\boldsymbol{w}=\cos\theta\,\boldsymbol{e}_2-\sin\theta\,\boldsymbol{v}$; 又对切向量 $\boldsymbol{a},\boldsymbol{b}$ 有 $\lang\boldsymbol{n}\times\boldsymbol{a},\boldsymbol{n}\times\boldsymbol{b}\rang=\lang\boldsymbol{n},\boldsymbol{n}\rang\lang\boldsymbol{a},\boldsymbol{b}\rang-\lang\boldsymbol{n},\boldsymbol{b}\rang\lang\boldsymbol{a},\boldsymbol{n}\rang=\lang\boldsymbol{a},\boldsymbol{b}\rang$.
 
 由**定义 8.2.1 (协变微分)** 的 Leibniz 法则, 对上面 $\boldsymbol{w}$ 的展开式求导, $\frac{D\boldsymbol{w}}{dt}=\theta'(-\sin\theta\,\boldsymbol{v}+\cos\theta\,\boldsymbol{e}_2)+\cos\theta\frac{D\boldsymbol{v}}{dt}+\sin\theta\frac{D\boldsymbol{e}_2}{dt}$.
 
-又由 $\lvert\boldsymbol{v}\rvert=1$ 与**定义 8.2.1 (协变微分)** 的度量相容性, $0=\frac{d}{dt}\lang\boldsymbol{v},\boldsymbol{v}\rang=2\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{v}\rang$; 记 $\omega:=\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{e}_2\rang=\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{n}\times\boldsymbol{v}\rang$.
+又由 $|\boldsymbol{v}|=1$ 与**定义 8.2.1 (协变微分)** 的度量相容性, $0=\frac{d}{dt}\lang\boldsymbol{v},\boldsymbol{v}\rang=2\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{v}\rang$; 记 $\omega:=\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{e}_2\rang=\lang\frac{D\boldsymbol{v}}{dt},\boldsymbol{n}\times\boldsymbol{v}\rang$.
 
 又 $\boldsymbol{e}_2=\boldsymbol{n}\times\boldsymbol{v}$, 而 $\frac{d}{dt}(\boldsymbol{n}\times\boldsymbol{v})=\dot{\boldsymbol{n}}\times\boldsymbol{v}+\boldsymbol{n}\times\frac{d\boldsymbol{v}}{dt}$, 右端第一项是两个切向量的叉积, 沿 $\boldsymbol{n}$; 第二项中 $\frac{d\boldsymbol{v}}{dt}$ 的法向分量为 $\lang\frac{d\boldsymbol{v}}{dt},\boldsymbol{n}\rang\boldsymbol{n}$, 它与 $\boldsymbol{n}$ 的叉积为零. 故由**命题 8.3.4 (协变微分是普通微分的切向投影)** $\frac{D\boldsymbol{e}_2}{dt}=\boldsymbol{n}\times\frac{D\boldsymbol{v}}{dt}$.
 
@@ -166,7 +166,7 @@ $C$ 是测地线, 由**定义 6.2.1 (测地线)** $k_g\equiv0$, 故由**推论 6
 
 $A$ 与 $f$ 都只依赖 $u$, 故 $\partial_2g_{11}=0$, $\partial_1g_{22}=2ff'$, 代入上式 $\theta'=-\frac{2ff'}{2f^2\sqrt{A}}\sin\theta=-\frac{f'}{f\sqrt{A}}\sin\theta$.
 
-又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\lvert\dot{\boldsymbol{c}}\rvert=1$ 与 $\{\boldsymbol{r}_u/\sqrt{g_{11}},\boldsymbol{r}_v/\sqrt{g_{22}}\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{r}_u/\sqrt{g_{11}}\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}$.
+又由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{r}_u/\sqrt{g_{11}},\boldsymbol{r}_v/\sqrt{g_{22}}\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{r}_u/\sqrt{g_{11}}\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}$.
 
 于是 $\frac{d}{ds}(f\sin\theta)=f'\dot{u}\sin\theta+f\cos\theta\,\theta'=f'\frac{\cos\theta}{\sqrt{A}}\sin\theta-f\cos\theta\frac{f'}{f\sqrt{A}}\sin\theta=0$, 即 $f(u)\sin\theta$ 沿 $C$ 为常数.
 
@@ -180,13 +180,13 @@ $\blacksquare$
 
 直接求导得 $\boldsymbol{r}_u=(\cos{}v,\sin{}v,f')$, $\boldsymbol{r}_v=(-u\sin{}v,u\cos{}v,0)$, 故由**定义 2.3.1 (第一基本形式)**, 取参数区域 $u>0$, $g_{11}=1+(f')^2=:A$, $g_{12}=0$, $g_{22}=u^2$.
 
-$g_{12}=0$ 即参数网正交; 取 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$, $\boldsymbol{e}_2=\boldsymbol{r}_v/\sqrt{g_{22}}$, 记 $\theta$ 为曲线单位切向量 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1$ (即经线) 的夹角. 由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $\lvert\dot{\boldsymbol{c}}\rvert=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}$, $\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=u\dot{v}$.
+$g_{12}=0$ 即参数网正交; 取 $\boldsymbol{e}_1=\boldsymbol{r}_u/\sqrt{g_{11}}$, $\boldsymbol{e}_2=\boldsymbol{r}_v/\sqrt{g_{22}}$, 记 $\theta$ 为曲线单位切向量 $\dot{\boldsymbol{c}}$ 与 $\boldsymbol{e}_1$ (即经线) 的夹角. 由 $\dot{\boldsymbol{c}}=\dot{u}\boldsymbol{r}_u+\dot{v}\boldsymbol{r}_v$, $|\dot{\boldsymbol{c}}|=1$ 与 $\{\boldsymbol{e}_1,\boldsymbol{e}_2\}$ 单位正交得 $\cos\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_1\rang=\dot{u}\sqrt{g_{11}}=\dot{u}\sqrt{A}$, $\sin\theta=\lang\dot{\boldsymbol{c}},\boldsymbol{e}_2\rang=\dot{v}\sqrt{g_{22}}=u\dot{v}$.
 
 设 $C$ 是测地线, 由**定义 6.2.1 (测地线)** $k_g\equiv0$; $A$ 与 $g_{22}=u^2$ 都只依赖 $u$, 故 $\partial_2g_{11}=0$, $\partial_1g_{22}=2u$, 代入**推论 6.3.2 (正交参数网下的测地线方程)** $\theta'=\frac{\partial_2g_{11}}{2g_{11}\sqrt{g_{22}}}\cos\theta-\frac{\partial_1g_{22}}{2g_{22}\sqrt{g_{11}}}\sin\theta=-\frac{2u}{2u^2\sqrt{A}}\sin\theta=-\frac{\sin\theta}{u\sqrt{A}}$.
 
 于是 $\frac{d}{ds}(u\sin\theta)=\dot{u}\sin\theta+u\cos\theta\,\theta'=\frac{\cos\theta}{\sqrt{A}}\sin\theta-\frac{u\cos\theta\sin\theta}{u\sqrt{A}}=0$, 故沿 $C$ $u\sin\theta\equiv{}h$ 为常数.
 
-由 $\lvert\dot{\boldsymbol{c}}\rvert^2=A\dot{u}^2+u^2\dot{v}^2=1$ 与 $u\sin\theta=u^2\dot{v}=h$ 得 $A\dot{u}^2=1-\frac{h^2}{u^2}$, 故必须有 $u\ge\lvert{}h\rvert$, 且 $\dot{u}=\pm\sqrt{(1-h^2/u^2)/A}$.
+由 $|\dot{\boldsymbol{c}}|^2=A\dot{u}^2+u^2\dot{v}^2=1$ 与 $u\sin\theta=u^2\dot{v}=h$ 得 $A\dot{u}^2=1-\frac{h^2}{u^2}$, 故必须有 $u\ge|h|$, 且 $\dot{u}=\pm\sqrt{(1-h^2/u^2)/A}$.
 
 $h=0$ 时 $\dot{v}=0$, 即 $v\equiv{}v_0$, 曲线是经线, 其弧长参数满足 $A\dot{u}^2=1$, 即 $\dot{u}=\pm1/\sqrt{A}$.
 
@@ -202,11 +202,11 @@ $\blacksquare$
 
 由**例 10.2.2 (圆柱面)**, 圆柱面可用 $\boldsymbol{r}(\theta,u)=(\cos\theta,\sin\theta,u)$ 参数化 ($\theta$ 按模 $2\pi$ 理解, $u$ 取遍实数), 且 $\boldsymbol{r}_\theta=(-\sin\theta,\cos\theta,0)$, $\boldsymbol{r}_u=(0,0,1)$, 故由**定义 2.3.1 (第一基本形式)** $g_{11}=\lang\boldsymbol{r}_\theta,\boldsymbol{r}_\theta\rang=1$, $g_{12}=\lang\boldsymbol{r}_\theta,\boldsymbol{r}_u\rang=0$, $g_{22}=\lang\boldsymbol{r}_u,\boldsymbol{r}_u\rang=1$, 即 $\mathrm{I}=d\theta^2+du^2$, 全部系数为常数.
 
-由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 只由 $g_{\alpha\beta}$ 及其一阶偏导算出, 而上面的 $g_{\alpha\beta}$ 全为常数, 故 $\Gamma^\varepsilon{}_{\alpha\beta}\equiv0$, $\alpha,\beta,\varepsilon\in\{1,2\}$.
+由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\epsilon{}_{\alpha\beta}$ 只由 $g_{\alpha\beta}$ 及其一阶偏导算出, 而上面的 $g_{\alpha\beta}$ 全为常数, 故 $\Gamma^\epsilon{}_{\alpha\beta}\equiv0$, $\alpha,\beta,\epsilon\in\{1,2\}$.
 
-于是 $D_{\boldsymbol{r}_\alpha}\boldsymbol{r}_\beta=\Gamma^\varepsilon{}_{\alpha\beta}\boldsymbol{r}_\varepsilon=0$: 坐标标架 $\{\boldsymbol{r}_\theta,\boldsymbol{r}_u\}$ 的协变导数处处为零.
+于是 $D_{\boldsymbol{r}_\alpha}\boldsymbol{r}_\beta=\Gamma^\epsilon{}_{\alpha\beta}\boldsymbol{r}_\epsilon=0$: 坐标标架 $\{\boldsymbol{r}_\theta,\boldsymbol{r}_u\}$ 的协变导数处处为零.
 
-设 $\boldsymbol{V}$ 是沿圆柱面上曲线 $\boldsymbol{c}$ 的平行切向量场 (即由**定义 8.5.1 (平行)** $D_{\boldsymbol{c}'}\boldsymbol{V}=0$), $\boldsymbol{V}=V^1\boldsymbol{r}_\theta+V^2\boldsymbol{r}_u$. 由**推导 8.5.5 (平行移动的方程组)** $(V^\beta)'+V^\varepsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\varepsilon}=0$, $\beta=1,2$, 上面的 $\Gamma\equiv0$ 使之化为 $(V^1)'=(V^2)'=0$, 故 $V^1,V^2$ 都是常数.
+设 $\boldsymbol{V}$ 是沿圆柱面上曲线 $\boldsymbol{c}$ 的平行切向量场 (即由**定义 8.5.1 (平行)** $D_{\boldsymbol{c}'}\boldsymbol{V}=0$), $\boldsymbol{V}=V^1\boldsymbol{r}_\theta+V^2\boldsymbol{r}_u$. 由**推导 8.5.5 (平行移动的方程组)** $(V^\beta)'+V^\epsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\epsilon}=0$, $\beta=1,2$, 上面的 $\Gamma\equiv0$ 使之化为 $(V^1)'=(V^2)'=0$, 故 $V^1,V^2$ 都是常数.
 
 故每个 $\Phi_{\boldsymbol{c}}$ 都是恒等映射, $\operatorname{Hol}(P)=\{\operatorname{id}\}$, 即圆柱面的和乐群是平凡群; 这对圆柱面上每个 $P$ 都成立.
 

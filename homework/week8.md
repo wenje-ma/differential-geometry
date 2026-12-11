@@ -14,7 +14,7 @@
 
 > **推导 4.2.1 (Gauss 方程的低指标形式)**
 > 
-> 记 $R_{\alpha\beta\gamma\delta}:=g_{\alpha\varepsilon}(\partial_\delta\Gamma^\varepsilon{}_{\beta\gamma}-\partial_\gamma\Gamma^\varepsilon{}_{\beta\delta}+\Gamma^\tau{}_{\beta\gamma}\Gamma^\varepsilon{}_{\tau\delta}-\Gamma^\tau{}_{\beta\delta}\Gamma^\varepsilon{}_{\tau\gamma})$, 则 $R_{\alpha\beta\gamma\delta}=b_{\beta\gamma}b_{\delta\alpha}-b_{\beta\delta}b_{\gamma\alpha}$, 特别地 $R_{1212}=b_{12}b_{21}-b_{22}b_{11}=-\det(b_{\alpha\beta})$. 又 $\Gamma$ 只由 $g_{\alpha\beta}$ 及其一阶偏导确定, 故 $R_{\alpha\beta\gamma\delta}$ 完全由第一基本形式决定.
+> 记 $R_{\alpha\beta\gamma\delta}:=g_{\alpha\epsilon}(\partial_\delta\Gamma^\epsilon{}_{\beta\gamma}-\partial_\gamma\Gamma^\epsilon{}_{\beta\delta}+\Gamma^\tau{}_{\beta\gamma}\Gamma^\epsilon{}_{\tau\delta}-\Gamma^\tau{}_{\beta\delta}\Gamma^\epsilon{}_{\tau\gamma})$, 则 $R_{\alpha\beta\gamma\delta}=b_{\beta\gamma}b_{\delta\alpha}-b_{\beta\delta}b_{\gamma\alpha}$, 特别地 $R_{1212}=b_{12}b_{21}-b_{22}b_{11}=-\det(b_{\alpha\beta})$. 又 $\Gamma$ 只由 $g_{\alpha\beta}$ 及其一阶偏导确定, 故 $R_{\alpha\beta\gamma\delta}$ 完全由第一基本形式决定.
 
 > **定理 4.2.2 (Gauss 绝妙定理)**
 > 
@@ -38,7 +38,7 @@
 
 > **定义 8.3.1 (Christoffel 符号)**
 > 
-> 称 $\Gamma^\varepsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\varepsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alpha{}du^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\varepsilon{}_{\alpha\beta}=\Gamma^\varepsilon{}_{\beta\alpha}$.
+> 称 $\Gamma^\epsilon{}_{\alpha\beta}:=\frac{1}{2}g^{\epsilon\lambda}(\partial_\alpha{}g_{\beta\lambda}+\partial_\beta{}g_{\alpha\lambda}-\partial_\lambda{}g_{\alpha\beta})$ 为曲面 (或度量 $\mathrm{I}=g_{\alpha\beta}du^\alpha{}du^\beta$) 的 Christoffel 符号; 它由 $g_{\alpha\beta}$ 及其一阶偏导数完全确定, 并且 $\Gamma^\epsilon{}_{\alpha\beta}=\Gamma^\epsilon{}_{\beta\alpha}$.
 
 > **命题 8.3.4 (协变微分是普通微分的切向投影)**
 > 
@@ -50,7 +50,7 @@
 
 > **推导 8.5.5 (平行移动的方程组)**
 > 
-> 设 $\boldsymbol{V}(t)=V^\beta(t)\boldsymbol{r}_\beta(u(t))$, 曲线为 $\boldsymbol{c}(t)=\boldsymbol{r}(u(t))$, 则 $D_{\boldsymbol{c}'}\boldsymbol{V}=[(V^\beta)'+(u^\alpha)'V^\varepsilon\Gamma^\beta{}_{\alpha\varepsilon}]\boldsymbol{r}_\beta$, 因 $\{\boldsymbol{r}_1,\boldsymbol{r}_2\}$ 是切平面的基, $D_{\boldsymbol{c}'}\boldsymbol{V}=0$ 等价于 $(V^\beta)'+V^\varepsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\varepsilon}=0$, $\beta=1,2$.
+> 设 $\boldsymbol{V}(t)=V^\beta(t)\boldsymbol{r}_\beta(u(t))$, 曲线为 $\boldsymbol{c}(t)=\boldsymbol{r}(u(t))$, 则 $D_{\boldsymbol{c}'}\boldsymbol{V}=[(V^\beta)'+(u^\alpha)'V^\epsilon\Gamma^\beta{}_{\alpha\epsilon}]\boldsymbol{r}_\beta$, 因 $\{\boldsymbol{r}_1,\boldsymbol{r}_2\}$ 是切平面的基, $D_{\boldsymbol{c}'}\boldsymbol{V}=0$ 等价于 $(V^\beta)'+V^\epsilon(u^\alpha)'\Gamma^\beta{}_{\alpha\epsilon}=0$, $\beta=1,2$.
 
 > **命题 8.6.1 (内积沿平行场为常数)**
 > 
@@ -58,7 +58,7 @@
 
 > **推论 8.6.3 (长度与夹角不变)**
 > 
-> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $\lvert\boldsymbol{V}\rvert=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
+> 设 $\boldsymbol{V}$ 沿 $\boldsymbol{c}$ 平行, 则 $|\boldsymbol{V}|=\sqrt{\lang\boldsymbol{V},\boldsymbol{V}\rang}$ 为常数; 设 $\boldsymbol{V}_1,\boldsymbol{V}_2$ 都沿 $\boldsymbol{c}$ 平行且处处非零, 则它们之间的夹角为常数. 特别地, 平行移动不改变向量的长度与向量间的夹角.
 
 > **定义 9.1.1 (测地线)**
 > 
@@ -70,21 +70,21 @@
 
 > **例 9.2.1 (单位球面上的测地线恰为大圆)**
 > 
-> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:\lvert\boldsymbol{x}\rvert=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
+> 设 $S^2(1)=\{(x^1,x^2,x^3)\in{}E^3:|\boldsymbol{x}|=1\}$ 是单位球面, 称 $S^2(1)$ 与过原点的平面的交集为大圆. 则 $S^2(1)$ 上的测地线恰为大圆.
 
 ## 1 (链式法则)
 
-设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\varphi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circ{}d\varphi_p$.
+设 $S$, $S'$ 和 $S''$ 为曲面片, 且 $\phi:S\to{}S'$ 和 $\psi:S'\to{}S''$ 为光滑映射. 证明: 对于任意 $p\in{}S$, $d(\psi\circ\phi)_p=d\psi_{\phi(p)}\circ{}d\phi_p$.
 
 ### 解答 1
 
-先看切映射的曲线定义: 设 $p=\boldsymbol{r}(u^1,u^2)$, $\boldsymbol{v}=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2\in{}T_pS$. 按**推导 7.1.2 (切映射及其系数矩阵)** 的定义, 取 $S$ 上过 $p$ 的光滑曲线 $\alpha(t)=\boldsymbol{r}(u^1+ta^1,u^2+ta^2)$, $\alpha(0)=p$, $\alpha'(0)=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2=\boldsymbol{v}$, 并规定 $d\varphi_p(\boldsymbol{v}):=(\varphi\circ\alpha)'(0)$.
+先看切映射的曲线定义: 设 $p=\boldsymbol{r}(u^1,u^2)$, $\boldsymbol{v}=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2\in{}T_pS$. 按**推导 7.1.2 (切映射及其系数矩阵)** 的定义, 取 $S$ 上过 $p$ 的光滑曲线 $\alpha(t)=\boldsymbol{r}(u^1+ta^1,u^2+ta^2)$, $\alpha(0)=p$, $\alpha'(0)=a^1\boldsymbol{r}_1+a^2\boldsymbol{r}_2=\boldsymbol{v}$, 并规定 $d\phi_p(\boldsymbol{v}):=(\phi\circ\alpha)'(0)$.
 
-再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\tilde{u}^\alpha$, $\varphi$ 的参数表示为 $\tilde{u}^\alpha=\tilde{u}^\alpha(u^1,u^2)$, 并记 $\tilde{u}^\gamma(t):=\tilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\varphi(\alpha(t))=\tilde{\boldsymbol{r}}(\tilde{u}^\gamma(t))$, 由链式法则 $(\varphi\circ\alpha)'(0)=(\tilde{u}^\gamma)'(0)\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}=\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}a^\beta\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}$, 右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $d\varphi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\tilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\varphi:=(\partial\tilde{u}^\gamma/\partial{}u^\beta)$.
+再看良定义性与线性: 设 $S,S'$ 的参数为 $u^\alpha,\tilde{u}^\alpha$, $\phi$ 的参数表示为 $\tilde{u}^\alpha=\tilde{u}^\alpha(u^1,u^2)$, 并记 $\tilde{u}^\gamma(t):=\tilde{u}^\gamma(u^1+ta^1,u^2+ta^2)$. 则 $\phi(\alpha(t))=\tilde{\boldsymbol{r}}(\tilde{u}^\gamma(t))$, 由链式法则 $(\phi\circ\alpha)'(0)=(\tilde{u}^\gamma)'(0)\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}=\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}a^\beta\tilde{\boldsymbol{r}}_{\tilde{u}^\gamma}$, 右端只依赖 $a^\beta$ (即只依赖 $\boldsymbol{v}$) 且对 $a^\beta$ 线性, 故 $d\phi_p$ 良定义且是线性映射; 它在基 $\{\boldsymbol{r}_\alpha\}$ 与 $\{\tilde{\boldsymbol{r}}_\alpha\}$ 下的矩阵正是**推导 7.1.2 (切映射及其系数矩阵)** 的系数矩阵 $J_\phi:=(\partial\tilde{u}^\gamma/\partial{}u^\beta)$.
 
-接着看复合的参数表示: 设 $S''$ 的参数为 $\hat{u}^\alpha$, $\psi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u})$. 则 $\psi\circ\varphi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u}(u))$, 由普通多元函数的链式法则, $\frac{\partial\hat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\hat{u}^\alpha}{\partial\tilde{u}^\gamma}\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}$.
+接着看复合的参数表示: 设 $S''$ 的参数为 $\hat{u}^\alpha$, $\psi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u})$. 则 $\psi\circ\phi$ 的参数表示为 $\hat{u}^\alpha=\hat{u}^\alpha(\tilde{u}(u))$, 由普通多元函数的链式法则, $\frac{\partial\hat{u}^\alpha}{\partial{}u^\beta}=\frac{\partial\hat{u}^\alpha}{\partial\tilde{u}^\gamma}\frac{\partial\tilde{u}^\gamma}{\partial{}u^\beta}$.
 
-上式中右端的两个因子依次是 $d\psi_{\varphi(p)}$ 与 $d\varphi_p$ 的矩阵元素 (见上), 左端是 $d(\psi\circ\varphi)_p$ 的矩阵元素 (对 $\psi\circ\varphi$ 再用一次上面的公式), 故上式逐元素地说明 $d(\psi\circ\varphi)_p=d\psi_{\varphi(p)}\circ{}d\varphi_p$.
+上式中右端的两个因子依次是 $d\psi_{\phi(p)}$ 与 $d\phi_p$ 的矩阵元素 (见上), 左端是 $d(\psi\circ\phi)_p$ 的矩阵元素 (对 $\psi\circ\phi$ 再用一次上面的公式), 故上式逐元素地说明 $d(\psi\circ\phi)_p=d\psi_{\phi(p)}\circ{}d\phi_p$.
 
 $\blacksquare$
 
@@ -102,9 +102,9 @@ $\blacksquare$
 
 ### 解答 2.1
 
-先看归约: 由**定理 4.2.2 (Gauss 绝妙定理)**, $K=-\frac{R_{1212}}{\det(g_{\alpha\beta})}$; 由**推导 4.2.1 (Gauss 方程的低指标形式)**, $R_{1212}$ 用 $\Gamma^\varepsilon{}_{\alpha\beta}$ 及其一阶偏导表出; 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\varepsilon{}_{\alpha\beta}$ 用 $g_{\alpha\beta}$ 及其一阶偏导表出. 故 $K$ 完全由所给的第一基本形式算出, 下面逐小题代入这三个公式.
+先看归约: 由**定理 4.2.2 (Gauss 绝妙定理)**, $K=-\frac{R_{1212}}{\det(g_{\alpha\beta})}$; 由**推导 4.2.1 (Gauss 方程的低指标形式)**, $R_{1212}$ 用 $\Gamma^\epsilon{}_{\alpha\beta}$ 及其一阶偏导表出; 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^\epsilon{}_{\alpha\beta}$ 用 $g_{\alpha\beta}$ 及其一阶偏导表出. 故 $K$ 完全由所给的第一基本形式算出, 下面逐小题代入这三个公式.
 
-再看正交参数下的化简: 设 $g_{12}=0$. 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^1{}_{11}=\frac{\partial_1g_{11}}{2g_{11}}$, $\Gamma^1{}_{12}=\frac{\partial_2g_{11}}{2g_{11}}$, $\Gamma^1{}_{22}=-\frac{\partial_1g_{22}}{2g_{11}}$, $\Gamma^2{}_{11}=-\frac{\partial_2g_{11}}{2g_{22}}$, $\Gamma^2{}_{12}=\frac{\partial_1g_{22}}{2g_{22}}$, $\Gamma^2{}_{22}=\frac{\partial_2g_{22}}{2g_{22}}$, 其余 $\Gamma^\varepsilon{}_{\alpha\beta}$ 中凡含 $g_{12}$ 或其偏导数的项均为零. 把这组 $\Gamma$ 代入**推导 4.2.1 (Gauss 方程的低指标形式)** 中 $R_{1212}$ 的定义 (此时因 $g_{12}=0$, 只有 $\varepsilon=1$ 的一项不为零), 逐项化简得 $R_{1212}=\sqrt{g_{11}g_{22}}[\partial_2(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}})+\partial_1(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})]$, 再由**定理 4.2.2 (Gauss 绝妙定理)** 与 $\det(g_{\alpha\beta})=g_{11}g_{22}$, $K=-\frac{1}{\sqrt{g_{11}g_{22}}}[\partial_2(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}})+\partial_1(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})]$ (A).
+再看正交参数下的化简: 设 $g_{12}=0$. 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma^1{}_{11}=\frac{\partial_1g_{11}}{2g_{11}}$, $\Gamma^1{}_{12}=\frac{\partial_2g_{11}}{2g_{11}}$, $\Gamma^1{}_{22}=-\frac{\partial_1g_{22}}{2g_{11}}$, $\Gamma^2{}_{11}=-\frac{\partial_2g_{11}}{2g_{22}}$, $\Gamma^2{}_{12}=\frac{\partial_1g_{22}}{2g_{22}}$, $\Gamma^2{}_{22}=\frac{\partial_2g_{22}}{2g_{22}}$, 其余 $\Gamma^\epsilon{}_{\alpha\beta}$ 中凡含 $g_{12}$ 或其偏导数的项均为零. 把这组 $\Gamma$ 代入**推导 4.2.1 (Gauss 方程的低指标形式)** 中 $R_{1212}$ 的定义 (此时因 $g_{12}=0$, 只有 $\epsilon=1$ 的一项不为零), 逐项化简得 $R_{1212}=\sqrt{g_{11}g_{22}}[\partial_2(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}})+\partial_1(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})]$, 再由**定理 4.2.2 (Gauss 绝妙定理)** 与 $\det(g_{\alpha\beta})=g_{11}g_{22}$, $K=-\frac{1}{\sqrt{g_{11}g_{22}}}[\partial_2(\frac{\partial_2\sqrt{g_{11}}}{\sqrt{g_{22}}})+\partial_1(\frac{\partial_1\sqrt{g_{22}}}{\sqrt{g_{11}}})]$ (A).
 
 接着看情形 (1): 此时 $g_{11}=1$, $g_{22}=u^{2}$, 故 $\sqrt{g_{11}}=1$, $\sqrt{g_{22}}=u$, $\sqrt{g_{11}g_{22}}=u$. (A) 中两项分别为 $\partial_2(\frac{0}{u})=0$ 与 $\partial_1(\frac{1}{1})=0$, 故 $K=0$.
 
@@ -134,13 +134,13 @@ $\blacksquare$
 
 ### 解答 2.2
 
-先在对应参数下 $\mathrm{I}=\lambda\tilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\tilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\tilde{S}$ 在同一组参数下的系数记为 $\tilde{g}_{\alpha\beta}$. 再看 Christoffel 符号不变: 由**定义 8.3.1 (Christoffel 符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的 Christoffel 符号为 $\Gamma^\varepsilon{}_{\alpha\beta}=\frac{1}{2}(\lambda\tilde{g})^{\varepsilon\tau}(\lambda\partial_\alpha\tilde{g}_{\beta\tau}+\lambda\partial_\beta\tilde{g}_{\alpha\tau}-\lambda\partial_\tau\tilde{g}_{\alpha\beta})$, 而 $(\lambda\tilde{g})^{-1}=\lambda^{-1}\tilde{g}^{-1}$, 即 $(\lambda\tilde{g})^{\varepsilon\tau}=\lambda^{-1}\tilde{g}^{\varepsilon\tau}$; 于是分子中的 $\lambda$ 与逆矩阵中的 $\lambda^{-1}$ 相消, $\Gamma^\varepsilon{}_{\alpha\beta}(\lambda\tilde{g})=\frac{1}{2}\tilde{g}^{\varepsilon\tau}(\partial_\alpha\tilde{g}_{\beta\tau}+\partial_\beta\tilde{g}_{\alpha\tau}-\partial_\tau\tilde{g}_{\alpha\beta})=\Gamma^\varepsilon{}_{\alpha\beta}(\tilde{g})$.
+先在对应参数下 $\mathrm{I}=\lambda\tilde{\mathrm{I}}$ 即 $g_{\alpha\beta}=\lambda\tilde{g}_{\alpha\beta}$. 以下把 $S$ 在参数 $u^\alpha$ 下的系数记为 $g_{\alpha\beta}$, 把 $\tilde{S}$ 在同一组参数下的系数记为 $\tilde{g}_{\alpha\beta}$. 再看 Christoffel 符号不变: 由**定义 8.3.1 (Christoffel 符号)**, 若把系数整体乘以常数 $\lambda>0$, 则算出的 Christoffel 符号为 $\Gamma^\epsilon{}_{\alpha\beta}=\frac{1}{2}(\lambda\tilde{g})^{\epsilon\tau}(\lambda\partial_\alpha\tilde{g}_{\beta\tau}+\lambda\partial_\beta\tilde{g}_{\alpha\tau}-\lambda\partial_\tau\tilde{g}_{\alpha\beta})$, 而 $(\lambda\tilde{g})^{-1}=\lambda^{-1}\tilde{g}^{-1}$, 即 $(\lambda\tilde{g})^{\epsilon\tau}=\lambda^{-1}\tilde{g}^{\epsilon\tau}$; 于是分子中的 $\lambda$ 与逆矩阵中的 $\lambda^{-1}$ 相消, $\Gamma^\epsilon{}_{\alpha\beta}(\lambda\tilde{g})=\frac{1}{2}\tilde{g}^{\epsilon\tau}(\partial_\alpha\tilde{g}_{\beta\tau}+\partial_\beta\tilde{g}_{\alpha\tau}-\partial_\tau\tilde{g}_{\alpha\beta})=\Gamma^\epsilon{}_{\alpha\beta}(\tilde{g})$.
 
 即 $S$ 与 $\tilde{S}$ 在对应参数下有相同的 Christoffel 符号.
 
-最后看 Riemann 记号按 $\lambda$ 一次放大: 由**推导 4.2.1 (Gauss 方程的低指标形式)**, $R_{1212}=g_{1\varepsilon}(\partial_2\Gamma^\varepsilon{}_{21}-\partial_1\Gamma^\varepsilon{}_{22}+\Gamma^\tau{}_{21}\Gamma^\varepsilon{}_{\tau2}-\Gamma^\tau{}_{22}\Gamma^\varepsilon{}_{\tau1})$.
+最后看 Riemann 记号按 $\lambda$ 一次放大: 由**推导 4.2.1 (Gauss 方程的低指标形式)**, $R_{1212}=g_{1\epsilon}(\partial_2\Gamma^\epsilon{}_{21}-\partial_1\Gamma^\epsilon{}_{22}+\Gamma^\tau{}_{21}\Gamma^\epsilon{}_{\tau2}-\Gamma^\tau{}_{22}\Gamma^\epsilon{}_{\tau1})$.
 
-由上面的论证, 右端括号内只含 $\Gamma$ 及其一阶偏导, 对 $S$ 与 $\tilde{S}$ 是同一个数; 而 $g_{1\varepsilon}=\lambda\tilde{g}_{1\varepsilon}$, 故 $R_{1212}(\lambda\tilde{g})=\lambda{}R_{1212}(\tilde{g})$.
+由上面的论证, 右端括号内只含 $\Gamma$ 及其一阶偏导, 对 $S$ 与 $\tilde{S}$ 是同一个数; 而 $g_{1\epsilon}=\lambda\tilde{g}_{1\epsilon}$, 故 $R_{1212}(\lambda\tilde{g})=\lambda{}R_{1212}(\tilde{g})$.
 
 又 $\det(\lambda\tilde{g})=\lambda^{2}\det(\tilde{g})$. 最后由**定理 4.2.2 (Gauss 绝妙定理)**, $K=-\frac{R_{1212}(\lambda\tilde{g})}{\det(\lambda\tilde{g})}=-\frac{\lambda{}R_{1212}(\tilde{g})}{\lambda^{2}\det(\tilde{g})}=\frac{1}{\lambda}(-\frac{R_{1212}(\tilde{g})}{\det(\tilde{g})})=\frac{1}{\lambda}\tilde{K}$.
 
@@ -188,9 +188,9 @@ $\tilde{S}$ 上同理. $\sigma$ 保持 $K$, 故把 $K$ 的等值线送到 $K$ �
 
 然后算长度: 在 $C_\rho$ 上取 $u=\rho\cos\theta$, $v=\rho\sin\theta$, 则 $du=-\rho\sin\theta\,d\theta$, $dv=\rho\cos\theta\,d\theta$, 代入 (A) 得 $g_{\alpha\beta}du^{\alpha}du^{\beta}=\rho^{2}[a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta]d\theta^{2}$, 故 $L(\rho)=\rho\int_0^{2\pi}\sqrt{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta+\rho^{2}(a-b)^{2}\sin^{2}\theta\cos^{2}\theta}\,d\theta$ (I).
 
-然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,d\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert{}d\theta=\frac{1}{2}\int_0^{2\pi}\lvert\sin2\theta\rvert{}d\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=\lvert{}a-b\rvert\int_0^{2\pi}\lvert\sin\theta\cos\theta\rvert{}d\theta=2\lvert{}a-b\rvert$ (J).
+然后把 (I) 两边同除以 $\rho^{2}$, $\frac{L(\rho)}{\rho^{2}}=\int_0^{2\pi}\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+\frac{a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}{\rho^{2}}}\,d\theta$, 被积函数被与 $\rho$ 无关的可积函数 $\sqrt{(a-b)^{2}\sin^{2}\theta\cos^{2}\theta+a^{2}\sin^{2}\theta+b^{2}\cos^{2}\theta}$ 控制, 故可在积分号下令 $\rho\to+\infty$ 取极限; 又 $\int_0^{2\pi}|\sin\theta\cos\theta|d\theta=\frac{1}{2}\int_0^{2\pi}|\sin2\theta|d\theta=2$, 故 $\lim_{\rho\to+\infty}\frac{L(\rho)}{\rho^{2}}=|a-b|\int_0^{2\pi}|\sin\theta\cos\theta|d\theta=2|a-b|$ (J).
 
-对 $\tilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限, $\lvert{}a-b\rvert=\lvert\tilde{a}-\tilde{b}\rvert$ (K).
+对 $\tilde{S}$ 同法得同型的极限, 由 (H) 两边取同一极限, $|a-b|=|\tilde{a}-\tilde{b}|$ (K).
 
 然后由 (F) 与 (K), $a,b$ 与 $\tilde{a},\tilde{b}$ 的和也相同: $a+b=\sqrt{(a-b)^{2}+4ab}=\sqrt{(\tilde{a}-\tilde{b})^{2}+4\tilde{a}\tilde{b}}=\tilde{a}+\tilde{b}$ (L).
 
@@ -206,7 +206,7 @@ $\blacksquare$
 
 先证赤道是过球心的平面与球面的交线, 即大圆. 由**定义 9.1.1 (测地线)**, 测地线是测地曲率 $k_g\equiv0$ 的曲线; 由**例 9.2.1 (单位球面上的测地线恰为大圆)**, 球面上的测地线恰为大圆, 故赤道是球面的测地线. 设 $s$ 是它的弧长参数, $\boldsymbol{t}=\frac{d\boldsymbol{r}}{ds}$ 是单位切向量场. 再由**命题 9.1.2 (测地线即切向量平行的曲线)**, 测地线的单位切向量 $\boldsymbol{t}$ 沿赤道平行, 即 $D_{\boldsymbol{t}}\boldsymbol{t}=\boldsymbol0$.
 
-接着设 $\boldsymbol{v}(s)$ 是沿赤道平行的切向量场. 因 $\boldsymbol{t}$ 也沿赤道平行, 由**命题 8.6.1 (内积沿平行场为常数)** $\lang\boldsymbol{v}(s),\boldsymbol{t}(s)\rang\equiv{}c$ 是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $\lvert\boldsymbol{v}(s)\rvert\equiv{}r$ 是常数.
+接着设 $\boldsymbol{v}(s)$ 是沿赤道平行的切向量场. 因 $\boldsymbol{t}$ 也沿赤道平行, 由**命题 8.6.1 (内积沿平行场为常数)** $\lang\boldsymbol{v}(s),\boldsymbol{t}(s)\rang\equiv{}c$ 是常数; 又由**推论 8.6.3 (长度与夹角不变)**, $|\boldsymbol{v}(s)|\equiv{}r$ 是常数.
 
 然后看取定一组沿赤道平行的正交基: 以单位球面的赤道 $z=0$ 为例, $\boldsymbol{r}(s)=(\cos{}s,\sin{}s,0)$, $\boldsymbol{t}=(-\sin{}s,\cos{}s,0)$, $\boldsymbol{n}=\boldsymbol{r}$, $\boldsymbol{e}_2:=\boldsymbol{n}\wedge\boldsymbol{t}=(0,0,1)$.
 
@@ -224,17 +224,17 @@ $\blacksquare$
 
 ### 解答 2.9
 
-先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $\lvert\boldsymbol{r}_1\rvert=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有 $v^{1}=\frac{1}{\sqrt{E}}$, $v^{2}=0$, 不为零.
+先由 $g_{11}=\lang\boldsymbol{r}_1,\boldsymbol{r}_1\rang=E$ 得 $|\boldsymbol{r}_1|=\sqrt{E}$, 故 $\boldsymbol{v}=\frac{\boldsymbol{r}_1}{\sqrt{E}}$ 是单位切向量场, 且它的分量只有 $v^{1}=\frac{1}{\sqrt{E}}$, $v^{2}=0$, 不为零.
 
-再看用平行移动方程组: 由**推导 8.5.5 (平行移动的方程组)**, 沿 $C$ $D_{\boldsymbol{c}'}\boldsymbol{v}=[(v^{\beta})'+(u^{\alpha})'v^{\varepsilon}\Gamma^{\beta}{}_{\alpha\varepsilon}]\boldsymbol{r}_{\beta}$, 其中 $\boldsymbol{c}'=(u^{\alpha})'\boldsymbol{r}_{\alpha}$. 把上面的分量代入, 右端两个方括号成为 $\beta=1$, $(\frac{1}{\sqrt{E}})'+(u^{\alpha})'\frac{1}{\sqrt{E}}\Gamma^{1}{}_{1\alpha}$, $\beta=2$, $(u^{\alpha})'\frac{1}{\sqrt{E}}\Gamma^{2}{}_{1\alpha}$.
+再看用平行移动方程组: 由**推导 8.5.5 (平行移动的方程组)**, 沿 $C$ $D_{\boldsymbol{c}'}\boldsymbol{v}=[(v^{\beta})'+(u^{\alpha})'v^{\epsilon}\Gamma^{\beta}{}_{\alpha\epsilon}]\boldsymbol{r}_{\beta}$, 其中 $\boldsymbol{c}'=(u^{\alpha})'\boldsymbol{r}_{\alpha}$. 把上面的分量代入, 右端两个方括号成为 $\beta=1$, $(\frac{1}{\sqrt{E}})'+(u^{\alpha})'\frac{1}{\sqrt{E}}\Gamma^{1}{}_{1\alpha}$, $\beta=2$, $(u^{\alpha})'\frac{1}{\sqrt{E}}\Gamma^{2}{}_{1\alpha}$.
 
 由**定义 8.5.1 (平行)** 与 $\boldsymbol{r}_1,\boldsymbol{r}_2$ 线性无关, $\boldsymbol{v}$ 沿 $C$ 平行 $\Leftrightarrow$ 上面两个式子同时为零, 即 $(\frac{1}{\sqrt{E}})'+\frac{1}{\sqrt{E}}(u^{\alpha})'\Gamma^{1}{}_{1\alpha}=0$ (B), $\Gamma^{2}{}_{1\alpha}(u^{\alpha})'=0$ (C).
 
 接着由 $(\frac{1}{\sqrt{E}})'=-\frac{1}{2}E^{-3/2}(u^{\alpha})'\partial_\alpha{}g_{11}$, 把 (B) 两边乘以 $\sqrt{E}E$ 得等价形式 $-\frac{1}{2}(u^{\alpha})'\partial_\alpha{}g_{11}+g_{11}(u^{\alpha})'\Gamma^{1}{}_{1\alpha}=0$ (D).
 
-然后算出 $g_{11}\Gamma^{1}{}_{1\alpha}$: 记 $\Gamma_{1\alpha1}:=g_{1\varepsilon}\Gamma^{\varepsilon}{}_{1\alpha}$. 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma_{1\alpha1}=\frac{1}{2}g_{1\varepsilon}g^{\varepsilon\lambda}(\partial_1g_{\alpha\lambda}+\partial_\alpha{}g_{1\lambda}-\partial_\lambda{}g_{1\alpha})$, 而 $g_{1\varepsilon}g^{\varepsilon\lambda}=\delta_{1\lambda}$, 故右端的 $\lambda$ 求和只剩 $\lambda=1$ 一项, 即 $\Gamma_{1\alpha1}=\frac{1}{2}(\partial_1g_{\alpha1}+\partial_\alpha{}g_{11}-\partial_1g_{\alpha1})=\frac{1}{2}\partial_\alpha{}g_{11}$.
+然后算出 $g_{11}\Gamma^{1}{}_{1\alpha}$: 记 $\Gamma_{1\alpha1}:=g_{1\epsilon}\Gamma^{\epsilon}{}_{1\alpha}$. 由**定义 8.3.1 (Christoffel 符号)**, $\Gamma_{1\alpha1}=\frac{1}{2}g_{1\epsilon}g^{\epsilon\lambda}(\partial_1g_{\alpha\lambda}+\partial_\alpha{}g_{1\lambda}-\partial_\lambda{}g_{1\alpha})$, 而 $g_{1\epsilon}g^{\epsilon\lambda}=\delta_{1\lambda}$, 故右端的 $\lambda$ 求和只剩 $\lambda=1$ 一项, 即 $\Gamma_{1\alpha1}=\frac{1}{2}(\partial_1g_{\alpha1}+\partial_\alpha{}g_{11}-\partial_1g_{\alpha1})=\frac{1}{2}\partial_\alpha{}g_{11}$.
 
-另一方面, 同一个 $\Gamma_{1\alpha1}$ 按 $\varepsilon$ 写开就是 $g_{1\varepsilon}\Gamma^{\varepsilon}{}_{1\alpha}=g_{11}\Gamma^{1}{}_{1\alpha}+g_{12}\Gamma^{2}{}_{1\alpha}$, 故 $g_{11}\Gamma^{1}{}_{1\alpha}=\frac{1}{2}\partial_\alpha{}g_{11}-g_{12}\Gamma^{2}{}_{1\alpha}$ (E).
+另一方面, 同一个 $\Gamma_{1\alpha1}$ 按 $\epsilon$ 写开就是 $g_{1\epsilon}\Gamma^{\epsilon}{}_{1\alpha}=g_{11}\Gamma^{1}{}_{1\alpha}+g_{12}\Gamma^{2}{}_{1\alpha}$, 故 $g_{11}\Gamma^{1}{}_{1\alpha}=\frac{1}{2}\partial_\alpha{}g_{11}-g_{12}\Gamma^{2}{}_{1\alpha}$ (E).
 
 然后把 (E) 代入 (D), 两个 $\frac{1}{2}(u^{\alpha})'\partial_\alpha{}g_{11}$ 相消, $-g_{12}\Gamma^{2}{}_{1\alpha}(u^{\alpha})'=0$ (F).
 
@@ -274,7 +274,7 @@ $\blacksquare$
 
 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1+4u^{2}$, $g_{12}=-4uv$, $g_{22}=1+4v^{2}$, $\det(g_{\alpha\beta})=(1+4u^{2})(1+4v^{2})-16u^{2}v^{2}=1+4u^{2}+4v^{2}$.
 
-$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $\lvert\boldsymbol{r}_u\wedge\boldsymbol{r}_v\rvert=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)** $b_{11}=\frac{2}{W}$, $b_{12}=0$, $b_{22}=-\frac{2}{W}$, 故 $\det(b_{\alpha\beta})=-\frac{4}{W^{2}}$. 由**定理 4.2.2 (Gauss 绝妙定理)** $K=\frac{-4/W^{2}}{W^{2}}=-\frac{4}{(1+4u^{2}+4v^{2})^{2}}<0$.
+$\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(-2u,2v,1)$, $|\boldsymbol{r}_u\wedge\boldsymbol{r}_v|=\sqrt{1+4u^{2}+4v^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(-2u,2v,1)$; 由**定义 2.5.2 (第二基本形式)** $b_{11}=\frac{2}{W}$, $b_{12}=0$, $b_{22}=-\frac{2}{W}$, 故 $\det(b_{\alpha\beta})=-\frac{4}{W^{2}}$. 由**定理 4.2.2 (Gauss 绝妙定理)** $K=\frac{-4/W^{2}}{W^{2}}=-\frac{4}{(1+4u^{2}+4v^{2})^{2}}<0$.
 
 $\blacksquare$
 
@@ -294,7 +294,7 @@ $\blacksquare$
 
 再看 $S_2$ 的基本量: 直接求导得 $\boldsymbol{r}_u=(\cos{}v,\sin{}v,0)$, $\boldsymbol{r}_v=(-u\sin{}v,u\cos{}v,1)$, $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{r}_{uv}=(-\sin{}v,\cos{}v,0)$, $\boldsymbol{r}_{vv}=(-u\cos{}v,-u\sin{}v,0)$, 故由**定义 2.3.1 (第一基本形式)**, $g_{11}=1$, $g_{12}=0$, $g_{22}=1+u^{2}$.
 
-接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $\lvert\boldsymbol{r}_u\wedge\boldsymbol{r}_v\rvert=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)** $b_{11}=0$, $b_{12}=\lang\boldsymbol{r}_{uv},\boldsymbol{n}\rang=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W}$, $b_{22}=\lang\boldsymbol{r}_{vv},\boldsymbol{n}\rang=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0$.
+接着证 $\boldsymbol{r}_u\wedge\boldsymbol{r}_v=(\sin{}v,-\cos{}v,u)$, $|\boldsymbol{r}_u\wedge\boldsymbol{r}_v|=\sqrt{1+u^{2}}=:W$, 故 $\boldsymbol{n}=\frac{1}{W}(\sin{}v,-\cos{}v,u)$; 由**定义 2.5.2 (第二基本形式)** $b_{11}=0$, $b_{12}=\lang\boldsymbol{r}_{uv},\boldsymbol{n}\rang=\frac{-\sin^{2}v-\cos^{2}v}{W}=-\frac{1}{W}$, $b_{22}=\lang\boldsymbol{r}_{vv},\boldsymbol{n}\rang=\frac{-u\cos{}v\sin{}v+u\sin{}v\cos{}v}{W}=0$.
 
 由**定理 4.2.2 (Gauss 绝妙定理)** $K_2=\frac{0-(-\frac{1}{W})^{2}}{1\cdot(1+u^{2})}=-\frac{1}{(1+u^{2})^{2}}$.
 

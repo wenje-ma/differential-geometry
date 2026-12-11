@@ -88,8 +88,8 @@ $$
 
 ## 2 (非平凡纽结全曲率的下确界)
 
-回忆 Fáry-Milnor 定理: 设 $\gamma:[0,L]\to{}E^{3}$ 是一条光滑弧长参数简单闭曲线. 如果 $\gamma$ 是一个非平凡纽结, 则其全曲率积分满足 $\int_\gamma\kappa(s)ds>4\pi$. 思考: 是否存在 $\varepsilon>0$, 对任何非平凡纽结 $\gamma$, 满足 $\int_\gamma\kappa(s)ds\ge4\pi+\varepsilon$? 若存在, 请证明; 若不存在, 请说明理由.
+回忆 Fáry-Milnor 定理: 设 $\gamma:[0,L]\to{}E^{3}$ 是一条光滑弧长参数简单闭曲线. 如果 $\gamma$ 是一个非平凡纽结, 则其全曲率积分满足 $\int_\gamma\kappa(s)ds>4\pi$. 思考: 是否存在 $\epsilon>0$, 对任何非平凡纽结 $\gamma$, 满足 $\int_\gamma\kappa(s)ds\ge4\pi+\epsilon$? 若存在, 请证明; 若不存在, 请说明理由.
 
 ### 解答 2
 
-不存在这样的 $\varepsilon>0$; 全体非平凡纽结的全曲率的下确界恰为 $4\pi$. 若存在 $\varepsilon>0$ 使一切非平凡纽结满足 $\int_{\gamma}\kappa\,ds\ge4\pi+\varepsilon$, 则存在一个 $\delta<\varepsilon$ 的纽结, 得 $\int_{\gamma}\kappa\,ds<4\pi+\delta<4\pi+\varepsilon$, 矛盾. 故不存在这样的 $\varepsilon$, 下确界 $4\pi$ 被任意接近而不被取到. $\blacksquare$
+不存在这样的 $\epsilon>0$; 全体非平凡纽结的全曲率的下确界恰为 $4\pi$. 若存在 $\epsilon>0$ 使一切非平凡纽结满足 $\int_{\gamma}\kappa\,ds\ge4\pi+\epsilon$, 则存在一个 $\delta<\epsilon$ 的纽结, 得 $\int_{\gamma}\kappa\,ds<4\pi+\delta<4\pi+\epsilon$, 矛盾. 故不存在这样的 $\epsilon$, 下确界 $4\pi$ 被任意接近而不被取到. $\blacksquare$
