@@ -1,25 +1,5 @@
 # week4
 
-> **定义 2.1.1 (参数曲面)**
-> 
-> 设 $D\subset{}E^{2}$ 是平面区域, $\boldsymbol{r}:D\to{}E^{3}$, $\boldsymbol{r}(u^{1},u^{2})=(x(u^{1},u^{2}),y(u^{1},u^{2}),z(u^{1},u^{2}))$ 是 $C^{k}$ ($k\ge1$) 映射. 记坐标切向量 $\boldsymbol{r}_{\alpha}:=\frac{\partial\boldsymbol{r}}{\partial{}u^{\alpha}}$, $\alpha=1,2$. 若处处有 $\operatorname{rank}(\boldsymbol{r}_{1},\boldsymbol{r}_{2})=2$, 即 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 则称 $\boldsymbol{r}(D)\subset{}E^{3}$ 是一张正则 $C^{k}$ 参数曲面, 记作 $S$; $(u^{1},u^{2})$ 称为曲面的坐标参数.
-
-> **定义 2.1.2 (单位法向与定向)**
-> 
-> 由正则性 $\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}\ne\boldsymbol0$, 曲面上每点有确定的单位法向 $\boldsymbol{n}:=\frac{\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}}{|\boldsymbol{r}_{1}\wedge\boldsymbol{r}_{2}|}$. $\{\boldsymbol{r}_{1},\boldsymbol{r}_{2},\boldsymbol{n}\}$ 构成 $E^{3}$ 的一组正定向标架, 定向由参数化本身给出; 参数反向则 $\boldsymbol{n}$ 同时反向.
-
-> **定义 2.1.3 (切平面)**
-> 
-> $\boldsymbol{r}_{1},\boldsymbol{r}_{2}$ 张成的二维子空间 $T_{\boldsymbol{r}(u_{0})}S:=\operatorname{span}\{\boldsymbol{r}_{1},\boldsymbol{r}_{2}\}$ 称为曲面 $S$ 在 $\boldsymbol{r}(u_{0})$ 处的切平面. 由正则性, $\boldsymbol{r}_{1},\boldsymbol{r}_{2}$ 线性无关; 它的正交补正是 $\operatorname{span}\{\boldsymbol{n}\}$, 故与切平面垂直的向量只能是 $\boldsymbol{n}$ 的倍数.
-
-> **定义 2.3.1 (第一基本形式)**
-> 
-> 二次微分式 $\mathrm{I}:=\lang{}d\boldsymbol{r},d\boldsymbol{r}\rang=g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第一基本形式 (即弧长平方 $ds^{2}$), 其中 $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$. 它给出切向量长度的平方: 对切向量 $\boldsymbol{w}=w^{\alpha}\boldsymbol{r}_{\alpha}\in{}T_{\boldsymbol{r}(u_{0})}S$, $\lang\boldsymbol{w},\boldsymbol{w}\rang=g_{\alpha\beta}w^{\alpha}w^{\beta}$.
-
-> **定义 2.5.2 (第二基本形式)**
-> 
-> 二次微分式 $\mathrm{II}:=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang{}du^{\alpha}du^{\beta}=b_{\alpha\beta}\,du^{\alpha}\,du^{\beta}$ 称为曲面 $S$ 的第二基本形式, 其中 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$. 等价地 $\mathrm{II}=-\lang{}d\boldsymbol{r},d\boldsymbol{n}\rang$; 且 $b_{\alpha\beta}=b_{\beta\alpha}$, 故交叉项合并为 $2b_{12}\,du^{1}du^{2}$.
-
 ## 1.1 (二次曲面的参数表达式)
 
 求下列曲面的参数表达式:
@@ -30,21 +10,17 @@
 
 (4) $z=\frac{x^2}{a^2}+\frac{y^2}{b^2}$ (椭圆抛物面).
 
-### 解答 1.1
+## 思路
 
-(1) 取 $\boldsymbol{r}(u,v)=(a\sin{}u\cos{}v,b\sin{}u\sin{}v,c\cos{}u)$, $u\in(0,\pi),v\in[0,2\pi)$. 由**定义 2.1.1 (参数曲面)**, 这是椭球面除去南北两极的正则参数曲面. $\blacksquare$
-
-(2) 取 $\boldsymbol{r}(u,v)=(a\cosh{}u\cos{}v,b\cosh{}u\sin{}v,c\sinh{}u)$, $u\in\mathbb{R},v\in[0,2\pi)$. 由**定义 2.1.1 (参数曲面)**, 这是单叶双曲面的正则参数曲面. $\blacksquare$
-
-(4) 取 $\boldsymbol{r}(u,v)=(u,v,\frac{u^{2}}{a^{2}}+\frac{v^{2}}{b^{2}})$, $(u,v)\in\mathbb{R}^{2}$. 由**定义 2.1.1 (参数曲面)**, 这是椭圆抛物面的正则参数曲面. $\blacksquare$
+按二次曲面的标准三角参数化: 椭球面用球面坐标推广, $\boldsymbol{r}(u,v)=(a\sin u\cos v,b\sin u\sin v,c\cos u)$; 单叶双曲面把横向两项写成双曲参数 $a\cosh u\cos v$, $b\cosh u\sin v$, 轴向 $c\sinh u$; 抛物面直接取 $x=au$, $y=bv$, $z=u^{2}+v^{2}$. 代入方程验证恒等, 并检查参数切向量外积在定义域内非零.
 
 ## 1.7 (椭球面的第一基本形式)
 
 求椭球面 $\boldsymbol{r}(u,v)=(a\sin{}u\cos{}v,b\sin{}u\sin{}v,c\cos{}u)$, $u\in(0,\pi),v\in[0,2\pi)$ 的第一基本形式.
 
-### 解答 1.7
+## 思路
 
-$\boldsymbol{r}_u=(a\cos{}u\cos{}v,b\cos{}u\sin{}v,-c\sin{}u)$, $\boldsymbol{r}_v=(-a\sin{}u\sin{}v,b\sin{}u\cos{}v,0)$. 按**定义 2.3.1 (第一基本形式)**, $g_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}_{\beta}\rang$: $g_{11}=\lang\boldsymbol{r}_{u},\boldsymbol{r}_{u}\rang=(a^{2}\cos^{2}v+b^{2}\sin^{2}v)\cos^{2}u+c^{2}\sin^{2}u$, $g_{12}=\lang\boldsymbol{r}_{u},\boldsymbol{r}_{v}\rang=(b^{2}-a^{2})\sin{}u\cos{}u\sin{}v\cos{}v$, $g_{22}=\lang\boldsymbol{r}_{v},\boldsymbol{r}_{v}\rang=(a^{2}\sin^{2}v+b^{2}\cos^{2}v)\sin^{2}u$. 故 $\mathrm{I}=[(a^{2}\cos^{2}v+b^{2}\sin^{2}v)\cos^{2}u+c^{2}\sin^{2}u]du^{2}+2(b^{2}-a^{2})\sin{}u\cos{}u\sin{}v\cos{}v\,du\,dv+(a^{2}\sin^{2}v+b^{2}\cos^{2}v)\sin^{2}u\,dv^{2}$. $\blacksquare$
+先求 $\boldsymbol{r}_u$, $\boldsymbol{r}_v$, 按 $g_{11}=\lang\boldsymbol{r}_u,\boldsymbol{r}_u\rang$, $g_{12}=\lang\boldsymbol{r}_u,\boldsymbol{r}_v\rang$, $g_{22}=\lang\boldsymbol{r}_v,\boldsymbol{r}_v\rang$ 逐项计算; 交叉项含 $\cos u\sin u$ 与 $\sin u\cos v\sin v$ 类项, 化简后 $g_{12}$ 一般不为零, 最终写成 $\mathrm{I}=g_{11}du^{2}+2g_{12}du\,dv+g_{22}dv^{2}$.
 
 ## 1.8 (第一基本形式的计算)
 
@@ -54,27 +30,25 @@ $\boldsymbol{r}_u=(a\cos{}u\cos{}v,b\cos{}u\sin{}v,-c\sin{}u)$, $\boldsymbol{r}_
 
 (2) $\boldsymbol{r}(u,v)=(a(u+v),b(u-v),u^2+v^2)$.
 
-### 解答 1.8
+## 思路
 
-(1)由 $\boldsymbol{r}_{u}=(\cos{}v,\sin{}v,0)$, $\boldsymbol{r}_{v}=(-u\sin{}v,u\cos{}v,b)$ 与**定义 2.3.1 (第一基本形式)**, $g_{11}=\cos^{2}v+\sin^{2}v=1$, $g_{12}=-u\sin{}v\cos{}v+u\sin{}v\cos{}v+0=0$, $g_{22}=u^{2}\sin^{2}v+u^{2}\cos^{2}v+b^{2}=u^{2}+b^{2}$. 故 $\mathrm{I}=du^{2}+(u^{2}+b^{2})dv^{2}$. $\blacksquare$
-
-(2)由 $\boldsymbol{r}_{u}=(a,b,2u)$, $\boldsymbol{r}_{v}=(a,-b,2v)$ 与**定义 2.3.1 (第一基本形式)**, $g_{11}=a^{2}+b^{2}+4u^{2}$, $g_{12}=a^{2}-b^{2}+4uv$, $g_{22}=a^{2}+b^{2}+4v^{2}$. 故 $\mathrm{I}=(a^{2}+b^{2}+4u^{2})du^{2}+2(a^{2}-b^{2}+4uv)du\,dv+(a^{2}+b^{2}+4v^{2})dv^{2}$. $\blacksquare$
+分别求 $\boldsymbol{r}_u$, $\boldsymbol{r}_v$, 按内积公式算 $g_{11},g_{12},g_{22}$. 第 (1) 题正螺面的 $g_{11}=1$, $g_{12}=0$, $g_{22}=u^{2}+b^{2}$; 第 (2) 题切向量为线性分量, 内积只含常数与二次项, 直接合并同类项即可.
 
 ## 1.9 (函数图的第一基本形式)
 
 求曲面 $z=f(x,y)$ 的第一基本形式.
 
-### 解答 1.9
+## 思路
 
-取参数 $\boldsymbol{r}(x,y)=(x,y,f(x,y))$. 由 $\boldsymbol{r}_{x}=(1,0,f_{x})$, $\boldsymbol{r}_{y}=(0,1,f_{y})$ 与**定义 2.3.1 (第一基本形式)**, $g_{11}=1+f_{x}^{2}$, $g_{12}=f_{x}f_{y}$, $g_{22}=1+f_{y}^{2}$, 其中 $f_{x}=\frac{\partial{}f}{\partial{}x}$, $f_{y}=\frac{\partial{}f}{\partial{}y}$. 故 $\mathrm{I}=(1+f_{x}^{2})dx^{2}+2f_{x}f_{y}\,dx\,dy+(1+f_{y}^{2})dy^{2}$. $\blacksquare$
+取参数 $(x,y)$, 位置向量 $\boldsymbol{r}(x,y)=(x,y,f(x,y))$, 切向量 $\boldsymbol{r}_x=(1,0,f_x)$, $\boldsymbol{r}_y=(0,1,f_y)$; 内积给出 $g_{11}=1+f_x^{2}$, $g_{12}=f_xf_y$, $g_{22}=1+f_y^{2}$, 即 $\mathrm{I}=(1+f_x^{2})dx^{2}+2f_xf_y\,dx\,dy+(1+f_y^{2})dy^{2}$.
 
 ## 1.11 (参数变换下法向的指向)
 
 设 $(x,y)$ 是曲面 $\boldsymbol{r}(u,v)$ 的另一组参数, 问: $\boldsymbol{r}_u\wedge\boldsymbol{r}_v$ 与 $\boldsymbol{r}_x\wedge\boldsymbol{r}_y$ 的指向是否相同?
 
-### 解答 1.11
+## 思路
 
-不一定相同, 指向是否相同由参数变换的 Jacobi 行列式的符号决定. 换元意味着 $u=u(x,y),v=v(x,y)$, 则 $\begin{cases}\boldsymbol{r}_x=u_x\boldsymbol{r}_u+v_x\boldsymbol{r}_v\\\boldsymbol{r}_y=u_y\boldsymbol{r}_u+v_y\boldsymbol{r}_v\end{cases}$, 则将叉积展开得 $\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(u_{x}v_{y}-v_{x}u_{y})\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=\det{}J\cdot\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}$, 其中 $J:=\frac{\partial(u,v)}{\partial(x,y)}$. $\blacksquare$
+由参数变换的链式法则, $\boldsymbol{r}_x=\boldsymbol{r}_u u_x+\boldsymbol{r}_v v_x$, $\boldsymbol{r}_y=\boldsymbol{r}_u u_y+\boldsymbol{r}_v v_y$, 外积展开后 $\boldsymbol{r}_x\wedge\boldsymbol{r}_y=(u_xv_y-u_yv_x)\,\boldsymbol{r}_u\wedge\boldsymbol{r}_v=\frac{\partial(u,v)}{\partial(x,y)}\,\boldsymbol{r}_u\wedge\boldsymbol{r}_v$. 两外积同向与否取决于 Jacobi 行列式的符号: 行列式为正指向相同, 为负指向相反; 正则性保证行列式非零.
 
 ## 1.14 (第二基本形式的计算)
 
@@ -84,24 +58,23 @@ $\boldsymbol{r}_u=(a\cos{}u\cos{}v,b\cos{}u\sin{}v,-c\sin{}u)$, $\boldsymbol{r}_
 
 (2) $\boldsymbol{r}(u,v)=(a(u+v),b(u-v),u^2+v^2)$.
 
-### 解答 1.14
+## 思路
 
-(1) $\boldsymbol{r}_{u}=(\cos{}v,\sin{}v,0)$, $\boldsymbol{r}_{v}=(-u\sin{}v,u\cos{}v,b)$, $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(b\sin{}v,-b\cos{}v,u)$, $|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=\sqrt{b^{2}+u^{2}}$, 则由**定义 2.1.2 (单位法向与定向)** 知 $\boldsymbol{n}=\frac{(b\sin{}v,-b\cos{}v,u)}{\sqrt{b^{2}+u^{2}}}$; $\boldsymbol{r}_{uu}=\boldsymbol0$, $\boldsymbol{r}_{uv}=(-\sin{}v,\cos{}v,0)$, $\boldsymbol{r}_{vv}=(-u\cos{}v,-u\sin{}v,0)$, 由**定义 2.5.2 (第二基本形式)** 得 $b_{11}=\lang\boldsymbol{r}_{uu},\boldsymbol{n}\rang=0$, $b_{12}=\lang\boldsymbol{r}_{uv},\boldsymbol{n}\rang=\frac{-b\sin^{2}v-b\cos^{2}v}{\sqrt{b^{2}+u^{2}}}=-\frac{b}{\sqrt{b^{2}+u^{2}}}$, $b_{22}=\lang\boldsymbol{r}_{vv},\boldsymbol{n}\rang=\frac{bu\sin{}v\cos{}v-bu\cos{}v\sin{}v}{\sqrt{b^{2}+u^{2}}}=0$. 故 $\mathrm{II}=-\frac{2b}{\sqrt{b^{2}+u^{2}}}\,du\,dv$. $\blacksquare$
-
-(2) $\boldsymbol{r}_{u}=(a,b,2u)$, $\boldsymbol{r}_{v}=(a,-b,2v)$, $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=(2b(u+v),2a(u-v),-2ab)$. 记 $\Delta:=\sqrt{b^{2}(u+v)^{2}+a^{2}(u-v)^{2}+a^{2}b^{2}}$, 则 $|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=2\Delta$, 则由**定义 2.1.2 (单位法向与定向)** 知 $\boldsymbol{n}=\frac{(b(u+v),a(u-v),-ab)}{\Delta}$; $\boldsymbol{r}_{uu}=(0,0,2)$, $\boldsymbol{r}_{uv}=\boldsymbol0$, $\boldsymbol{r}_{vv}=(0,0,2)$, 由**定义 2.5.2 (第二基本形式)** 得 $b_{11}=\frac{2(-ab)}{\Delta}=-\frac{2ab}{\Delta}$, $b_{12}=0$, $b_{22}=-\frac{2ab}{\Delta}$. 故 $\mathrm{II}=-\frac{2ab}{\Delta}(du^{2}+dv^{2})$. $\blacksquare$
+先求二阶偏导 $\boldsymbol{r}_{uu},\boldsymbol{r}_{uv},\boldsymbol{r}_{vv}$ 与单位法向 $\boldsymbol{n}=(\boldsymbol{r}_u\wedge\boldsymbol{r}_v)/|\boldsymbol{r}_u\wedge\boldsymbol{r}_v|$, 按 $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang$ 计算. 第 (1) 题正螺面只有 $b_{uv}$ 非零; 第 (2) 题二阶偏导为常向量, 内积直接与法向点乘即可.
 
 ## 1.15 (函数图的第二基本形式)
 
 求曲面 $z=f(x,y)$ 的第二基本形式.
 
-### 解答 1.15
+## 思路
 
-$\boldsymbol{r}_{x}=(1,0,f_{x})$, $\boldsymbol{r}_{y}=(0,1,f_{y})$, $\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(-f_{x},-f_{y},1)$, $|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}|=\sqrt{1+f_{x}^{2}+f_{y}^{2}}$, 则由**定义 2.1.2 (单位法向与定向)** 知 $\boldsymbol{n}=\frac{(-f_{x},-f_{y},1)}{\sqrt{1+f_{x}^{2}+f_{y}^{2}}}$; $\boldsymbol{r}_{xx}=(0,0,f_{xx})$, $\boldsymbol{r}_{xy}=(0,0,f_{xy})$, $\boldsymbol{r}_{yy}=(0,0,f_{yy})$, 由**定义 2.5.2 (第二基本形式)** 得 $b_{11}=\frac{f_{xx}}{\sqrt{1+f_{x}^{2}+f_{y}^{2}}}$, $b_{12}=\frac{f_{xy}}{\sqrt{1+f_{x}^{2}+f_{y}^{2}}}$, $b_{22}=\frac{f_{yy}}{\sqrt{1+f_{x}^{2}+f_{y}^{2}}}$. 故 $\mathrm{II}=\frac{f_{xx}\,dx^{2}+2f_{xy}\,dx\,dy+f_{yy}\,dy^{2}}{\sqrt{1+f_{x}^{2}+f_{y}^{2}}}$. $\blacksquare$
+沿用上题参数, 法向 $\boldsymbol{n}=(-f_x,-f_y,1)/\sqrt{1+f_x^{2}+f_y^{2}}$; 二阶偏导 $\boldsymbol{r}_{xx}=(0,0,f_{xx})$, $\boldsymbol{r}_{xy}=(0,0,f_{xy})$, $\boldsymbol{r}_{yy}=(0,0,f_{yy})$, 与 $\boldsymbol{n}$ 点乘后 $b_{\alpha\beta}=f_{\alpha\beta}/\sqrt{1+f_x^{2}+f_y^{2}}$, 代入 $\mathrm{II}=b_{11}dx^{2}+2b_{12}dx\,dy+b_{22}dy^{2}$.
 
 ## 2 (单位球面的三种参数化与基本形式)
 
 对于曲面 $S^{2}(1)=\{(x,y,z)\mid{}x^{2}+y^{2}+z^{2}=1\}$, 利用三种参数表示, 分别确定其切空间和法线; 计算第一基本形式和第二基本形式.
 
-### 解答 2
+## 思路
 
-先对单位球面的任一参数化 $\boldsymbol{r}=\boldsymbol{r}(u,v)$ 作通用处理. 由 $\lang\boldsymbol{r},\boldsymbol{r}\rang\equiv1$ 对参数分别求偏导得 $\lang\boldsymbol{r}_{u},\boldsymbol{r}\rang=\lang\boldsymbol{r}_{v},\boldsymbol{r}\rang=0$, 故 $\boldsymbol{r}$ 与 $\boldsymbol{r}_{u}$, $\boldsymbol{r}_{v}$ 都垂直; 由**定义 2.1.3 (切平面)**, 切平面 $\operatorname{span}\{\boldsymbol{r}_{u},\boldsymbol{r}_{v}\}$ 的正交补正是 $\operatorname{span}\{\boldsymbol{r}\}$, 故 $T_{\boldsymbol{r}}S=\operatorname{span}\{\boldsymbol{r}_u,\boldsymbol{r}_v\}$. $\blacksquare$ 由**定义 2.1.2 (单位法向与定向)**, $\boldsymbol{n}=\frac{\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}}{|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|}=\sigma\boldsymbol{r}$, $\sigma=\pm1$. $\blacksquare$ 第二基本形式与第一基本形式的关系. 由 $\lang\boldsymbol{r}_{\alpha},\boldsymbol{r}\rang\equiv0$ 对 $u^{\beta}$ 求导, 得到 $\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\rang=-g_{\alpha\beta}$. 由 $\boldsymbol{n}=\sigma\boldsymbol{r}$ 与**定义 2.5.2 (第二基本形式)**, $b_{\alpha\beta}=\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{n}\rang=\sigma\lang\boldsymbol{r}_{\alpha\beta},\boldsymbol{r}\rang=-\sigma{}g_{\alpha\beta}$, 故 $\mathrm{II}=-\sigma{}g_{\alpha\beta}\,du^{\alpha}\,du^{\beta}=-\sigma\,\mathrm{I}$. $\blacksquare$ (i) 球坐标. 取 $\boldsymbol{r}(\theta,\phi)=(\sin\phi\cos\theta,\sin\phi\sin\theta,\cos\phi)$, $\phi\in(0,\pi)$, $\theta\in[0,2\pi)$, 则 $\boldsymbol{r}_{\theta}=(-\sin\phi\sin\theta,\sin\phi\cos\theta,0)$, $\boldsymbol{r}_{\phi}=(\cos\phi\cos\theta,\cos\phi\sin\theta,-\sin\phi)$, $\boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\phi}=-\sin\phi(\sin\phi\cos\theta,\sin\phi\sin\theta,\cos\phi)=-\sin\phi\,\boldsymbol{r}$, 进而 $|\boldsymbol{r}_{\theta}\wedge\boldsymbol{r}_{\phi}|=\sin\phi$, 由**定义 2.1.2 (单位法向与定向)**, $\boldsymbol{n}=-\boldsymbol{r}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=\lang\boldsymbol{r}_{\theta},\boldsymbol{r}_{\theta}\rang=\sin^{2}\phi$, $g_{12}=0$, $g_{22}=\lang\boldsymbol{r}_{\phi},\boldsymbol{r}_{\phi}\rang=1$, 故 $\mathrm{I}=\sin^{2}\phi\,d\theta^{2}+d\phi^{2}$, 由 $\mathrm{II}=-\sigma\,\mathrm{I}$ 得 $\mathrm{II}=\mathrm{I}$. $\blacksquare$ (ii) 函数图 (上半球). 取 $\boldsymbol{r}(x,y)=(x,y,\sqrt{1-x^{2}-y^{2}})$, $x^{2}+y^{2}<1$. 记 $f:=\sqrt{1-x^{2}-y^{2}}$, 则 $f_{x}=-\frac{x}{f}$, $f_{y}=-\frac{y}{f}$. 坐标切向量 $\boldsymbol{r}_{x}=(1,0,-\frac{x}{f})$, $\boldsymbol{r}_{y}=(0,1,-\frac{y}{f})$, $\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}=(\frac{x}{f},\frac{y}{f},1)=\frac{1}{f}(x,y,f)=\frac{1}{f}\,\boldsymbol{r}$, $|\boldsymbol{r}_{x}\wedge\boldsymbol{r}_{y}|=\frac{1}{f}$, 故 $\boldsymbol{n}=\boldsymbol{r}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=1+\frac{x^{2}}{f^{2}}=\frac{1-y^{2}}{f^{2}}$, $g_{12}=\frac{xy}{f^{2}}$, $g_{22}=1+\frac{y^{2}}{f^{2}}=\frac{1-x^{2}}{f^{2}}$, 其中用了 $f^{2}=1-x^{2}-y^{2}$. 故 $\mathrm{I}=\frac{(1-y^{2})dx^{2}+2xy\,dx\,dy+(1-x^{2})dy^{2}}{1-x^{2}-y^{2}}$, $\mathrm{II}=\mathrm{I}$. $\blacksquare$ (iii) 球极投影. 取从北极 $(0,0,1)$ 的球极投影 $\boldsymbol{r}(u,v)=\frac{(2u,2v,u^{2}+v^{2}-1)}{1+u^{2}+v^{2}}$, $(u,v)\in\mathbb{R}^{2}$. 记 $\rho^{2}:=u^{2}+v^{2}$, $D:=1+\rho^{2}$, 则 $\boldsymbol{r}=\frac{1}{D}(2u,2v,\rho^{2}-1)$, 且由 $(2u)^{2}+(2v)^{2}+(\rho^{2}-1)^{2}=(1+\rho^{2})^{2}$ 知 $|\boldsymbol{r}|=1$. 坐标切向量 $\boldsymbol{r}_{u}=\frac{2}{D^{2}}(1+v^{2}-u^{2},-2uv,2u)$, $\boldsymbol{r}_{v}=\frac{2}{D^{2}}(-2uv,1+u^{2}-v^{2},2v)$, $\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}=\frac{4}{D^{3}}(-2u,-2v,1-\rho^{2})=\frac{4}{D^{3}}(-D)\boldsymbol{r}=-\frac{4}{D^{2}}\,\boldsymbol{r}$, $|\boldsymbol{r}_{u}\wedge\boldsymbol{r}_{v}|=\frac{4}{D^{2}}$, 故 $\boldsymbol{n}=-\boldsymbol{r}$. 由**定义 2.3.1 (第一基本形式)**, $g_{11}=\lang\boldsymbol{r}_{u},\boldsymbol{r}_{u}\rang=\frac{4}{D^{2}}$, $g_{12}=0$, $g_{22}=\lang\boldsymbol{r}_{v},\boldsymbol{r}_{v}\rang=\frac{4}{D^{2}}$, 故 $\mathrm{I}=\frac{4(du^{2}+dv^{2})}{(1+u^{2}+v^{2})^{2}}$, $\mathrm{II}=\mathrm{I}$. $\blacksquare$
+三种常见参数: 经纬度参数 $(a\cos u\cos v,a\cos u\sin v,a\sin u)$, 球极投影参数, 以及函数图参数 $z=\pm\sqrt{1-x^{2}-y^{2}}$. 每种参数下先求切向量, 切空间为两切向量张成的平面, 法向为外积方向 (单位球面处即位置向量方向); 再按内积算 I, 按法向与二阶偏导点乘算 II. 球面的 II 与 I 成比例 (全脐), 三种参数形式虽表达式不同, 比例关系一致.
+
